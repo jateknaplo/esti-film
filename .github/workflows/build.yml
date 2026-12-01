@@ -47,6 +47,7 @@ jobs:
           TMDB_API_KEY: ${{ secrets.TMDB_API_KEY }}
           ESTI_FORRAS: port
           WATCHLIST_IDS: ${{ secrets.WATCHLIST_IDS }}
+          SEEN_IDS: ${{ secrets.SEEN_IDS }}
         run: python scripts/build.py
 
       - name: Párosítások mentése a repóba

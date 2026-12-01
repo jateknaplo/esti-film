@@ -3,6 +3,7 @@
   "proba_aktiv": true,
   "proba_kulon": true,
   "proba_kezdete": "2026-10-22",
+  "watchlist_lattam_tol": "2026-10-22",
   "fo": [
     {"kod": "FILMMANIA", "nev": "Film Mánia", "port": "tvchannel-95", "tvmustra": "FILMMANIA"},
     {"kod": "FILMCAFE", "nev": "Film Café", "port": "tvchannel-89", "tvmustra": "FILMCAFE"},

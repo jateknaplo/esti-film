@@ -35,8 +35,16 @@ def main():
     values = {}
     wl = os.path.join(ROOT, "data", "watchlist.csv")
     if os.path.exists(wl):
+        # a watchlist_lattam_tol napon vagy utána felvett tételek "láttam"-ok (SEEN_IDS), a többi WATCHLIST_IDS
+        cfg = json.load(open(os.path.join(ROOT, "config", "channels.json"), encoding="utf-8"))
+        cut = cfg.get("watchlist_lattam_tol") or "9999"
+        want, seen = [], []
         with open(wl, encoding="utf-8-sig", newline="") as f:
-            values["WATCHLIST_IDS"] = " ".join(r["Const"].strip() for r in csv.DictReader(f) if r.get("Const"))
+            for r in csv.DictReader(f):
+                if r.get("Const"):
+                    (seen if (r.get("Created") or "")[:10] >= cut else want).append(r["Const"].strip())
+        values["WATCHLIST_IDS"] = " ".join(want)
+        values["SEEN_IDS"] = " ".join(seen) or "-"
     kf = os.path.join(ROOT, "config", "tmdb_key.txt")
     if os.path.exists(kf):
         values["TMDB_API_KEY"] = open(kf).read().strip()

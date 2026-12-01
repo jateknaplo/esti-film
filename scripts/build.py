@@ -58,6 +58,21 @@ def load_consts(path):
         return {r["Const"].strip() for r in csv.DictReader(f) if r.get("Const")}
 
 
+def split_watchlist(path, seen_from):
+    """(meg akarom nézni, láttam): a seen_from napon vagy utána felvett tételeket a felhasználó
+    megnézés után teszi fel, ezek "láttam"-nak számítanak. None, ha nincs fájl."""
+    if not os.path.exists(path):
+        return None, set()
+    want, seen = set(), set()
+    with open(path, encoding="utf-8-sig", newline="") as f:
+        for r in csv.DictReader(f):
+            if not r.get("Const"):
+                continue
+            created = (r.get("Created") or "")[:10]
+            (seen if seen_from and created >= seen_from else want).add(r["Const"].strip())
+    return want, seen
+
+
 # ---------------------------------------------------------------- műsor
 
 def fetch_schedules(channels, today, offline, log):
@@ -438,11 +453,12 @@ def main():
     except Exception as e:
         ratings = {}
         errors.append({"ch": "IMDb", "day": today.isoformat(), "msg": f"pontszámfájl nem tölthető le: {e}"})
-    watch = load_consts(P("data", "watchlist.csv"))
+    watch, seen_wl = split_watchlist(P("data", "watchlist.csv"), ccfg.get("watchlist_lattam_tol"))
     if watch is None and os.environ.get("WATCHLIST_IDS"):
-        # GitHubon: a watchlist nincs a (publikus) repóban, csak az azonosítók egy titkos változóban
+        # GitHubon: a watchlist nincs a (publikus) repóban, csak az azonosítók titkos változókban
         watch = set(re.findall(r"tt\d+", os.environ["WATCHLIST_IDS"]))
-    seen = load_consts(P("data", "ratings.csv")) or set()
+        seen_wl = set(re.findall(r"tt\d+", os.environ.get("SEEN_IDS", "")))
+    seen = (load_consts(P("data", "ratings.csv")) or set()) | seen_wl
     blocked = blocked_fn(load_json(P("config", "felvetel_tiltott.json"), {}))
 
     log("Filmek párosítása…")
