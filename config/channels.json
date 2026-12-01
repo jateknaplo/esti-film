@@ -1,6 +1,6 @@
 {
   "_megjegyzes": "fo = minden nap figyelt; proba = külön blokkban (proba_kulon=false esetén a fő listába kerülnek, proba_aktiv=false esetén kimaradnak); kizart = csak az 'Ezt se hagyd ki' sorhoz (IMDb >= 7,5 vagy watchlist). 'csak_film': sorozatokat amúgy is kiszűrjük.",
-  "proba_aktiv": true,
+  "proba_aktiv": false,
   "proba_kulon": true,
   "proba_kezdete": "2026-10-22",
   "watchlist_lattam_tol": "2026-10-22",
@@ -26,14 +26,13 @@
     {"kod": "RTL2", "nev": "RTL Kettő", "port": "tvchannel-241", "tvmustra": "RTL_KETTO"},
     {"kod": "TV2_COMEDY", "nev": "TV2 Comedy", "port": "tvchannel-311", "tvmustra": "TV2COMEDY"},
     {"kod": "COOL", "nev": "Cool", "port": "tvchannel-79", "tvmustra": "COOL"},
+    {"kod": "TV4", "nev": "TV4", "port": "tvchannel-38", "tvmustra": "TV4"},
+    {"kod": "PRIME", "nev": "Prime", "port": "tvchannel-215", "tvmustra": "PRIME"},
     {"kod": "AXN", "nev": "AXN", "port": "tvchannel-42", "tvmustra": "AXN"}
   ],
-  "proba": [
-    {"kod": "TV4", "nev": "TV4", "port": "tvchannel-38", "tvmustra": "TV4"},
-    {"kod": "STORY4", "nev": "Story4", "port": "tvchannel-228", "tvmustra": "STORY4"},
-    {"kod": "PRIME", "nev": "Prime", "port": "tvchannel-215", "tvmustra": "PRIME"}
-  ],
+  "proba": [],
   "kizart": [
+    {"kod": "STORY4", "nev": "Story4", "port": "tvchannel-228", "tvmustra": "STORY4"},
     {"kod": "JOCKYTV", "nev": "Jocky TV", "port": "tvchannel-364", "tvmustra": "JOCKYTV"},
     {"kod": "EPIC_DRAMA", "nev": "Epic Drama", "port": "tvchannel-325", "tvmustra": "EPICDRAMA"},
     {"kod": "GALAXY", "nev": "Galaxy4", "port": "tvchannel-284", "tvmustra": "GALAXY4"},
