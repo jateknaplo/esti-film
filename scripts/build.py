@@ -458,7 +458,10 @@ def main():
         # GitHubon: a watchlist nincs a (publikus) repóban, csak az azonosítók titkos változókban
         watch = set(re.findall(r"tt\d+", os.environ["WATCHLIST_IDS"]))
         seen_wl = set(re.findall(r"tt\d+", os.environ.get("SEEN_IDS", "")))
-    seen = (load_consts(P("data", "ratings.csv")) or set()) | seen_wl
+    # a felhasználónál a watchlist = "láttam": minden tétele ✅, és a "Jó, nem láttam" kihagyja
+    if watch is not None:
+        watch |= seen_wl
+    seen = (load_consts(P("data", "ratings.csv")) or set()) | (watch or set())
     blocked = blocked_fn(load_json(P("config", "felvetel_tiltott.json"), {}))
 
     log("Filmek párosítása…")

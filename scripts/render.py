@@ -50,8 +50,6 @@ def chan(f):
 
 
 def wl(f):
-    if f["seen"]:
-        return '<td class="wl" title="láttam">👁</td>'
     return '<td class="wl">✅</td>' if f["wl"] else '<td class="wl"></td>'
 
 
@@ -132,9 +130,8 @@ def week(ctx):
         days.setdefault(r[0], []).append(r)
     out = ['<div class="chips" role="group" aria-label="Szűrés">'
            '<button data-f="all" class="on">Mind</button><button data-f="uj">⭐ Jó, nem láttam</button>'
-           '<button data-f="kid">🧸 Mesék</button><button data-f="wl">✅ Watchlist</button></div>']
-    out.append('<p class="note">👁 = láttam: amit a watchlistre tettél, miután megnézted. '
-               'A régebben látott filmeket nem ismeri, ezek „nem láttam”-nak számítanak.</p>')
+           '<button data-f="kid">🧸 Mesék</button><button data-f="wl">✅ Láttam</button></div>']
+    out.append('<p class="note">✅ = láttam (rajta van az IMDb-listádon); a „Jó, nem láttam” ezeket kihagyja.</p>')
     for d in sorted(days):
         lst = sorted(days[d], key=lambda r: (not r[1], r[3][0]["rating"] is None, -(r[3][0]["rating"] or 0)))
         n_uj, n_kid = sum(1 for r in lst if r[1]), sum(1 for r in lst if r[2])
