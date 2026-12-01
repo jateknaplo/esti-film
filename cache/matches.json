@@ -342,6 +342,15 @@
   "ts": "2026-10-22",
   "y": 2021
  },
+ "9 es 1 2 het|1986": {
+  "imdb": "tt0091635",
+  "kind": "movie",
+  "orig": "Nine 1/2 Weeks",
+  "src": "index",
+  "tmdb_tried": true,
+  "ts": "2026-12-01",
+  "y": 1986
+ },
  "a hulye sziv|2017": {
   "imdb": "tt6175820",
   "kind": "movie",
@@ -598,7 +607,7 @@
  "alapitok es osok a szentendrei muvesztelep szuletesenek tortenete|2025": {
   "imdb": null,
   "src": "tmdb",
-  "ts": "2026-11-24"
+  "ts": "2026-12-01"
  },
  "alarum|2025": {
   "imdb": "tt31456973",
@@ -888,7 +897,7 @@
  "alom es szerelem rosamunde pilcher oreg sziv nem ven sziv|2013": {
   "imdb": null,
   "src": "tmdb",
-  "ts": "2026-11-24"
+  "ts": "2026-12-01"
  },
  "alom es szerelem rosamunde pilcher szivek a szelben|2008": {
   "imdb": null,
@@ -2302,6 +2311,14 @@
   "ts": "2026-11-01",
   "y": 2013
  },
+ "belleville i zsaru|2018": {
+  "imdb": "tt6913168",
+  "kind": "movie",
+  "orig": "Le Flic de Belleville",
+  "src": "tmdb",
+  "ts": "2026-12-01",
+  "y": 2018
+ },
  "belso ember|2006": {
   "imdb": "tt0454848",
   "kind": "movie",
@@ -3546,6 +3563,14 @@
   "ts": "2026-10-22",
   "y": 2018
  },
+ "csapas a multbol|1999": {
+  "imdb": "tt0124298",
+  "kind": "movie",
+  "orig": "Blast from the Past",
+  "src": "tmdb",
+  "ts": "2026-12-01",
+  "y": 1999
+ },
  "csapd le chipet|2006": {
   "imdb": "tt0458364",
   "kind": "movie",
@@ -4668,6 +4693,14 @@
   "ts": "2026-10-26",
   "y": 1995
  },
+ "egy igazan duhos ember|2021": {
+  "imdb": "tt11083552",
+  "kind": "movie",
+  "orig": "Wrath of Man",
+  "src": "tmdb",
+  "ts": "2026-12-01",
+  "y": 2021
+ },
  "egy indian parizsban|1994": {
   "imdb": "tt0111543",
   "kind": "movie",
@@ -4756,6 +4789,14 @@
   "src": "tmdb",
   "ts": "2026-11-02",
   "y": 2018
+ },
+ "egy negyvenes no es a flort|2008": {
+  "imdb": "tt1182887",
+  "kind": "movie",
+  "orig": "Flirting with Forty",
+  "src": "tmdb",
+  "ts": "2026-12-01",
+  "y": 2008
  },
  "egy nehez nap|1998": {
   "imdb": "tt0124901",
@@ -5610,6 +5651,14 @@
   "ts": "2026-10-30",
   "y": 2015
  },
+ "equilibrium gyilkos nyugalom|2002": {
+  "imdb": "tt0238380",
+  "kind": "movie",
+  "orig": "Equilibrium",
+  "src": "tmdb",
+  "ts": "2026-12-01",
+  "y": 2002
+ },
  "erdo harcosa|1996": {
   "imdb": "tt0116341",
   "kind": "movie",
@@ -5798,6 +5847,14 @@
   "src": "tmdb",
   "ts": "2026-11-08",
   "y": 2007
+ },
+ "everly gyonyoru es veszelyes|2014": {
+  "imdb": "tt1945084",
+  "kind": "movie",
+  "orig": "Everly",
+  "src": "tmdb",
+  "ts": "2026-12-01",
+  "y": 2015
  },
  "evolucio|2001": {
   "imdb": "tt0251075",
@@ -6197,6 +6254,14 @@
   "src": "tmdb",
   "ts": "2026-10-26",
   "y": 2023
+ },
+ "felbecsulhetetlen szerelem|2022": {
+  "imdb": "tt15426386",
+  "kind": "movie",
+  "orig": "A Priceless Love",
+  "src": "tmdb",
+  "ts": "2026-12-01",
+  "y": 2022
  },
  "felejtes bere|2003": {
   "imdb": "tt0338337",
@@ -6639,6 +6704,14 @@
   "ts": "2026-11-16",
   "y": 2016
  },
+ "fozoklub|2020": {
+  "imdb": "tt10945328",
+  "kind": "movie",
+  "orig": "Madklubben",
+  "src": "tmdb",
+  "ts": "2026-12-01",
+  "y": 2020
+ },
  "fraszkarika|2011": {
   "imdb": "tt1438176",
   "kind": "movie",
@@ -6879,6 +6952,14 @@
   "src": "tmdb",
   "ts": "2026-11-04",
   "y": 2018
+ },
+ "gepallat sc|2001": {
+  "imdb": "tt0291341",
+  "kind": "movie",
+  "orig": "Mean Machine",
+  "src": "tmdb",
+  "ts": "2026-12-01",
+  "y": 2001
  },
  "gep|2013": {
   "imdb": "tt2317225",
@@ -7526,6 +7607,14 @@
   "src": "tmdb",
   "ts": "2026-11-29",
   "y": 1985
+ },
+ "hajnali laz|2015": {
+  "imdb": "tt3122014",
+  "kind": "movie",
+  "orig": "Hajnali láz",
+  "src": "tmdb",
+  "ts": "2026-12-01",
+  "y": 2015
  },
  "hajra bliss|2009": {
   "imdb": "tt1172233",
@@ -10405,6 +10494,14 @@
   "ts": "2026-10-22",
   "y": 2005
  },
+ "kard es kocka|1959": {
+  "imdb": "tt0052963",
+  "kind": "movie",
+  "orig": "Kard és kocka",
+  "src": "tmdb",
+  "ts": "2026-12-01",
+  "y": 1959
+ },
  "karhozott videk|2025": {
   "imdb": "tt4419684",
   "kind": "movie",
@@ -10606,6 +10703,14 @@
   "src": "tmdb",
   "ts": "2026-10-27",
   "y": 2011
+ },
+ "kellemes husveti unnepeket|1984": {
+  "imdb": "tt0087514",
+  "kind": "movie",
+  "orig": "Joyeuses Pâques",
+  "src": "tmdb",
+  "ts": "2026-12-01",
+  "y": 1984
  },
  "kelletlen utitars|2014": {
   "imdb": "tt2398231",
@@ -11075,6 +11180,14 @@
   "src": "tmdb",
   "ts": "2026-11-04",
   "y": 1976
+ },
+ "kingsman a titkos szolgalat|2014": {
+  "imdb": "tt2802144",
+  "kind": "movie",
+  "orig": "Kingsman: The Secret Service",
+  "src": "tmdb",
+  "ts": "2026-12-01",
+  "y": 2015
  },
  "kinzo kozelseg|2008": {
   "imdb": "tt0947802",
@@ -11787,6 +11900,14 @@
   "ts": "2026-11-09",
   "y": 1951
  },
+ "kulonosen veszelyes|1997": {
+  "imdb": "tt0119709",
+  "kind": "movie",
+  "orig": "Most Wanted",
+  "src": "tmdb",
+  "ts": "2026-12-01",
+  "y": 1997
+ },
  "kulonosen veszelyes|2015": {
   "imdb": "tt1731701",
   "kind": "movie",
@@ -12337,6 +12458,14 @@
   "ts": "2026-11-10",
   "y": 2020
  },
+ "leszamolas hongkongban|1985": {
+  "imdb": "tt0089847",
+  "kind": "movie",
+  "orig": "The Protector",
+  "src": "tmdb",
+  "ts": "2026-12-01",
+  "y": 1985
+ },
  "leszel a felesegem|2021": {
   "imdb": "tt16357768",
   "kind": "movie",
@@ -12777,6 +12906,14 @@
   "src": "tmdb",
   "ts": "2026-11-26",
   "y": 1974
+ },
+ "magic mike xxl|2015": {
+  "imdb": "tt2268016",
+  "kind": "movie",
+  "orig": "Magic Mike XXL",
+  "src": "tmdb",
+  "ts": "2026-12-01",
+  "y": 2015
  },
  "magus|2006": {
   "imdb": "tt0443543",
@@ -13336,6 +13473,14 @@
   "src": "tmdb",
   "ts": "2026-10-22",
   "y": 2013
+ },
+ "megtisztulas ejszakaja a sziget|2018": {
+  "imdb": "tt6133466",
+  "kind": "movie",
+  "orig": "The First Purge",
+  "src": "tmdb",
+  "ts": "2026-12-01",
+  "y": 2018
  },
  "megtorlas|2023": {
   "imdb": "tt6906292",
@@ -14013,6 +14158,14 @@
   "ts": "2026-11-17",
   "y": 2014
  },
+ "monte cristo grofja|2002": {
+  "imdb": "tt0245844",
+  "kind": "movie",
+  "orig": "The Count of Monte Cristo",
+  "src": "tmdb",
+  "ts": "2026-12-01",
+  "y": 2002
+ },
  "monte wildhorn csodalatos nyara|2012": {
   "imdb": "tt1839654",
   "kind": "movie",
@@ -14132,6 +14285,14 @@
   "src": "tmdb",
   "ts": "2026-10-25",
   "y": 2007
+ },
+ "mr milliard|1977": {
+  "imdb": "tt0076417",
+  "kind": "movie",
+  "orig": "Mr. Billion",
+  "src": "tmdb",
+  "ts": "2026-12-01",
+  "y": 1977
  },
  "mr morgan utolso szerelme|2013": {
   "imdb": "tt1838603",
@@ -15005,6 +15166,14 @@
   "ts": "2026-11-07",
   "y": 2000
  },
+ "oltalmazo|2021": {
+  "imdb": "tt6902332",
+  "kind": "movie",
+  "orig": "The Marksman",
+  "src": "tmdb",
+  "ts": "2026-12-01",
+  "y": 2021
+ },
  "oltari baki|2017": {
   "imdb": "tt6009140",
   "kind": "movie",
@@ -15720,6 +15889,14 @@
   "ts": "2026-11-25",
   "y": 2008
  },
+ "penge szentharomsag|2004": {
+  "imdb": "tt0359013",
+  "kind": "movie",
+  "orig": "Blade: Trinity",
+  "src": "tmdb",
+  "ts": "2026-12-01",
+  "y": 2004
+ },
  "penge|1998": {
   "imdb": "tt0120611",
   "kind": "movie",
@@ -15759,6 +15936,14 @@
   "src": "tmdb",
   "ts": "2026-10-22",
   "y": 1995
+ },
+ "peppermint a bosszu angyala|2018": {
+  "imdb": "tt6850820",
+  "kind": "movie",
+  "orig": "Peppermint",
+  "src": "tmdb",
+  "ts": "2026-12-01",
+  "y": 2018
  },
  "percy jackson szornyek tengere|2013": {
   "imdb": "tt1854564",
@@ -16965,6 +17150,12 @@
   "ts": "2026-10-22",
   "y": 2009
  },
+ "rosamunde pilcher ugyvedet nem csokolunk|2014": {
+  "imdb": null,
+  "kind": "tv",
+  "src": "tmdb",
+  "ts": "2026-12-01"
+ },
  "rosamunde pilcher ujrakezdes|2012": {
   "imdb": "tt1783798",
   "kind": "movie",
@@ -17360,6 +17551,14 @@
   "ts": "2026-10-28",
   "y": 2022
  },
+ "semmelweis|1940": {
+  "imdb": "tt0033035",
+  "kind": "movie",
+  "orig": "Semmelweis",
+  "src": "tmdb",
+  "ts": "2026-12-01",
+  "y": 1940
+ },
  "semmi|2023": {
   "imdb": "tt17121902",
   "kind": "movie",
@@ -17524,6 +17723,14 @@
   "src": "tmdb",
   "ts": "2026-10-24",
   "y": 2022
+ },
+ "sivatagi lavina|1993": {
+  "imdb": "tt0106309",
+  "kind": "movie",
+  "orig": "Joshua Tree",
+  "src": "tmdb",
+  "ts": "2026-12-01",
+  "y": 1993
  },
  "skiptrace a zuros paros|2015": {
   "imdb": "tt2238032",
@@ -18352,6 +18559,14 @@
   "ts": "2026-10-25",
   "y": 2021
  },
+ "szellemirtok|1984": {
+  "imdb": "tt0087332",
+  "kind": "movie",
+  "orig": "Ghostbusters",
+  "src": "tmdb",
+  "ts": "2026-12-01",
+  "y": 1984
+ },
  "szellemirtok|2016": {
   "imdb": "tt1289401",
   "kind": "movie",
@@ -18720,6 +18935,14 @@
   "src": "tmdb",
   "ts": "2026-11-02",
   "y": 2020
+ },
+ "szerelmes biciklistak|1965": {
+  "imdb": "tt0059777",
+  "kind": "movie",
+  "orig": "Szerelmes biciklisták",
+  "src": "tmdb",
+  "ts": "2026-12-01",
+  "y": 1965
  },
  "szerelmes szakacs 1001 receptje|1996": {
   "imdb": "tt0117050",
@@ -19486,6 +19709,14 @@
   "src": "tmdb",
   "ts": "2026-11-24"
  },
+ "tartotiszt|2013": {
+  "imdb": "tt4126248",
+  "kind": "movie",
+  "orig": "A tartótiszt",
+  "src": "tmdb",
+  "ts": "2026-12-01",
+  "y": 2013
+ },
  "tarzan legendaja|2016": {
   "imdb": "tt0918940",
   "kind": "movie",
@@ -19851,6 +20082,14 @@
   "ts": "2026-11-28",
   "y": 1999
  },
+ "test|2001": {
+  "imdb": "tt0201485",
+  "kind": "movie",
+  "orig": "The Body",
+  "src": "tmdb",
+  "ts": "2026-12-01",
+  "y": 2001
+ },
  "tetovalt lany|2011": {
   "imdb": "tt1568346",
   "kind": "movie",
@@ -20011,6 +20250,12 @@
   "src": "tmdb",
   "ts": "2026-10-23",
   "y": 2008
+ },
+ "titkok konyvtara a szent landzsa kuldetes|2004": {
+  "imdb": null,
+  "kind": "tv",
+  "src": "tmdb",
+  "ts": "2026-12-01"
  },
  "titkos kert|2020": {
   "imdb": "tt2702920",
@@ -20447,6 +20692,14 @@
   "src": "tmdb",
   "ts": "2026-10-25",
   "y": 2014
+ },
+ "transformers|2007": {
+  "imdb": "tt0418279",
+  "kind": "movie",
+  "orig": "Transformers",
+  "src": "tmdb",
+  "ts": "2026-12-01",
+  "y": 2007
  },
  "transporter a szallito orokseg|2015": {
   "imdb": null,
@@ -21379,7 +21632,7 @@
  "vajdasag kincsenek orzoi|2021": {
   "imdb": null,
   "src": "tmdb",
-  "ts": "2026-11-24"
+  "ts": "2026-12-01"
  },
  "vajdasagi triptichon a taj|2020": {
   "imdb": null,
@@ -22343,6 +22596,14 @@
   "src": "tmdb",
   "ts": "2026-10-22",
   "y": 1984
+ },
+ "voros hajnal|2012": {
+  "imdb": "tt1234719",
+  "kind": "movie",
+  "orig": "Red Dawn",
+  "src": "tmdb",
+  "ts": "2026-12-01",
+  "y": 2012
  },
  "voros sarkany|2002": {
   "imdb": "tt0289765",
