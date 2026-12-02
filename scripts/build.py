@@ -230,7 +230,12 @@ GOOD = re.compile(r"film|vígjáték|thriller|western|dráma|krimi|akció|horror
                   r"sci-fi|fantasy|romantikus|musical|háborús|életrajzi|történelmi|családi|misztikus|"
                   r"katasztrófa|paródia|szatíra|noir|szörny|music|komédia", re.I)
 KID = re.compile(r"animációs|családi|mese|rajzfilm|bábfilm", re.I)
-KID_GENRES = {16, 10751}  # TMDb: animációs, családi
+
+def kid_by_genres(g):
+    """Animációs mindig mese; a "családi" csak ha nem romantikus, tévéfilm vagy dráma
+    (a TMDb a karácsonyi romantikus tévéfilmeket is családinak jelöli)."""
+    g = set(g)
+    return 16 in g or (10751 in g and not g & {10749, 10770, 18})
 NOT_FILM_TITLE = re.compile(r"^(labdarúgás|tenisz|snooker|forma[- ]1|műsorszünet|képújság)", re.I)
 
 
@@ -502,7 +507,7 @@ def main():
                 "imdb": tt, "orig": m.get("orig"), "rating": r[0] if r else None, "votes": r[1] if r else 0,
                 "wl": bool(watch and tt in watch), "seen": tt in seen if tt else False,
                 "blocked": blocked(code, ev["title"], ev["start"]),
-                "kid": bool(KID.search(ev["desc"]) or (tt and KID_GENRES & set(matcher.genres(tt)))),
+                "kid": bool(KID.search(ev["desc"]) or (tt and kid_by_genres(matcher.genres(tt)))),
             })
     matcher.save()
     log(f"  {len(films)} filmvetítés, TMDb-hívás: {matcher.tmdb_calls}")
