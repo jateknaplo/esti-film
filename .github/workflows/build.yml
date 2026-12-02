@@ -54,7 +54,7 @@ jobs:
         run: |
           git config user.name "esti-film bot"
           git config user.email "actions@users.noreply.github.com"
-          git add cache/matches.json cache/hu_index.json.gz cache/hu_index.json.gz.date
+          git add cache/matches.json cache/genres.json cache/hu_index.json.gz cache/hu_index.json.gz.date
           if git diff --cached --quiet; then
             echo "nincs változás"
           else

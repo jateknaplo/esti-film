@@ -230,6 +230,7 @@ GOOD = re.compile(r"film|vígjáték|thriller|western|dráma|krimi|akció|horror
                   r"sci-fi|fantasy|romantikus|musical|háborús|életrajzi|történelmi|családi|misztikus|"
                   r"katasztrófa|paródia|szatíra|noir|szörny|music|komédia", re.I)
 KID = re.compile(r"animációs|családi|mese|rajzfilm|bábfilm", re.I)
+KID_GENRES = {16, 10751}  # TMDb: animációs, családi
 NOT_FILM_TITLE = re.compile(r"^(labdarúgás|tenisz|snooker|forma[- ]1|műsorszünet|képújság)", re.I)
 
 
@@ -263,6 +264,7 @@ class Matcher:
         self.index = None
         self.tmdb_calls = 0
         self.tmdb_dead = False
+        self._genres = None
 
     @staticmethod
     def _mkey(k):
@@ -398,8 +400,21 @@ class Matcher:
         self.cache[k] = m
         return m
 
+    def genres(self, tt):
+        """TMDb műfaj-azonosítók egy IMDb-filmhez (cache/genres.json); a műsorújság műfajsora
+        sokszor csak "vígjáték" ott is, ahol a TMDb családi filmnek tartja (pl. Egértanya)."""
+        if self._genres is None:
+            self._genres = load_json(P("cache", "genres.json"), {})
+        if tt not in self._genres and self.key and not self.offline and not self.tmdb_dead:
+            res = self._tmdb(f"/find/{tt}", external_source="imdb_id")
+            if res is not None:
+                self._genres[tt] = sorted({g for m in res.get("movie_results", []) for g in m.get("genre_ids", [])})
+        return self._genres.get(tt, [])
+
     def save(self):
         save_json(P("cache", "matches.json"), self.cache)
+        if self._genres is not None:
+            save_json(P("cache", "genres.json"), self._genres)
 
 
 # ---------------------------------------------------------------- tiltólista
@@ -487,7 +502,7 @@ def main():
                 "imdb": tt, "orig": m.get("orig"), "rating": r[0] if r else None, "votes": r[1] if r else 0,
                 "wl": bool(watch and tt in watch), "seen": tt in seen if tt else False,
                 "blocked": blocked(code, ev["title"], ev["start"]),
-                "kid": bool(KID.search(ev["desc"])),
+                "kid": bool(KID.search(ev["desc"]) or (tt and KID_GENRES & set(matcher.genres(tt)))),
             })
     matcher.save()
     log(f"  {len(films)} filmvetítés, TMDb-hívás: {matcher.tmdb_calls}")
