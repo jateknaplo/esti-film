@@ -2667,6 +2667,14 @@
   "ts": "2026-11-16",
   "y": 2013
  },
+ "blackhat|2015": {
+  "imdb": "tt2717822",
+  "kind": "movie",
+  "orig": "Blackhat",
+  "src": "tmdb",
+  "ts": "2026-12-03",
+  "y": 2015
+ },
  "blackjack|1998": {
   "imdb": "tt0126816",
   "kind": "movie",
@@ -2818,6 +2826,14 @@
   "src": "tmdb",
   "ts": "2026-11-09",
   "y": 2012
+ },
+ "bornyakuak|2005": {
+  "imdb": "tt0418763",
+  "kind": "movie",
+  "orig": "Jarhead",
+  "src": "tmdb",
+  "ts": "2026-12-03",
+  "y": 2005
  },
  "bortonbe tores|2024": {
   "imdb": "tt30254708",
@@ -3836,6 +3852,14 @@
   "kind": "tv",
   "src": "tmdb",
   "ts": "2026-10-24"
+ },
+ "csillagkapu kontinuum|2008": {
+  "imdb": "tt0929629",
+  "kind": "movie",
+  "orig": "Stargate: Continuum",
+  "src": "tmdb",
+  "ts": "2026-12-03",
+  "y": 2008
  },
  "csillagkozi invazio|1997": {
   "imdb": "tt0120201",
@@ -5416,6 +5440,14 @@
   "ts": "2026-11-04",
   "y": 2005
  },
+ "elso ketszaz evem|1985": {
+  "imdb": "tt0089083",
+  "kind": "movie",
+  "orig": "Első kétszáz évem",
+  "src": "tmdb",
+  "ts": "2026-12-03",
+  "y": 1985
+ },
  "elso lovag|1995": {
   "imdb": "tt0113071",
   "kind": "movie",
@@ -6335,6 +6367,14 @@
   "ts": "2026-11-11",
   "y": 1994
  },
+ "fel labbal a paradicsomban|1991": {
+  "imdb": "tt0102667",
+  "kind": "movie",
+  "orig": "Un piede in paradiso",
+  "src": "tmdb",
+  "ts": "2026-12-03",
+  "y": 1991
+ },
  "felaldozh4tok|2023": {
   "imdb": "tt3291150",
   "kind": "movie",
@@ -6953,7 +6993,7 @@
  "garas dezso portre|2002": {
   "imdb": null,
   "src": "tmdb",
-  "ts": "2026-11-25"
+  "ts": "2026-12-03"
  },
  "garazsvasari rejtelyek csillogo gyemantok|2014": {
   "imdb": "tt3106464",
@@ -7023,7 +7063,7 @@
  "gengszterzsaruk 2|2025": {
   "imdb": null,
   "src": "tmdb",
-  "ts": "2026-11-26"
+  "ts": "2026-12-03"
  },
  "gengszterzsaruk pantera|2025": {
   "imdb": "tt8008948",
@@ -7931,6 +7971,14 @@
   "ts": "2026-10-25",
   "y": 2006
  },
+ "halalos iramban|2001": {
+  "imdb": "tt0232500",
+  "kind": "movie",
+  "orig": "The Fast and the Furious",
+  "src": "tmdb",
+  "ts": "2026-12-03",
+  "y": 2001
+ },
  "halalos iram|2009": {
   "imdb": "tt1013752",
   "kind": "movie",
@@ -8044,6 +8092,14 @@
   "src": "tmdb",
   "ts": "2026-10-26",
   "y": 2008
+ },
+ "hang nelkul 2|2020": {
+  "imdb": "tt8332922",
+  "kind": "movie",
+  "orig": "A Quiet Place Part II",
+  "src": "tmdb",
+  "ts": "2026-12-03",
+  "y": 2021
  },
  "hang nelkul|2018": {
   "imdb": "tt6644200",
@@ -8617,6 +8673,14 @@
   "ts": "2026-10-26",
   "y": 2022
  },
+ "herceg menyasszonya|1987": {
+  "imdb": "tt0093779",
+  "kind": "movie",
+  "orig": "The Princess Bride",
+  "src": "tmdb",
+  "ts": "2026-12-03",
+  "y": 1987
+ },
  "herceg|2021": {
   "imdb": "tt11204094",
   "kind": "movie",
@@ -8806,7 +8870,7 @@
  "hivatlanok harmadik fejezet|2026": {
   "imdb": null,
   "src": "tmdb",
-  "ts": "2026-10-22"
+  "ts": "2026-12-03"
  },
  "hivatlanok masodik fejezet|2024": {
   "imdb": "tt28671344",
@@ -10730,6 +10794,14 @@
   "ts": "2026-11-24",
   "y": 2019
  },
+ "kedves telapo|2024": {
+  "imdb": "tt2396431",
+  "kind": "movie",
+  "orig": "Dear Santa",
+  "src": "tmdb",
+  "ts": "2026-12-03",
+  "y": 2024
+ },
  "kegyenc fegyenc|2007": {
   "imdb": "tt0490086",
   "kind": "movie",
@@ -11609,6 +11681,14 @@
   "src": "tmdb",
   "ts": "2026-11-07",
   "y": 2023
+ },
+ "kod|2007": {
+  "imdb": "tt0884328",
+  "kind": "movie",
+  "orig": "The Mist",
+  "src": "tmdb",
+  "ts": "2026-12-03",
+  "y": 2007
  },
  "kojot negy lelke|2023": {
   "imdb": "tt11736638",
@@ -12779,6 +12859,14 @@
   "ts": "2026-11-08",
   "y": 1993
  },
+ "lopakodo|2005": {
+  "imdb": "tt0382992",
+  "kind": "movie",
+  "orig": "Stealth",
+  "src": "tmdb",
+  "ts": "2026-12-03",
+  "y": 2005
+ },
  "lopas muveszete|2013": {
   "imdb": "tt2172985",
   "kind": "movie",
@@ -13900,6 +13988,14 @@
   "src": "tmdb",
   "ts": "2026-10-22"
  },
+ "mersekelt egov|1970": {
+  "imdb": "tt0066072",
+  "kind": "movie",
+  "orig": "Mérsékelt égöv",
+  "src": "tmdb",
+  "ts": "2026-12-03",
+  "y": 1970
+ },
  "mese a 12 talalatrol|1956": {
   "imdb": "tt0049497",
   "kind": "movie",
@@ -14113,6 +14209,14 @@
   "ts": "2026-11-07",
   "y": 2018
  },
+ "milliardos valtsagdij|2016": {
+  "imdb": "tt2782844",
+  "kind": "movie",
+  "orig": "Take Down",
+  "src": "tmdb",
+  "ts": "2026-12-03",
+  "y": 2016
+ },
  "milliokert a pokolba|2001": {
   "imdb": "tt0233142",
   "kind": "movie",
@@ -14208,6 +14312,14 @@
   "src": "tmdb",
   "ts": "2026-11-12",
   "y": 1999
+ },
+ "mint a kamfor|1998": {
+  "imdb": "tt0120780",
+  "kind": "movie",
+  "orig": "Out of Sight",
+  "src": "tmdb",
+  "ts": "2026-12-03",
+  "y": 1998
  },
  "mint a villam|1990": {
   "imdb": "tt0099371",
@@ -14308,7 +14420,7 @@
  "mondani a mondhatatlant ellie wiesel uzenete|1996": {
   "imdb": null,
   "src": "tmdb",
-  "ts": "2026-11-26"
+  "ts": "2026-12-03"
  },
  "monster hunter szornybirodalom|2020": {
   "imdb": "tt6475714",
@@ -14357,6 +14469,14 @@
   "src": "tmdb",
   "ts": "2026-11-11",
   "y": 2022
+ },
+ "mortal kombat 2 a masodik menet|1997": {
+  "imdb": "tt0119707",
+  "kind": "movie",
+  "orig": "Mortal Kombat: Annihilation",
+  "src": "tmdb",
+  "ts": "2026-12-03",
+  "y": 1997
  },
  "mortal kombat|2021": {
   "imdb": "tt0293429",
@@ -14994,7 +15114,7 @@
  "night board|2026": {
   "imdb": null,
   "src": "tmdb",
-  "ts": "2026-11-26"
+  "ts": "2026-12-03"
  },
  "niko az unikornis|1998": {
   "imdb": "tt0119782",
@@ -15110,6 +15230,14 @@
   "ts": "2026-11-23",
   "y": 1960
  },
+ "november man|2014": {
+  "imdb": "tt2402157",
+  "kind": "movie",
+  "orig": "The November Man",
+  "src": "tmdb",
+  "ts": "2026-12-03",
+  "y": 2014
+ },
  "nulladik nap|2007": {
   "imdb": "tt0768183",
   "kind": "movie",
@@ -15133,6 +15261,14 @@
   "src": "tmdb",
   "ts": "2026-11-12",
   "y": 2001
+ },
+ "nyakorv|2005": {
+  "imdb": "tt0342258",
+  "kind": "movie",
+  "orig": "Unleashed",
+  "src": "tmdb",
+  "ts": "2026-12-03",
+  "y": 2005
  },
  "nyar del franciaorszagban|2016": {
   "imdb": "tt5834762",
@@ -15373,6 +15509,14 @@
   "orig": "Runaway Bride",
   "src": "tmdb",
   "ts": "2026-10-26",
+  "y": 1999
+ },
+ "oltari volegeny|1999": {
+  "imdb": "tt0120596",
+  "kind": "movie",
+  "orig": "The Bachelor",
+  "src": "tmdb",
+  "ts": "2026-12-03",
   "y": 1999
  },
  "olve vagy halva|1990": {
@@ -16232,6 +16376,14 @@
   "ts": "2026-10-22",
   "y": 1980
  },
+ "piedone hongkongban|1975": {
+  "imdb": "tt0073541",
+  "kind": "movie",
+  "orig": "Piedone a Hong Kong",
+  "src": "tmdb",
+  "ts": "2026-12-03",
+  "y": 1975
+ },
  "pillango hatas|2004": {
   "imdb": "tt0289879",
   "kind": "movie",
@@ -16255,6 +16407,14 @@
   "src": "tmdb",
   "ts": "2026-11-13",
   "y": 2002
+ },
+ "pillango|2017": {
+  "imdb": "tt5093026",
+  "kind": "movie",
+  "orig": "Papillon",
+  "src": "tmdb",
+  "ts": "2026-12-03",
+  "y": 2017
  },
  "piszkos alku|1986": {
   "imdb": "tt0091828",
@@ -16596,6 +16756,14 @@
   "src": "tmdb",
   "ts": "2026-10-29",
   "y": 2007
+ },
+ "probaut|1961": {
+  "imdb": "tt0173074",
+  "kind": "movie",
+  "orig": "Próbaút",
+  "src": "tmdb",
+  "ts": "2026-12-03",
+  "y": 1961
  },
  "professzor|2003": {
   "imdb": "tt0323531",
@@ -19355,6 +19523,14 @@
   "ts": "2026-10-26",
   "y": 2023
  },
+ "szines fatyol|2006": {
+  "imdb": "tt0446755",
+  "kind": "movie",
+  "orig": "The Painted Veil",
+  "src": "tmdb",
+  "ts": "2026-12-03",
+  "y": 2006
+ },
  "szinglilet a fellegek felett|2017": {
   "imdb": "tt6968356",
   "kind": "movie",
@@ -19941,7 +20117,7 @@
  "tart kapukkal|2014": {
   "imdb": null,
   "src": "tmdb",
-  "ts": "2026-11-24"
+  "ts": "2026-12-03"
  },
  "tartotiszt|2013": {
   "imdb": "tt4126248",
@@ -21879,6 +22055,14 @@
   "ts": "2026-10-30",
   "y": 1951
  },
+ "vagdalthus hadmuvelet|2021": {
+  "imdb": "tt1879016",
+  "kind": "movie",
+  "orig": "Operation Mincemeat",
+  "src": "tmdb",
+  "ts": "2026-12-03",
+  "y": 2022
+ },
  "vagyak szigete|2020": {
   "imdb": "tt0983946",
   "kind": "movie",
@@ -22886,6 +23070,14 @@
   "src": "tmdb",
   "ts": "2026-10-28",
   "y": 2025
+ },
+ "voros tinta|1959": {
+  "imdb": "tt0053427",
+  "kind": "movie",
+  "orig": "Vörös tinta",
+  "src": "tmdb",
+  "ts": "2026-12-03",
+  "y": 1960
  },
  "voros vereb|2018": {
   "imdb": "tt2873282",
