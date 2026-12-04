@@ -60,6 +60,14 @@
   "ts": "2026-10-25",
   "y": 2010
  },
+ "13 harcos|1999": {
+  "imdb": "tt0120657",
+  "kind": "movie",
+  "orig": "The 13th Warrior",
+  "src": "tmdb",
+  "ts": "2026-12-04",
+  "y": 1999
+ },
  "13 ora bengazi titkos katonai|2016": {
   "imdb": "tt4172430",
   "kind": "movie",
@@ -414,6 +422,14 @@
   "src": "tmdb",
   "ts": "2026-10-22",
   "y": 1991
+ },
+ "addig jar a korso a kutra|2001": {
+  "imdb": "tt0243493",
+  "kind": "movie",
+  "orig": "Le Placard",
+  "src": "tmdb",
+  "ts": "2026-12-04",
+  "y": 2001
  },
  "adele es a mumiak rejtelye|2009": {
   "imdb": "tt1179025",
@@ -2172,6 +2188,15 @@
   "ts": "2026-11-16",
   "y": 2002
  },
+ "beavatott sorozat a huseges|2016": {
+  "imdb": "tt3410834",
+  "kind": "movie",
+  "orig": "The Divergent Series: Allegiant",
+  "src": "index",
+  "tmdb_tried": true,
+  "ts": "2026-12-04",
+  "y": 2016
+ },
  "beavatott sorozat a lazado|2015": {
   "imdb": "tt2908446",
   "kind": "movie",
@@ -2305,6 +2330,14 @@
   "src": "index",
   "tmdb_tried": true,
   "ts": "2026-10-22",
+  "y": 2013
+ },
+ "behalozva|2013": {
+  "imdb": "tt2218003",
+  "kind": "movie",
+  "orig": "Closed Circuit",
+  "src": "tmdb",
+  "ts": "2026-12-04",
   "y": 2013
  },
  "bekakiralyfi|2001": {
@@ -3094,6 +3127,14 @@
   "src": "tmdb",
   "ts": "2026-10-24",
   "y": 2005
+ },
+ "bukas hitler utolso napjai|2004": {
+  "imdb": "tt0363163",
+  "kind": "movie",
+  "orig": "Der Untergang",
+  "src": "tmdb",
+  "ts": "2026-12-04",
+  "y": 2004
  },
  "buliszerviz|2002": {
   "imdb": "tt0283111",
@@ -4763,7 +4804,7 @@
  "egy ev parhuzamos emlekezesek 1944 marcius 19 rol|2014": {
   "imdb": null,
   "src": "tmdb",
-  "ts": "2026-11-27"
+  "ts": "2026-12-04"
  },
  "egy fiurol|2002": {
   "imdb": "tt0276751",
@@ -5625,6 +5666,14 @@
   "src": "tmdb",
   "ts": "2026-11-07",
   "y": 2021
+ },
+ "emlekezz ram|2010": {
+  "imdb": "tt1403981",
+  "kind": "movie",
+  "orig": "Remember Me",
+  "src": "tmdb",
+  "ts": "2026-12-04",
+  "y": 2010
  },
  "emlekezzunk 56 ra|2026": {
   "imdb": null,
@@ -7381,6 +7430,14 @@
   "src": "tmdb",
   "ts": "2026-11-20"
  },
+ "gyerekgyilkossagok|1993": {
+  "imdb": "tt0107064",
+  "kind": "movie",
+  "orig": "Gyerekgyilkosságok",
+  "src": "tmdb",
+  "ts": "2026-12-04",
+  "y": 1993
+ },
  "gyertek el a nevnapomra|1983": {
   "imdb": "tt0085631",
   "kind": "movie",
@@ -8866,6 +8923,14 @@
   "src": "tmdb",
   "ts": "2026-11-25",
   "y": 1999
+ },
+ "hivatlan vendeg|1983": {
+  "imdb": "tt0084841",
+  "kind": "movie",
+  "orig": "Un chien dans un jeu de quilles",
+  "src": "tmdb",
+  "ts": "2026-12-04",
+  "y": 1983
  },
  "hivatlanok harmadik fejezet|2026": {
   "imdb": null,
@@ -10455,7 +10520,7 @@
  "karacsony miatt nyitva|2015": {
   "imdb": null,
   "src": "tmdb",
-  "ts": "2026-11-27"
+  "ts": "2026-12-04"
  },
  "karacsony springdale ben|2018": {
   "imdb": "tt9168416",
@@ -10914,6 +10979,14 @@
   "ts": "2026-10-29",
   "y": 2014
  },
+ "kelly hosei|1970": {
+  "imdb": "tt0065938",
+  "kind": "movie",
+  "orig": "Kelly's Heroes",
+  "src": "tmdb",
+  "ts": "2026-12-04",
+  "y": 1970
+ },
  "kemek mint mi|1985": {
   "imdb": "tt0090056",
   "kind": "movie",
@@ -11204,6 +11277,14 @@
   "src": "tmdb",
   "ts": "2026-11-29",
   "y": 2003
+ },
+ "ki van a tojasban|1973": {
+  "imdb": "tt0196670",
+  "kind": "movie",
+  "orig": "Ki van a tojásban?",
+  "src": "tmdb",
+  "ts": "2026-12-04",
+  "y": 1974
  },
  "ki volt vajda janos titokzatos ginaja|2004": {
   "imdb": null,
@@ -12324,6 +12405,14 @@
   "ts": "2026-10-22",
   "y": 2006
  },
+ "lanyok porazon|1970": {
+  "imdb": "tt0065848",
+  "kind": "movie",
+  "orig": "L'Homme orchestre",
+  "src": "tmdb",
+  "ts": "2026-12-04",
+  "y": 1970
+ },
  "lanytesok|2015": {
   "imdb": "tt1850457",
   "kind": "movie",
@@ -13300,7 +13389,7 @@
  "mandela|2013": {
   "imdb": null,
   "src": "tmdb",
-  "ts": "2026-11-01"
+  "ts": "2026-12-04"
  },
  "mandzsuriai jelolt|2004": {
   "imdb": "tt0368008",
@@ -15156,6 +15245,14 @@
   "ts": "2026-10-31",
   "y": 1984
  },
+ "nindzsagyilkos|2009": {
+  "imdb": "tt1186367",
+  "kind": "movie",
+  "orig": "Ninja Assassin",
+  "src": "tmdb",
+  "ts": "2026-12-04",
+  "y": 2009
+ },
  "nindzsa|2009": {
   "imdb": "tt1182921",
   "kind": "movie",
@@ -15462,6 +15559,14 @@
   "ts": "2026-11-13",
   "y": 1971
  },
+ "olajralepes|1978": {
+  "imdb": "tt0077295",
+  "kind": "movie",
+  "orig": "La Carapate",
+  "src": "tmdb",
+  "ts": "2026-12-04",
+  "y": 1978
+ },
  "olasz melo|2003": {
   "imdb": "tt0317740",
   "kind": "movie",
@@ -15757,6 +15862,14 @@
   "ts": "2026-11-18",
   "y": 2014
  },
+ "orszaguti diszko|1989": {
+  "imdb": "tt0098206",
+  "kind": "movie",
+  "orig": "Road House",
+  "src": "tmdb",
+  "ts": "2026-12-04",
+  "y": 1989
+ },
  "orult dilis szerelem|2011": {
   "imdb": "tt1570728",
   "kind": "movie",
@@ -15916,6 +16029,14 @@
   "tmdb_tried": true,
   "ts": "2026-11-29",
   "y": 1993
+ },
+ "ozvegy menyasszonyok|1964": {
+  "imdb": "tt0058788",
+  "kind": "movie",
+  "orig": "Özvegy menyasszonyok",
+  "src": "tmdb",
+  "ts": "2026-12-04",
+  "y": 1964
  },
  "p s i love you|2007": {
   "imdb": "tt0431308",
@@ -17712,6 +17833,14 @@
   "ts": "2026-11-29",
   "y": 2024
  },
+ "saman|1977": {
+  "imdb": "tt0152796",
+  "kind": "movie",
+  "orig": "Sámán",
+  "src": "tmdb",
+  "ts": "2026-12-04",
+  "y": 1977
+ },
  "sammy nagy kalandja menekules a paradicsombol|2012": {
   "imdb": "tt2288005",
   "kind": "movie",
@@ -18650,7 +18779,7 @@
  "szabaditsatok ki willy t 3 a mentoakcio|1997": {
   "imdb": null,
   "src": "tmdb",
-  "ts": "2026-11-27"
+  "ts": "2026-12-04"
  },
  "szabaditsatok ki willyt 2|1995": {
   "imdb": "tt0113114",
@@ -19328,6 +19457,14 @@
   "src": "tmdb",
   "ts": "2026-11-02",
   "y": 2020
+ },
+ "szerelmek napraforgo volgyben|2021": {
+  "imdb": "tt14107648",
+  "kind": "movie",
+  "orig": "Love Stories in Sunflower Valley",
+  "src": "tmdb",
+  "ts": "2026-12-04",
+  "y": 2021
  },
  "szerelmes biciklistak|1965": {
   "imdb": "tt0059777",
@@ -20259,7 +20396,7 @@
  "teleshop|2025": {
   "imdb": null,
   "src": "tmdb",
-  "ts": "2026-11-27"
+  "ts": "2026-12-04"
  },
  "teleshop|2026": {
   "imdb": null,
@@ -20707,6 +20844,14 @@
   "src": "tmdb",
   "ts": "2026-11-12",
   "y": 2022
+ },
+ "tobb mint kertesz|2025": {
+  "imdb": "tt30973842",
+  "kind": "movie",
+  "orig": "Le Jardinier",
+  "src": "tmdb",
+  "ts": "2026-12-04",
+  "y": 2025
  },
  "tok allat|2001": {
   "imdb": "tt0255798",
@@ -21401,6 +21546,14 @@
   "src": "tmdb",
   "ts": "2026-11-08",
   "y": 2007
+ },
+ "tuzparancs|1996": {
+  "imdb": "tt0116253",
+  "kind": "movie",
+  "orig": "Executive Decision",
+  "src": "tmdb",
+  "ts": "2026-12-04",
+  "y": 1996
  },
  "twisters vegzetes vihar|2024": {
   "imdb": "tt12584954",
@@ -22961,6 +23114,14 @@
   "src": "tmdb",
   "ts": "2026-11-27",
   "y": 2010
+ },
+ "vitathatatlan 4 piszkos jatszma|2016": {
+  "imdb": "tt3344680",
+  "kind": "movie",
+  "orig": "Boyka: Undisputed IV",
+  "src": "tmdb",
+  "ts": "2026-12-04",
+  "y": 2016
  },
  "vitathatatlan|2002": {
   "imdb": "tt0281322",
