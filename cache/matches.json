@@ -28,6 +28,14 @@
   "src": "tmdb",
   "ts": "2026-11-20"
  },
+ "109 utas|2008": {
+  "imdb": "tt0449487",
+  "kind": "movie",
+  "orig": "Passengers",
+  "src": "tmdb",
+  "ts": "2026-12-05",
+  "y": 2008
+ },
  "12 katona|2018": {
   "imdb": "tt1413492",
   "kind": "movie",
@@ -1029,6 +1037,14 @@
   "src": "tmdb",
   "ts": "2026-11-07",
   "y": 2023
+ },
+ "alvilag professzora|1969": {
+  "imdb": "tt0064009",
+  "kind": "movie",
+  "orig": "Az alvilág professzora",
+  "src": "tmdb",
+  "ts": "2026-12-05",
+  "y": 1969
  },
  "alvin es a mokusok a mokas menet|2015": {
   "imdb": "tt2974918",
@@ -2483,6 +2499,14 @@
   "ts": "2026-10-30",
   "y": 2019
  },
+ "bergyilkosok|1995": {
+  "imdb": "tt0112401",
+  "kind": "movie",
+  "orig": "Assassins",
+  "src": "tmdb",
+  "ts": "2026-12-05",
+  "y": 1995
+ },
  "bergyilkos|1991": {
   "imdb": "tt0102045",
   "kind": "movie",
@@ -2546,6 +2570,11 @@
   "src": "tmdb",
   "ts": "2026-10-22",
   "y": 1974
+ },
+ "beszelgetes balazsovits lajossal|2002": {
+  "imdb": null,
+  "src": "tmdb",
+  "ts": "2026-12-05"
  },
  "betalal a szerelem|2022": {
   "imdb": "tt14490594",
@@ -2875,6 +2904,14 @@
   "src": "tmdb",
   "ts": "2026-11-08",
   "y": 2024
+ },
+ "bortonregeny|2012": {
+  "imdb": "tt1567609",
+  "kind": "movie",
+  "orig": "Get the Gringo",
+  "src": "tmdb",
+  "ts": "2026-12-05",
+  "y": 2012
  },
  "bortonvonat yumaba|2007": {
   "imdb": "tt0381849",
@@ -5417,6 +5454,14 @@
   "ts": "2026-10-22",
   "y": 2013
  },
+ "elnok zsoldosa|2000": {
+  "imdb": "tt0234516",
+  "kind": "movie",
+  "orig": "The President's Man",
+  "src": "tmdb",
+  "ts": "2026-12-05",
+  "y": 2000
+ },
  "elnokcsemete|1996": {
   "imdb": "tt0116311",
   "kind": "movie",
@@ -6416,6 +6461,14 @@
   "ts": "2026-11-11",
   "y": 1994
  },
+ "fel a fejjel|1954": {
+  "imdb": "tt0046971",
+  "kind": "movie",
+  "orig": "Fel a fejjel",
+  "src": "tmdb",
+  "ts": "2026-12-05",
+  "y": 1954
+ },
  "fel labbal a paradicsomban|1991": {
   "imdb": "tt0102667",
   "kind": "movie",
@@ -6752,6 +6805,14 @@
   "imdb": null,
   "src": "tmdb",
   "ts": "2026-11-01"
+ },
+ "florence a tokeletlen hang|2016": {
+  "imdb": "tt4136084",
+  "kind": "movie",
+  "orig": "Florence Foster Jenkins",
+  "src": "tmdb",
+  "ts": "2026-12-05",
+  "y": 2016
  },
  "flyboys egi lovagok|2006": {
   "imdb": "tt0454824",
@@ -7137,6 +7198,14 @@
   "src": "tmdb",
   "ts": "2026-12-01",
   "y": 2001
+ },
+ "geppisztolyos predikator|2011": {
+  "imdb": "tt1586752",
+  "kind": "movie",
+  "orig": "Machine Gun Preacher",
+  "src": "tmdb",
+  "ts": "2026-12-05",
+  "y": 2011
  },
  "gep|2013": {
   "imdb": "tt2317225",
@@ -9395,6 +9464,14 @@
   "ts": "2026-10-22",
   "y": 2009
  },
+ "idozsaru|1994": {
+  "imdb": "tt0111438",
+  "kind": "movie",
+  "orig": "Timecop",
+  "src": "tmdb",
+  "ts": "2026-12-05",
+  "y": 1994
+ },
  "igaban|2022": {
   "imdb": "tt49895178",
   "kind": "movie",
@@ -9693,6 +9770,14 @@
   "ts": "2026-11-12",
   "y": 2025
  },
+ "istenek felemelkedese i viharok birodalma|2023": {
+  "imdb": "tt6979756",
+  "kind": "movie",
+  "orig": "封神第一部：朝歌风云",
+  "src": "tmdb",
+  "ts": "2026-12-05",
+  "y": 2023
+ },
  "istenek felemelkedese viharok birodalma|2023": {
   "imdb": "tt6979756",
   "kind": "movie",
@@ -9914,6 +9999,14 @@
   "src": "tmdb",
   "ts": "2026-10-22",
   "y": 1973
+ },
+ "jason bourne|2016": {
+  "imdb": "tt4196776",
+  "kind": "movie",
+  "orig": "Jason Bourne",
+  "src": "tmdb",
+  "ts": "2026-12-05",
+  "y": 2016
  },
  "jatekido|2011": {
   "imdb": "tt1628055",
@@ -11205,6 +11298,11 @@
   "src": "tmdb",
   "ts": "2026-11-18",
   "y": 2014
+ },
+ "ketelkedem tehat vagyok|2010": {
+  "imdb": null,
+  "src": "tmdb",
+  "ts": "2026-12-05"
  },
  "ketten a gyozelemert|2021": {
   "imdb": "tt13605268",
@@ -12833,6 +12931,11 @@
   "src": "tmdb",
   "ts": "2026-11-04",
   "y": 2015
+ },
+ "libahercegno|2022": {
+  "imdb": null,
+  "src": "tmdb",
+  "ts": "2026-12-05"
  },
  "like a child fabian juli|2019": {
   "imdb": "tt11425690",
@@ -15192,6 +15295,15 @@
   "ts": "2026-11-18",
   "y": 2007
  },
+ "nicky a masik fiu|2019": {
+  "imdb": "tt15866904",
+  "kind": "movie",
+  "orig": "Nicky, a másik fiú",
+  "src": "index",
+  "tmdb_tried": true,
+  "ts": "2026-12-05",
+  "y": 2019
+ },
  "nicsak ki beszel|1989": {
   "imdb": "tt0097778",
   "kind": "movie",
@@ -15518,6 +15630,14 @@
   "src": "tmdb",
   "ts": "2026-11-02",
   "y": 2018
+ },
+ "nyulak a ruhatarban|1971": {
+  "imdb": "tt0069036",
+  "kind": "movie",
+  "orig": "Nyulak a ruhatárban",
+  "src": "tmdb",
+  "ts": "2026-12-05",
+  "y": 1971
  },
  "ocean s eight az evszazad atverese|2018": {
   "imdb": "tt5164214",
@@ -18879,6 +18999,14 @@
   "ts": "2026-11-18",
   "y": 2000
  },
+ "szakits ha birsz|2006": {
+  "imdb": "tt0452594",
+  "kind": "movie",
+  "orig": "The Break-Up",
+  "src": "tmdb",
+  "ts": "2026-12-05",
+  "y": 2006
+ },
  "szallito 2|2005": {
   "imdb": "tt0388482",
   "kind": "movie",
@@ -19432,6 +19560,14 @@
   "orig": "Love Map",
   "src": "tmdb",
   "ts": "2026-11-11",
+  "y": 2021
+ },
+ "szerelemvidek|2021": {
+  "imdb": "tt12899520",
+  "kind": "movie",
+  "orig": "Love at the Ranch",
+  "src": "tmdb",
+  "ts": "2026-12-05",
   "y": 2021
  },
  "szerelem|1970": {
@@ -20510,7 +20646,7 @@
  "teriteken a karacsony|2020": {
   "imdb": null,
   "src": "tmdb",
-  "ts": "2026-11-28"
+  "ts": "2026-12-05"
  },
  "teriteken a no|2000": {
   "imdb": "tt0206420",
@@ -22864,6 +23000,15 @@
   "src": "tmdb",
   "ts": "2026-10-23",
   "y": 2024
+ },
+ "verfarkas|2005": {
+  "imdb": "tt0257516",
+  "kind": "movie",
+  "orig": "Cursed",
+  "src": "index",
+  "tmdb_tried": true,
+  "ts": "2026-12-05",
+  "y": 2005
  },
  "veri az ordog a feleseget|1977": {
   "imdb": "tt0076874",
