@@ -1634,6 +1634,14 @@
   "ts": "2026-10-29",
   "y": 2006
  },
+ "arcmas|2011": {
+  "imdb": "tt1536410",
+  "kind": "movie",
+  "orig": "Faces in the Crowd",
+  "src": "tmdb",
+  "ts": "2026-12-08",
+  "y": 2011
+ },
  "argentin szerelmem|2025": {
   "imdb": "tt34937354",
   "kind": "movie",
@@ -2240,6 +2248,14 @@
   "src": "tmdb",
   "ts": "2026-10-29",
   "y": 2001
+ },
+ "barry seal a beszallito|2017": {
+  "imdb": "tt3532216",
+  "kind": "movie",
+  "orig": "American Made",
+  "src": "tmdb",
+  "ts": "2026-12-08",
+  "y": 2017
  },
  "bartok hagyatek|2023": {
   "imdb": null,
@@ -2851,6 +2867,14 @@
   "src": "tmdb",
   "ts": "2026-11-01",
   "y": 2024
+ },
+ "bizalom nelkul|2026": {
+  "imdb": "tt6374142",
+  "kind": "movie",
+  "orig": "Misdirection",
+  "src": "tmdb",
+  "ts": "2026-12-08",
+  "y": 2026
  },
  "bizz bennem|2013": {
   "imdb": "tt2421416",
@@ -3611,6 +3635,14 @@
   "src": "tmdb",
   "ts": "2026-11-02",
   "y": 2013
+ },
+ "commuter nincs kiszallas|2018": {
+  "imdb": "tt1590193",
+  "kind": "movie",
+  "orig": "The Commuter",
+  "src": "tmdb",
+  "ts": "2026-12-08",
+  "y": 2018
  },
  "con air a fegyencjarat|1997": {
   "imdb": "tt0118880",
@@ -4542,6 +4574,12 @@
   "src": "tmdb",
   "ts": "2026-11-22",
   "y": 2012
+ },
+ "dirty dancing piszkos tanc 2|2004": {
+  "imdb": null,
+  "kind": "tv",
+  "src": "tmdb",
+  "ts": "2026-12-08"
  },
  "dirty dancing piszkos tanc|1987": {
   "imdb": "tt0092890",
@@ -5851,6 +5889,14 @@
   "src": "tmdb",
   "ts": "2026-11-08",
   "y": 2007
+ },
+ "elveszett varos|2022": {
+  "imdb": "tt13320622",
+  "kind": "movie",
+  "orig": "The Lost City",
+  "src": "tmdb",
+  "ts": "2026-12-08",
+  "y": 2022
  },
  "elvesztegetett ido|2011": {
   "imdb": "tt1728620",
@@ -9141,6 +9187,14 @@
   "ts": "2026-12-08",
   "y": 1994
  },
+ "herkules es az elveszett kiralysag|1994": {
+  "imdb": "tt0110017",
+  "kind": "movie",
+  "orig": "Hercules and the Lost Kingdom",
+  "src": "tmdb",
+  "ts": "2026-12-08",
+  "y": 1994
+ },
  "herkules legendaja|2014": {
   "imdb": "tt1043726",
   "kind": "movie",
@@ -9901,6 +9955,14 @@
   "src": "tmdb",
   "ts": "2026-11-08",
   "y": 2015
+ },
+ "igazsag napja|1999": {
+  "imdb": "tt0139668",
+  "kind": "movie",
+  "orig": "True Crime",
+  "src": "tmdb",
+  "ts": "2026-12-08",
+  "y": 1999
  },
  "igazsag vedoje|2014": {
   "imdb": "tt3480556",
@@ -11077,7 +11139,7 @@
  "karacsony szelleme|2015": {
   "imdb": null,
   "src": "tmdb",
-  "ts": "2026-11-23"
+  "ts": "2026-12-08"
  },
  "karacsony szelleme|2018": {
   "imdb": "tt8846262",
@@ -11403,6 +11465,14 @@
   "ts": "2026-11-24",
   "y": 2019
  },
+ "kedves john|2010": {
+  "imdb": "tt0989757",
+  "kind": "movie",
+  "orig": "Dear John",
+  "src": "tmdb",
+  "ts": "2026-12-08",
+  "y": 2010
+ },
  "kedves telapo|2024": {
   "imdb": "tt2396431",
   "kind": "movie",
@@ -11677,6 +11747,14 @@
   "src": "tmdb",
   "ts": "2026-10-22",
   "y": 1972
+ },
+ "keresztelo|1967": {
+  "imdb": "tt0061861",
+  "kind": "movie",
+  "orig": "Keresztelő",
+  "src": "tmdb",
+  "ts": "2026-12-08",
+  "y": 1968
  },
  "kereszttuzben|2021": {
   "imdb": "tt12861508",
@@ -12160,7 +12238,7 @@
  "kiskutya karacsonyra|2019": {
   "imdb": null,
   "src": "tmdb",
-  "ts": "2026-11-20"
+  "ts": "2026-12-08"
  },
  "kispalyas szerelem|2012": {
   "imdb": "tt1540128",
@@ -14272,6 +14350,14 @@
   "ts": "2026-11-03",
   "y": 2021
  },
+ "matrix forradalmak|2003": {
+  "imdb": "tt0242653",
+  "kind": "movie",
+  "orig": "The Matrix Revolutions",
+  "src": "tmdb",
+  "ts": "2026-12-08",
+  "y": 2003
+ },
  "matrix ujratoltve|2003": {
   "imdb": "tt0234215",
   "kind": "movie",
@@ -14917,6 +15003,14 @@
   "ts": "2026-12-06",
   "y": 2006
  },
+ "mici neni ket elete|1962": {
+  "imdb": "tt0056238",
+  "kind": "movie",
+  "orig": "Mici néni két élete",
+  "src": "tmdb",
+  "ts": "2026-12-08",
+  "y": 1962
+ },
  "mickey 17|2025": {
   "imdb": "tt12299608",
   "kind": "movie",
@@ -14961,6 +15055,14 @@
   "imdb": null,
   "src": "tmdb",
   "ts": "2026-12-05"
+ },
+ "mikulasne kerestetik|2004": {
+  "imdb": "tt0413900",
+  "kind": "movie",
+  "orig": "Single Santa Seeks Mrs. Claus",
+  "src": "tmdb",
+  "ts": "2026-12-08",
+  "y": 2004
  },
  "milliardos fiuk klubja|2018": {
   "imdb": "tt5179598",
@@ -15498,6 +15600,11 @@
   "src": "tmdb",
   "ts": "2026-11-17"
  },
+ "muzsa csokja kaffka margit bauer ervin|2002": {
+  "imdb": null,
+  "src": "tmdb",
+  "ts": "2026-12-08"
+ },
  "muzsak tuze|2022": {
   "imdb": null,
   "src": "tmdb",
@@ -15997,6 +16104,14 @@
   "src": "tmdb",
   "ts": "2026-10-31",
   "y": 1984
+ },
+ "nincs kiszallas|2025": {
+  "imdb": "tt31727397",
+  "kind": "movie",
+  "orig": "Hostile Takeover",
+  "src": "tmdb",
+  "ts": "2026-12-08",
+  "y": 2025
  },
  "nindzsagyilkos|2009": {
   "imdb": "tt1186367",
@@ -16561,6 +16676,14 @@
   "ts": "2026-11-12",
   "y": 1992
  },
+ "orokbefogadas|1975": {
+  "imdb": "tt0073948",
+  "kind": "movie",
+  "orig": "Örökbefogadás",
+  "src": "tmdb",
+  "ts": "2026-12-08",
+  "y": 1975
+ },
  "orokke a szivemben|2019": {
   "imdb": "tt10791618",
   "kind": "movie",
@@ -16748,6 +16871,14 @@
   "src": "tmdb",
   "ts": "2026-10-24",
   "y": 1999
+ },
+ "oteves jegyesseg|2012": {
+  "imdb": "tt1195478",
+  "kind": "movie",
+  "orig": "The Five-Year Engagement",
+  "src": "tmdb",
+  "ts": "2026-12-08",
+  "y": 2012
  },
  "otodik elem|1997": {
   "imdb": "tt0119116",
@@ -17066,6 +17197,22 @@
   "src": "tmdb",
   "ts": "2026-10-26",
   "y": 2018
+ },
+ "parizs meg varhat|2016": {
+  "imdb": "tt4429194",
+  "kind": "movie",
+  "orig": "Paris Can Wait",
+  "src": "tmdb",
+  "ts": "2026-12-08",
+  "y": 2016
+ },
+ "parizsi futar|2010": {
+  "imdb": "tt1429429",
+  "kind": "movie",
+  "orig": "Coursier",
+  "src": "tmdb",
+  "ts": "2026-12-08",
+  "y": 2010
  },
  "parker|2013": {
   "imdb": "tt1904996",
@@ -18300,6 +18447,14 @@
   "ts": "2026-10-22",
   "y": 1987
  },
+ "robotzsaru|2014": {
+  "imdb": "tt1234721",
+  "kind": "movie",
+  "orig": "RoboCop",
+  "src": "tmdb",
+  "ts": "2026-12-08",
+  "y": 2014
+ },
  "rocketman|2019": {
   "imdb": "tt2066051",
   "kind": "movie",
@@ -18549,6 +18704,14 @@
   "src": "tmdb",
   "ts": "2026-10-24",
   "y": 1996
+ },
+ "rossz szomszedsag 2|2016": {
+  "imdb": "tt4438848",
+  "kind": "movie",
+  "orig": "Neighbors 2: Sorority Rising",
+  "src": "tmdb",
+  "ts": "2026-12-08",
+  "y": 2016
  },
  "rossz tanar|2011": {
   "imdb": "tt1284575",
@@ -19558,6 +19721,11 @@
   "ts": "2026-10-29",
   "y": 1994
  },
+ "street heart beat|1999": {
+  "imdb": null,
+  "src": "tmdb",
+  "ts": "2026-12-08"
+ },
  "streetdance step up 2|2008": {
   "imdb": "tt1023481",
   "kind": "movie",
@@ -19886,6 +20054,14 @@
   "src": "tmdb",
   "ts": "2026-10-26",
   "y": 2017
+ },
+ "szarvak|2013": {
+  "imdb": "tt1528071",
+  "kind": "movie",
+  "orig": "Horns",
+  "src": "tmdb",
+  "ts": "2026-12-08",
+  "y": 2013
  },
  "szava a sziv harcosa|2015": {
   "imdb": "tt4075322",
