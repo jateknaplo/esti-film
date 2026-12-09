@@ -2079,6 +2079,14 @@
   "ts": "2026-11-28",
   "y": 1983
  },
+ "balerina|2016": {
+  "imdb": "tt2261287",
+  "kind": "movie",
+  "orig": "Ballerina",
+  "src": "tmdb",
+  "ts": "2026-12-09",
+  "y": 2016
+ },
  "balerina|2024": {
   "imdb": "tt7181546",
   "kind": "movie",
@@ -2980,6 +2988,11 @@
   "ts": "2026-12-08",
   "y": 2003
  },
+ "boldog karacsonyt|2026": {
+  "imdb": null,
+  "src": "tmdb",
+  "ts": "2026-12-09"
+ },
  "boldogito igen vagy nem|2004": {
   "imdb": "tt0420683",
   "kind": "movie",
@@ -3318,7 +3331,7 @@
  "buddy a karacsonyi juhaszkutya|2014": {
   "imdb": null,
   "src": "tmdb",
-  "ts": "2026-12-02"
+  "ts": "2026-12-09"
  },
  "bujj bujj ordog|1990": {
   "imdb": "tt0100475",
@@ -6417,10 +6430,18 @@
   "ts": "2026-11-12",
   "y": 2010
  },
+ "extazis uncut|2026": {
+  "imdb": "tt43720945",
+  "kind": "movie",
+  "orig": "Extázis Uncut",
+  "src": "tmdb",
+  "ts": "2026-12-09",
+  "y": 2026
+ },
  "ez a pillanatnyi csend az en 80 evem sandor ivan portre|2010": {
   "imdb": null,
   "src": "tmdb",
-  "ts": "2026-12-02"
+  "ts": "2026-12-09"
  },
  "ez a villa elado|1935": {
   "imdb": "tt0026329",
@@ -13013,7 +13034,7 @@
  "kuzdelem egy csatornaert|2013": {
   "imdb": null,
   "src": "tmdb",
-  "ts": "2026-12-02"
+  "ts": "2026-12-09"
  },
  "kythera|2006": {
   "imdb": "tt0833489",
