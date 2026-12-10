@@ -681,6 +681,14 @@
   "ts": "2026-10-23",
   "y": 1969
  },
+ "alfa|2018": {
+  "imdb": "tt4244998",
+  "kind": "movie",
+  "orig": "Alpha",
+  "src": "tmdb",
+  "ts": "2026-12-10",
+  "y": 2018
+ },
  "alfie|2004": {
   "imdb": "tt0375173",
   "kind": "movie",
@@ -2134,6 +2142,14 @@
   "src": "tmdb",
   "ts": "2026-10-22",
   "y": 1982
+ },
+ "bang bang|2024": {
+  "imdb": "tt7132924",
+  "kind": "movie",
+  "orig": "Bang Bang",
+  "src": "tmdb",
+  "ts": "2026-12-10",
+  "y": 2025
  },
  "bang jensen ugy|2008": {
   "imdb": null,
@@ -4492,6 +4508,14 @@
   "ts": "2026-11-10",
   "y": 1986
  },
+ "demonok kozott|2013": {
+  "imdb": "tt1457767",
+  "kind": "movie",
+  "orig": "The Conjuring",
+  "src": "tmdb",
+  "ts": "2026-12-10",
+  "y": 2013
+ },
  "derult egbol apu|2016": {
   "imdb": "tt5078204",
   "kind": "movie",
@@ -5659,6 +5683,15 @@
   "src": "tmdb",
   "ts": "2026-11-24",
   "y": 2018
+ },
+ "ellenallas|2020": {
+  "imdb": "tt6914122",
+  "kind": "movie",
+  "orig": "Resistance",
+  "src": "index",
+  "tmdb_tried": true,
+  "ts": "2026-12-10",
+  "y": 2020
  },
  "ellenallhatatlan|2020": {
   "imdb": "tt9076562",
@@ -7447,7 +7480,7 @@
  "garas dezso portre|2002": {
   "imdb": null,
   "src": "tmdb",
-  "ts": "2026-12-03"
+  "ts": "2026-12-10"
  },
  "garazsvasari rejtelyek csillogo gyemantok|2014": {
   "imdb": "tt3106464",
@@ -7591,6 +7624,14 @@
   "src": "tmdb",
   "ts": "2026-11-16",
   "y": 2024
+ },
+ "gladiator|2000": {
+  "imdb": "tt0172495",
+  "kind": "movie",
+  "orig": "Gladiator",
+  "src": "tmdb",
+  "ts": "2026-12-10",
+  "y": 2000
  },
  "godsend a teremtes klinikaja|2004": {
   "imdb": "tt0335121",
@@ -8611,6 +8652,14 @@
   "ts": "2026-10-27",
   "y": 2018
  },
+ "hangya es a tucsok|2006": {
+  "imdb": "tt1086309",
+  "kind": "movie",
+  "orig": "A hangya és a tücsök",
+  "src": "tmdb",
+  "ts": "2026-12-10",
+  "y": 2007
+ },
  "hanna gyilkos termeszet|2011": {
   "imdb": "tt0993842",
   "kind": "movie",
@@ -9200,6 +9249,14 @@
   "ts": "2026-10-25",
   "y": 2020
  },
+ "herkules es a tuzkarika|1994": {
+  "imdb": "tt0110016",
+  "kind": "movie",
+  "orig": "Hercules and the Circle of Fire",
+  "src": "tmdb",
+  "ts": "2026-12-10",
+  "y": 1994
+ },
  "herkules es az amazonok|1994": {
   "imdb": "tt0110015",
   "kind": "movie",
@@ -9428,7 +9485,7 @@
  "hivatlanok harmadik fejezet|2026": {
   "imdb": null,
   "src": "tmdb",
-  "ts": "2026-12-03"
+  "ts": "2026-12-10"
  },
  "hivatlanok masodik fejezet|2024": {
   "imdb": "tt28671344",
@@ -10694,6 +10751,14 @@
   "ts": "2026-11-01",
   "y": 2025
  },
+ "jobs gondolkozz maskepp|2013": {
+  "imdb": "tt2357129",
+  "kind": "movie",
+  "orig": "Jobs",
+  "src": "tmdb",
+  "ts": "2026-12-10",
+  "y": 2013
+ },
  "jogavarazs|2019": {
   "imdb": "tt10298432",
   "kind": "movie",
@@ -10725,6 +10790,14 @@
   "src": "tmdb",
   "ts": "2026-11-01",
   "y": 2023
+ },
+ "john wick|2014": {
+  "imdb": "tt2911666",
+  "kind": "movie",
+  "orig": "John Wick",
+  "src": "tmdb",
+  "ts": "2026-12-10",
+  "y": 2014
  },
  "johnny english ujratoltve|2011": {
   "imdb": "tt1634122",
@@ -11323,6 +11396,14 @@
   "src": "tmdb",
   "ts": "2026-10-27",
   "y": 2017
+ },
+ "karambol|1964": {
+  "imdb": "tt0058256",
+  "kind": "movie",
+  "orig": "Karambol",
+  "src": "tmdb",
+  "ts": "2026-12-10",
+  "y": 1964
  },
  "karate kolyok 2|1986": {
   "imdb": "tt0091326",
@@ -13175,9 +13256,13 @@
   "y": 2013
  },
  "lathatatlan kotelek|2023": {
-  "imdb": null,
-  "src": "tmdb",
-  "ts": "2026-10-24"
+  "imdb": "tt50359518",
+  "kind": "movie",
+  "orig": "Láthatatlan kötelek",
+  "src": "index",
+  "tmdb_tried": true,
+  "ts": "2026-12-10",
+  "y": 2023
  },
  "latlelet egy korhazrol tetenyi 1956|2017": {
   "imdb": null,
@@ -15109,6 +15194,14 @@
   "ts": "2026-10-24",
   "y": 2001
  },
+ "mimic a judas faj|1997": {
+  "imdb": "tt0119675",
+  "kind": "movie",
+  "orig": "Mimic",
+  "src": "tmdb",
+  "ts": "2026-12-10",
+  "y": 1997
+ },
  "minden vegzet nehez|2003": {
   "imdb": "tt0337741",
   "kind": "movie",
@@ -15752,6 +15845,14 @@
   "ts": "2026-10-22",
   "y": 2010
  },
+ "nagyfonok|1971": {
+  "imdb": "tt0067824",
+  "kind": "movie",
+  "orig": "唐山大兄",
+  "src": "tmdb",
+  "ts": "2026-12-10",
+  "y": 1971
+ },
  "nagyi projekt|2017": {
   "imdb": "tt5687816",
   "kind": "movie",
@@ -16084,7 +16185,7 @@
  "night board|2026": {
   "imdb": null,
   "src": "tmdb",
-  "ts": "2026-12-03"
+  "ts": "2026-12-10"
  },
  "niko az unikornis|1998": {
   "imdb": "tt0119782",
@@ -17362,6 +17463,14 @@
   "ts": "2026-11-25",
   "y": 2008
  },
+ "penge 2|2002": {
+  "imdb": "tt0187738",
+  "kind": "movie",
+  "orig": "Blade II",
+  "src": "tmdb",
+  "ts": "2026-12-10",
+  "y": 2002
+ },
  "penge szentharomsag|2004": {
   "imdb": "tt0359013",
   "kind": "movie",
@@ -18302,6 +18411,14 @@
   "ts": "2026-10-22",
   "y": 2017
  },
+ "renegatok|2022": {
+  "imdb": "tt11696276",
+  "kind": "movie",
+  "orig": "Renegades",
+  "src": "tmdb",
+  "ts": "2026-12-10",
+  "y": 2022
+ },
  "replikans|2001": {
   "imdb": "tt0238552",
   "kind": "movie",
@@ -18913,6 +19030,14 @@
   "tmdb_tried": true,
   "ts": "2026-11-27",
   "y": 2018
+ },
+ "sarkany bosszuja|2005": {
+  "imdb": "tt0427954",
+  "kind": "movie",
+  "orig": "ต้มยำกุ้ง",
+  "src": "tmdb",
+  "ts": "2026-12-10",
+  "y": 2005
  },
  "sarkany bruce lee elete|1993": {
   "imdb": "tt0106770",
@@ -20076,6 +20201,14 @@
   "ts": "2026-10-26",
   "y": 2017
  },
+ "szarnyat vagy combjat|1976": {
+  "imdb": "tt0074103",
+  "kind": "movie",
+  "orig": "L'Aile ou la Cuisse",
+  "src": "tmdb",
+  "ts": "2026-12-10",
+  "y": 1976
+ },
  "szarvak|2013": {
   "imdb": "tt1528071",
   "kind": "movie",
@@ -20454,6 +20587,14 @@
   "ts": "2026-10-26",
   "y": 2021
  },
+ "szerelem hullamhosszan|1993": {
+  "imdb": "tt0108160",
+  "kind": "movie",
+  "orig": "Sleepless in Seattle",
+  "src": "tmdb",
+  "ts": "2026-12-10",
+  "y": 1993
+ },
  "szerelem ize|2021": {
   "imdb": "tt14149826",
   "kind": "movie",
@@ -20533,6 +20674,14 @@
   "src": "tmdb",
   "ts": "2026-11-27",
   "y": 2021
+ },
+ "szerelem teriteken|2022": {
+  "imdb": "tt14713796",
+  "kind": "movie",
+  "orig": "Love for Starters",
+  "src": "tmdb",
+  "ts": "2026-12-10",
+  "y": 2022
  },
  "szerelemjelek|2021": {
   "imdb": "tt13888054",
@@ -21418,7 +21567,7 @@
  "tart kapukkal|2014": {
   "imdb": null,
   "src": "tmdb",
-  "ts": "2026-12-03"
+  "ts": "2026-12-10"
  },
  "tartotiszt|2013": {
   "imdb": "tt4126248",
@@ -22185,6 +22334,14 @@
   "ts": "2026-11-12",
   "y": 2016
  },
+ "tokos tekes|1996": {
+  "imdb": "tt0116778",
+  "kind": "movie",
+  "orig": "Kingpin",
+  "src": "tmdb",
+  "ts": "2026-12-10",
+  "y": 1996
+ },
  "tolmacs|2005": {
   "imdb": "tt0373926",
   "kind": "movie",
@@ -22630,6 +22787,14 @@
   "ts": "2026-11-12",
   "y": 2010
  },
+ "tul mindenen|2003": {
+  "imdb": "tt0266465",
+  "kind": "movie",
+  "orig": "A Man Apart",
+  "src": "tmdb",
+  "ts": "2026-12-10",
+  "y": 2003
+ },
  "tuleles ara|2019": {
   "imdb": "tt7903530",
   "kind": "movie",
@@ -22827,6 +22992,14 @@
   "src": "tmdb",
   "ts": "2026-11-24",
   "y": 1988
+ },
+ "ugyfel|1994": {
+  "imdb": "tt0109446",
+  "kind": "movie",
+  "orig": "The Client",
+  "src": "tmdb",
+  "ts": "2026-12-10",
+  "y": 1994
  },
  "ugynok elete belugyi oktatas a kadar korszakban|2004": {
   "imdb": "tt1296472",
@@ -24128,6 +24301,14 @@
   "src": "tmdb",
   "ts": "2026-11-02"
  },
+ "verszerzodes|1983": {
+  "imdb": "tt0084878",
+  "kind": "movie",
+  "orig": "Vérszerzödés",
+  "src": "tmdb",
+  "ts": "2026-12-10",
+  "y": 1983
+ },
  "verszomjas terror varosa|2016": {
   "imdb": "tt4291700",
   "kind": "movie",
@@ -24571,6 +24752,14 @@
   "src": "tmdb",
   "ts": "2026-11-03",
   "y": 2008
+ },
+ "warcraft a kezdetek|2016": {
+  "imdb": "tt0803096",
+  "kind": "movie",
+  "orig": "Warcraft",
+  "src": "tmdb",
+  "ts": "2026-12-10",
+  "y": 2016
  },
  "warrior a vegso menet|2011": {
   "imdb": "tt1291584",
