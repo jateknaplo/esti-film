@@ -391,6 +391,14 @@
   "ts": "2026-12-01",
   "y": 1986
  },
+ "9 es 1 2 randi|2008": {
+  "imdb": "tt1052342",
+  "kind": "movie",
+  "orig": "9 és 1/2 randi",
+  "src": "tmdb",
+  "ts": "2026-12-11",
+  "y": 2008
+ },
  "a hulye sziv|2017": {
   "imdb": "tt6175820",
   "kind": "movie",
@@ -527,6 +535,14 @@
   "src": "tmdb",
   "ts": "2026-11-29",
   "y": 2020
+ },
+ "agatha es istar atka|2019": {
+  "imdb": "tt10964992",
+  "kind": "movie",
+  "orig": "Agatha and the Curse of Ishtar",
+  "src": "tmdb",
+  "ts": "2026-12-11",
+  "y": 2019
  },
  "aglaja|2012": {
   "imdb": "tt1527052",
@@ -873,6 +889,14 @@
   "src": "tmdb",
   "ts": "2026-11-22",
   "y": 2002
+ },
+ "almosvolgy legendaja|1999": {
+  "imdb": "tt0162661",
+  "kind": "movie",
+  "orig": "Sleepy Hollow",
+  "src": "tmdb",
+  "ts": "2026-12-11",
+  "y": 1999
  },
  "alnok segitseg|2019": {
   "imdb": "tt10255374",
@@ -1416,6 +1440,14 @@
   "src": "tmdb",
   "ts": "2026-11-12",
   "y": 2014
+ },
+ "anna|2019": {
+  "imdb": "tt7456310",
+  "kind": "movie",
+  "orig": "Anna",
+  "src": "tmdb",
+  "ts": "2026-12-11",
+  "y": 2019
  },
  "anya lanya unokaja|2007": {
   "imdb": "tt0791304",
@@ -5060,6 +5092,14 @@
   "ts": "2026-11-01",
   "y": 1997
  },
+ "egy asszony illata|1992": {
+  "imdb": "tt0105323",
+  "kind": "movie",
+  "orig": "Scent of a Woman",
+  "src": "tmdb",
+  "ts": "2026-12-11",
+  "y": 1992
+ },
  "egy bebiszitter naploja|2007": {
   "imdb": "tt0489237",
   "kind": "movie",
@@ -7998,6 +8038,14 @@
   "ts": "2026-12-06",
   "y": 1997
  },
+ "gyilkossagba hajszolva|2009": {
+  "imdb": "tt1227177",
+  "kind": "movie",
+  "orig": "Driven to Kill",
+  "src": "tmdb",
+  "ts": "2026-12-11",
+  "y": 2009
+ },
  "gyogyeger vacsorara|2010": {
   "imdb": "tt0427152",
   "kind": "movie",
@@ -9249,6 +9297,15 @@
   "ts": "2026-10-25",
   "y": 2020
  },
+ "herkules az alvilagban|1994": {
+  "imdb": "tt0110019",
+  "kind": "movie",
+  "orig": "Hercules in the Underworld",
+  "src": "index",
+  "tmdb_tried": true,
+  "ts": "2026-12-11",
+  "y": 1994
+ },
  "herkules es a tuzkarika|1994": {
   "imdb": "tt0110016",
   "kind": "movie",
@@ -9915,6 +9972,15 @@
   "src": "tmdb",
   "ts": "2026-11-12",
   "y": 2008
+ },
+ "i love huckabees multik haza|2004": {
+  "imdb": "tt0356721",
+  "kind": "movie",
+  "orig": "I Heart Huckabees",
+  "src": "index",
+  "tmdb_tried": true,
+  "ts": "2026-12-11",
+  "y": 2004
  },
  "idegen palyan|2016": {
   "imdb": null,
@@ -11703,6 +11769,14 @@
   "ts": "2026-12-04",
   "y": 1970
  },
+ "kemecskem|2019": {
+  "imdb": "tt8242084",
+  "kind": "movie",
+  "orig": "My Spy",
+  "src": "tmdb",
+  "ts": "2026-12-11",
+  "y": 2020
+ },
  "kemek mint mi|1985": {
   "imdb": "tt0090056",
   "kind": "movie",
@@ -12658,6 +12732,14 @@
   "ts": "2026-11-07",
   "y": 2012
  },
+ "konnyed erkolcsok|2008": {
+  "imdb": "tt0808244",
+  "kind": "movie",
+  "orig": "Easy Virtue",
+  "src": "tmdb",
+  "ts": "2026-12-11",
+  "y": 2008
+ },
  "konnyu nocske|2010": {
   "imdb": "tt1282140",
   "kind": "movie",
@@ -13039,6 +13121,14 @@
   "src": "tmdb",
   "ts": "2026-11-12",
   "y": 2021
+ },
+ "kurszk|2018": {
+  "imdb": "tt4951982",
+  "kind": "movie",
+  "orig": "Kursk",
+  "src": "tmdb",
+  "ts": "2026-12-11",
+  "y": 2018
  },
  "kurtag toredekek|2026": {
   "imdb": "tt27811655",
@@ -15418,6 +15508,14 @@
   "ts": "2026-11-02",
   "y": 2015
  },
+ "mona lisa mosolya|2003": {
+  "imdb": "tt0304415",
+  "kind": "movie",
+  "orig": "Mona Lisa Smile",
+  "src": "tmdb",
+  "ts": "2026-12-11",
+  "y": 2003
+ },
  "mondani a mondhatatlant ellie wiesel uzenete|1996": {
   "imdb": null,
   "src": "tmdb",
@@ -15829,6 +15927,14 @@
   "ts": "2026-10-28",
   "y": 2020
  },
+ "nagydarab es kicsiagy|1997": {
+  "imdb": "tt0120537",
+  "kind": "movie",
+  "orig": "XXL",
+  "src": "tmdb",
+  "ts": "2026-12-11",
+  "y": 1997
+ },
  "nagyfiuk 2|2013": {
   "imdb": "tt2191701",
   "kind": "movie",
@@ -16054,6 +16160,15 @@
   "src": "tmdb",
   "ts": "2026-10-23",
   "y": 2016
+ },
+ "nem elhetek muzsikaszo nelkul|1979": {
+  "imdb": "tt0077982",
+  "kind": "movie",
+  "orig": "Nem élhetek muzsikaszó nélkül",
+  "src": "index",
+  "tmdb_tried": true,
+  "ts": "2026-12-11",
+  "y": 1978
  },
  "nem kellesz elegge|2009": {
   "imdb": "tt1001508",
@@ -16905,6 +17020,14 @@
   "ts": "2026-12-04",
   "y": 1989
  },
+ "orszaguti diszko|2024": {
+  "imdb": "tt3359350",
+  "kind": "movie",
+  "orig": "Road House",
+  "src": "tmdb",
+  "ts": "2026-12-11",
+  "y": 2024
+ },
  "orult dilis szerelem|2011": {
   "imdb": "tt1570728",
   "kind": "movie",
@@ -17129,6 +17252,14 @@
   "ts": "2026-10-22",
   "y": 2024
  },
+ "padlas rejtelye|2008": {
+  "imdb": "tt0485857",
+  "kind": "movie",
+  "orig": "The Attic",
+  "src": "tmdb",
+  "ts": "2026-12-11",
+  "y": 2007
+ },
  "pal utcai fiuk|1967": {
   "imdb": "tt0062164",
   "kind": "movie",
@@ -17335,6 +17466,14 @@
   "src": "tmdb",
   "ts": "2026-12-08",
   "y": 2010
+ },
+ "parizsi tolvaj|1967": {
+  "imdb": "tt0062457",
+  "kind": "movie",
+  "orig": "Le Voleur",
+  "src": "tmdb",
+  "ts": "2026-12-11",
+  "y": 1967
  },
  "parker|2013": {
   "imdb": "tt1904996",
@@ -18989,6 +19128,16 @@
   "ts": "2026-10-26",
   "y": 2023
  },
+ "saman mitosz 1|2002": {
+  "imdb": null,
+  "src": "tmdb",
+  "ts": "2026-12-11"
+ },
+ "saman mitosz 2|2002": {
+  "imdb": null,
+  "src": "tmdb",
+  "ts": "2026-12-11"
+ },
  "samanok kora|2024": {
   "imdb": "tt27589902",
   "kind": "movie",
@@ -19485,7 +19634,7 @@
  "skorpiokiraly a lelkek konyve|2018": {
   "imdb": null,
   "src": "tmdb",
-  "ts": "2026-11-20"
+  "ts": "2026-12-11"
  },
  "skorpiokiraly|2002": {
   "imdb": "tt0277296",
@@ -21725,7 +21874,7 @@
  "teleshop|2025": {
   "imdb": null,
   "src": "tmdb",
-  "ts": "2026-12-04"
+  "ts": "2026-12-11"
  },
  "teleshop|2026": {
   "imdb": null,
@@ -23439,6 +23588,14 @@
   "ts": "2026-10-22",
   "y": 1967
  },
+ "utrius|1993": {
+  "imdb": "tt0108469",
+  "kind": "movie",
+  "orig": "Utrius",
+  "src": "tmdb",
+  "ts": "2026-12-11",
+  "y": 1994
+ },
  "uvegtigris 2|2006": {
   "imdb": "tt0476508",
   "kind": "movie",
@@ -23777,6 +23934,14 @@
   "src": "tmdb",
   "ts": "2026-10-23",
   "y": 2004
+ },
+ "vandorszineszek|2018": {
+  "imdb": "tt4733346",
+  "kind": "movie",
+  "orig": "Vándorszínészek",
+  "src": "tmdb",
+  "ts": "2026-12-11",
+  "y": 2018
  },
  "vanguard|2020": {
   "imdb": "tt9695722",
@@ -24138,6 +24303,14 @@
   "ts": "2026-11-09",
   "y": 2004
  },
+ "velem vagy nelkuled|1999": {
+  "imdb": "tt0160916",
+  "kind": "movie",
+  "orig": "The Story of Us",
+  "src": "tmdb",
+  "ts": "2026-12-11",
+  "y": 1999
+ },
  "veletlenbol szerelem|2015": {
   "imdb": "tt1137470",
   "kind": "movie",
@@ -24378,6 +24551,14 @@
   "src": "tmdb",
   "ts": "2026-10-23",
   "y": 2014
+ },
+ "veszett vad|2003": {
+  "imdb": "tt0269347",
+  "kind": "movie",
+  "orig": "The Hunted",
+  "src": "tmdb",
+  "ts": "2026-12-11",
+  "y": 2003
  },
  "veszjarat|2024": {
   "imdb": "tt17501870",
@@ -24623,6 +24804,14 @@
   "src": "tmdb",
   "ts": "2026-11-04",
   "y": 1968
+ },
+ "volt egyszer egy venice|2017": {
+  "imdb": "tt4694544",
+  "kind": "movie",
+  "orig": "Once Upon a Time in Venice",
+  "src": "tmdb",
+  "ts": "2026-12-11",
+  "y": 2017
  },
  "vonalban vagy|2022": {
   "imdb": "tt14824590",
