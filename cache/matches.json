@@ -305,6 +305,14 @@
   "ts": "2026-11-02",
   "y": 1982
  },
+ "5 hullam|2016": {
+  "imdb": "tt2304933",
+  "kind": "movie",
+  "orig": "The 5th Wave",
+  "src": "tmdb",
+  "ts": "2026-12-12",
+  "y": 2016
+ },
  "50 elso randi|2004": {
   "imdb": "tt0343660",
   "kind": "movie",
@@ -963,7 +971,7 @@
  "alom es szerelem rosamunde pilcher apank elso szerelme|2018": {
   "imdb": null,
   "src": "tmdb",
-  "ts": "2026-12-05"
+  "ts": "2026-12-12"
  },
  "alom es szerelem rosamunde pilcher az eg cornwall folott|2006": {
   "imdb": null,
@@ -978,7 +986,7 @@
  "alom es szerelem rosamunde pilcher dadus kerestetik|2018": {
   "imdb": null,
   "src": "tmdb",
-  "ts": "2026-12-05"
+  "ts": "2026-12-12"
  },
  "alom es szerelem rosamunde pilcher derult egbol szerelem|2006": {
   "imdb": null,
@@ -1023,7 +1031,7 @@
  "alom es szerelem rosamunde pilcher ugyvedet nem csokolunk|2014": {
   "imdb": null,
   "src": "tmdb",
-  "ts": "2026-12-05"
+  "ts": "2026-12-12"
  },
  "alom es szerelem rosamunde pilcher valasztasi beszedek es mas hazugsagok|2014": {
   "imdb": null,
@@ -1059,7 +1067,7 @@
  "alomfogo|2021": {
   "imdb": null,
   "src": "tmdb",
-  "ts": "2026-12-05"
+  "ts": "2026-12-12"
  },
  "alomgyar|2019": {
   "imdb": "tt8157074",
@@ -1208,6 +1216,14 @@
   "src": "tmdb",
   "ts": "2026-10-22",
   "y": 1988
+ },
+ "amerikai bergyilkos|2017": {
+  "imdb": "tt1961175",
+  "kind": "movie",
+  "orig": "American Assassin",
+  "src": "tmdb",
+  "ts": "2026-12-12",
+  "y": 2017
  },
  "amerikai botrany|2013": {
   "imdb": "tt1800241",
@@ -2769,7 +2785,7 @@
  "beszelgetes balazsovits lajossal|2002": {
   "imdb": null,
   "src": "tmdb",
-  "ts": "2026-12-05"
+  "ts": "2026-12-12"
  },
  "betalal a szerelem|2022": {
   "imdb": "tt14490594",
@@ -4548,6 +4564,14 @@
   "ts": "2026-12-10",
   "y": 2013
  },
+ "dermeszto hajsza|2019": {
+  "imdb": "tt5719748",
+  "kind": "movie",
+  "orig": "Cold Pursuit",
+  "src": "tmdb",
+  "ts": "2026-12-12",
+  "y": 2019
+ },
  "derult egbol apu|2016": {
   "imdb": "tt5078204",
   "kind": "movie",
@@ -5780,6 +5804,14 @@
   "src": "tmdb",
   "ts": "2026-10-22",
   "y": 2013
+ },
+ "elnok zsoldosa 2 vegveszelyben|2002": {
+  "imdb": "tt0304584",
+  "kind": "movie",
+  "orig": "The President's Man: A Line in the Sand",
+  "src": "tmdb",
+  "ts": "2026-12-12",
+  "y": 2002
  },
  "elnok zsoldosa|2000": {
   "imdb": "tt0234516",
@@ -7111,6 +7143,14 @@
   "ts": "2026-10-22",
   "y": 2008
  },
+ "ferj es ferj|2007": {
+  "imdb": "tt0762107",
+  "kind": "movie",
+  "orig": "I Now Pronounce You Chuck & Larry",
+  "src": "tmdb",
+  "ts": "2026-12-12",
+  "y": 2007
+ },
  "ferjek es felesegek|1992": {
   "imdb": "tt0104466",
   "kind": "movie",
@@ -7205,7 +7245,7 @@
  "flodni|2025": {
   "imdb": null,
   "src": "tmdb",
-  "ts": "2026-11-01"
+  "ts": "2026-12-12"
  },
  "florence a tokeletlen hang|2016": {
   "imdb": "tt4136084",
@@ -7438,6 +7478,14 @@
   "src": "tmdb",
   "ts": "2026-10-22",
   "y": 2006
+ },
+ "furesz ujra jatekban|2017": {
+  "imdb": "tt3348730",
+  "kind": "movie",
+  "orig": "Jigsaw",
+  "src": "tmdb",
+  "ts": "2026-12-12",
+  "y": 2017
  },
  "furiosa tortenet a mad maxbol|2024": {
   "imdb": "tt12037194",
@@ -9280,6 +9328,14 @@
   "ts": "2026-10-26",
   "y": 2022
  },
+ "herceg haladeka|2006": {
+  "imdb": "tt0407867",
+  "kind": "movie",
+  "orig": "A Herceg haladéka",
+  "src": "tmdb",
+  "ts": "2026-12-12",
+  "y": 2006
+ },
  "herceg menyasszonya|1987": {
   "imdb": "tt0093779",
   "kind": "movie",
@@ -9296,6 +9352,14 @@
   "tmdb_tried": true,
   "ts": "2026-10-25",
   "y": 2020
+ },
+ "herkules a minotaurusz utvesztojeben|1994": {
+  "imdb": "tt0110018",
+  "kind": "movie",
+  "orig": "Hercules in the Maze of the Minotaur",
+  "src": "tmdb",
+  "ts": "2026-12-12",
+  "y": 1994
  },
  "herkules az alvilagban|1994": {
   "imdb": "tt0110019",
@@ -9985,7 +10049,7 @@
  "idegen palyan|2016": {
   "imdb": null,
   "src": "tmdb",
-  "ts": "2026-12-05"
+  "ts": "2026-12-12"
  },
  "idegleles csernobilban|2012": {
   "imdb": "tt1991245",
@@ -10107,6 +10171,14 @@
   "src": "tmdb",
   "ts": "2026-12-08",
   "y": 1999
+ },
+ "igazsag neveben|2002": {
+  "imdb": "tt0233469",
+  "kind": "movie",
+  "orig": "Collateral Damage",
+  "src": "tmdb",
+  "ts": "2026-12-12",
+  "y": 2002
  },
  "igazsag vedoje|2014": {
   "imdb": "tt3480556",
@@ -10339,6 +10411,14 @@
   "tmdb_tried": true,
   "ts": "2026-11-12",
   "y": 2011
+ },
+ "ismeretlen ismeros|1988": {
+  "imdb": "tt0145847",
+  "kind": "movie",
+  "orig": "Ismeretlen ismerős",
+  "src": "tmdb",
+  "ts": "2026-12-12",
+  "y": 1989
  },
  "istenek a fejukre estek 2|1989": {
   "imdb": "tt0097443",
@@ -11769,6 +11849,14 @@
   "ts": "2026-12-04",
   "y": 1970
  },
+ "kem aki dobott engem|2018": {
+  "imdb": "tt6663582",
+  "kind": "movie",
+  "orig": "The Spy Who Dumped Me",
+  "src": "tmdb",
+  "ts": "2026-12-12",
+  "y": 2018
+ },
  "kemecskem|2019": {
   "imdb": "tt8242084",
   "kind": "movie",
@@ -12181,6 +12269,15 @@
   "src": "tmdb",
   "ts": "2026-10-23",
   "y": 1999
+ },
+ "kilenckissferenc|2002": {
+  "imdb": "tt37428952",
+  "kind": "movie",
+  "orig": "KilencKissFerenc",
+  "src": "index",
+  "tmdb_tried": true,
+  "ts": "2026-12-12",
+  "y": 2002
  },
  "kill bill 2|2004": {
   "imdb": "tt0378194",
@@ -13462,6 +13559,14 @@
   "ts": "2026-11-28",
   "y": 1962
  },
+ "legenda vagyok|2007": {
+  "imdb": "tt0480249",
+  "kind": "movie",
+  "orig": "I Am Legend",
+  "src": "tmdb",
+  "ts": "2026-12-12",
+  "y": 2007
+ },
  "legendas vitorlasok a balatonon addio 1943|2011": {
   "imdb": null,
   "src": "tmdb",
@@ -13657,6 +13762,14 @@
   "src": "tmdb",
   "ts": "2026-12-01",
   "y": 1985
+ },
+ "leszamolas kis tokioban|1991": {
+  "imdb": "tt0102915",
+  "kind": "movie",
+  "orig": "Showdown in Little Tokyo",
+  "src": "tmdb",
+  "ts": "2026-12-12",
+  "y": 1991
  },
  "leszel a felesegem|2021": {
   "imdb": "tt16357768",
@@ -14018,6 +14131,14 @@
   "tmdb_tried": true,
   "ts": "2026-11-27",
   "y": 2004
+ },
+ "mad max 3 az igazsag csarnokan innen es tul|1985": {
+  "imdb": "tt0089530",
+  "kind": "movie",
+  "orig": "Mad Max Beyond Thunderdome",
+  "src": "tmdb",
+  "ts": "2026-12-12",
+  "y": 1985
  },
  "mad max a harag utja|2015": {
   "imdb": "tt1392190",
@@ -15248,9 +15369,12 @@
   "y": 2019
  },
  "mikulas iskola|2024": {
-  "imdb": null,
+  "imdb": "tt32684804",
+  "kind": "movie",
+  "orig": "The Santa Class",
   "src": "tmdb",
-  "ts": "2026-12-05"
+  "ts": "2026-12-12",
+  "y": 2024
  },
  "mikulasne kerestetik|2004": {
   "imdb": "tt0413900",
@@ -16181,7 +16305,7 @@
  "nem szulettem hosnek|2025": {
   "imdb": null,
   "src": "tmdb",
-  "ts": "2026-12-05"
+  "ts": "2026-12-12"
  },
  "nema csend|2020": {
   "imdb": "tt7149730",
@@ -16424,6 +16548,14 @@
   "ts": "2026-11-15",
   "y": 2014
  },
+ "norbit|2007": {
+  "imdb": "tt0477051",
+  "kind": "movie",
+  "orig": "Norbit",
+  "src": "tmdb",
+  "ts": "2026-12-12",
+  "y": 2007
+ },
  "noszty fiu esete toth marival|1960": {
   "imdb": "tt0054128",
   "kind": "movie",
@@ -16563,7 +16695,7 @@
  "nyolcas szekcio|2022": {
   "imdb": null,
   "src": "tmdb",
-  "ts": "2026-12-05"
+  "ts": "2026-12-12"
  },
  "nyomas alatt|1997": {
   "imdb": "tt0118670",
@@ -17027,6 +17159,14 @@
   "src": "tmdb",
   "ts": "2026-12-11",
   "y": 2024
+ },
+ "orulet|1988": {
+  "imdb": "tt0095174",
+  "kind": "movie",
+  "orig": "Frantic",
+  "src": "tmdb",
+  "ts": "2026-12-12",
+  "y": 1988
  },
  "orult dilis szerelem|2011": {
   "imdb": "tt1570728",
@@ -18676,6 +18816,14 @@
   "ts": "2026-11-17",
   "y": 1991
  },
+ "robin hood|1991": {
+  "imdb": "tt0102797",
+  "kind": "movie",
+  "orig": "Robin Hood",
+  "src": "tmdb",
+  "ts": "2026-12-12",
+  "y": 1991
+ },
  "robin hood|2010": {
   "imdb": "tt0955308",
   "kind": "movie",
@@ -19251,6 +19399,14 @@
   "src": "tmdb",
   "ts": "2026-11-03",
   "y": 2017
+ },
+ "sarkanysziv bosszu|2020": {
+  "imdb": "tt9711106",
+  "kind": "movie",
+  "orig": "Dragonheart: Vengeance",
+  "src": "tmdb",
+  "ts": "2026-12-12",
+  "y": 2021
  },
  "sarkanysziv|1996": {
   "imdb": "tt0116136",
@@ -19982,7 +20138,7 @@
  "steamboy gozfiu|2004": {
   "imdb": null,
   "src": "tmdb",
-  "ts": "2026-12-05"
+  "ts": "2026-12-12"
  },
  "step up|2006": {
   "imdb": "tt0462590",
@@ -20791,6 +20947,14 @@
   "src": "tmdb",
   "ts": "2026-11-10",
   "y": 2014
+ },
+ "szerelem masodik verig|1988": {
+  "imdb": "tt0094092",
+  "kind": "movie",
+  "orig": "Szerelem második vérig",
+  "src": "tmdb",
+  "ts": "2026-12-12",
+  "y": 1988
  },
  "szerelem mezedesen|2026": {
   "imdb": "tt39377308",
@@ -23927,6 +24091,14 @@
   "ts": "2026-10-30",
   "y": 2017
  },
+ "van helsing|2004": {
+  "imdb": "tt0338526",
+  "kind": "movie",
+  "orig": "Van Helsing",
+  "src": "tmdb",
+  "ts": "2026-12-12",
+  "y": 2004
+ },
  "vandorlo palota|2004": {
   "imdb": "tt0347149",
   "kind": "movie",
@@ -25241,6 +25413,14 @@
   "ts": "2026-11-17",
   "y": 2016
  },
+ "zoolander a trendkivuli|2001": {
+  "imdb": "tt0196229",
+  "kind": "movie",
+  "orig": "Zoolander",
+  "src": "tmdb",
+  "ts": "2026-12-12",
+  "y": 2001
+ },
  "zoom in|2024": {
   "imdb": "tt15079412",
   "kind": "movie",
@@ -25305,6 +25485,14 @@
   "src": "tmdb",
   "ts": "2026-10-22",
   "y": 2016
+ },
+ "zuhanas kozben|1987": {
+  "imdb": "tt0300695",
+  "kind": "movie",
+  "orig": "Zuhanás közben",
+  "src": "tmdb",
+  "ts": "2026-12-12",
+  "y": 1987
  },
  "zuniverzum jelenetek egy szerelembol|2020": {
   "imdb": "tt13276446",
