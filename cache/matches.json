@@ -208,6 +208,14 @@
   "ts": "2026-11-01",
   "y": 2007
  },
+ "2x2 neha 5|1954": {
+  "imdb": "tt0047158",
+  "kind": "movie",
+  "orig": "2x2 néha 5",
+  "src": "tmdb",
+  "ts": "2026-12-14",
+  "y": 1955
+ },
  "300 a birodalom hajnala|2014": {
   "imdb": "tt1253863",
   "kind": "movie",
@@ -991,6 +999,11 @@
   "src": "tmdb",
   "ts": "2026-12-13"
  },
+ "alom es szerelem rosamunde pilcher csaladban marad|2016": {
+  "imdb": null,
+  "src": "tmdb",
+  "ts": "2026-12-14"
+ },
  "alom es szerelem rosamunde pilcher csaladban marad|2019": {
   "imdb": null,
   "src": "tmdb",
@@ -1005,6 +1018,11 @@
   "imdb": null,
   "src": "tmdb",
   "ts": "2026-11-17"
+ },
+ "alom es szerelem rosamunde pilcher egy orvos es harom asszony|2016": {
+  "imdb": null,
+  "src": "tmdb",
+  "ts": "2026-12-14"
  },
  "alom es szerelem rosamunde pilcher foglalt szivek|2014": {
   "imdb": null,
@@ -1055,6 +1073,11 @@
   "imdb": null,
   "src": "tmdb",
   "ts": "2026-11-02"
+ },
+ "alom es szerelem rosamunde pilcher viharos reggelek szerelmes estek|2019": {
+  "imdb": null,
+  "src": "tmdb",
+  "ts": "2026-12-14"
  },
  "alom es szerelem rosamunde pilcher viragok az esoben|2001": {
   "imdb": null,
@@ -1371,6 +1394,14 @@
   "src": "tmdb",
   "ts": "2026-11-18"
  },
+ "angry birds a film|2016": {
+  "imdb": "tt1985949",
+  "kind": "movie",
+  "orig": "The Angry Birds Movie",
+  "src": "tmdb",
+  "ts": "2026-12-14",
+  "y": 2016
+ },
  "angyali harcosok|2013": {
   "imdb": "tt3729818",
   "kind": "movie",
@@ -1403,6 +1434,14 @@
   "src": "tmdb",
   "ts": "2026-11-18",
   "y": 2014
+ },
+ "angyalok es demonok|2009": {
+  "imdb": "tt0808151",
+  "kind": "movie",
+  "orig": "Angels & Demons",
+  "src": "tmdb",
+  "ts": "2026-12-14",
+  "y": 2009
  },
  "angyalok is esznek babot|1973": {
   "imdb": "tt0069713",
@@ -2494,6 +2533,14 @@
   "ts": "2026-11-01",
   "y": 2017
  },
+ "becky bosszuja|2023": {
+  "imdb": "tt20916568",
+  "kind": "movie",
+  "orig": "The Wrath of Becky",
+  "src": "tmdb",
+  "ts": "2026-12-14",
+  "y": 2023
+ },
  "becstelen brigantyk|2009": {
   "imdb": "tt0361748",
   "kind": "movie",
@@ -3404,6 +3451,15 @@
   "ts": "2026-11-24",
   "y": 2018
  },
+ "budapest bar a pesti dal tortenete|2014": {
+  "imdb": "tt4321146",
+  "kind": "movie",
+  "orig": "Budapest Bár: A pesti dal története",
+  "src": "index",
+  "tmdb_tried": true,
+  "ts": "2026-12-14",
+  "y": 2014
+ },
  "budapest retro 1|1998": {
   "imdb": "tt0473455",
   "kind": "movie",
@@ -3721,6 +3777,14 @@
   "src": "tmdb",
   "ts": "2026-10-26",
   "y": 2004
+ },
+ "colombiana|2011": {
+  "imdb": "tt1657507",
+  "kind": "movie",
+  "orig": "Colombiana",
+  "src": "tmdb",
+  "ts": "2026-12-14",
+  "y": 2011
  },
  "columbo a vegzetes nyom|1997": {
   "imdb": null,
@@ -4152,6 +4216,14 @@
   "ts": "2026-12-05",
   "y": 2021
  },
+ "csendes ej|2024": {
+  "imdb": "tt26733743",
+  "kind": "movie",
+  "orig": "Csendes éj",
+  "src": "tmdb",
+  "ts": "2026-12-14",
+  "y": 2024
+ },
  "csendes pusztito|1996": {
   "imdb": "tt0117653",
   "kind": "movie",
@@ -4446,6 +4518,14 @@
   "src": "tmdb",
   "ts": "2026-11-09",
   "y": 1935
+ },
+ "curtiz|2018": {
+  "imdb": "tt6774588",
+  "kind": "movie",
+  "orig": "Curtiz",
+  "src": "tmdb",
+  "ts": "2026-12-14",
+  "y": 2019
  },
  "d tox|2002": {
   "imdb": "tt0160184",
@@ -4840,6 +4920,14 @@
   "ts": "2026-11-05",
   "y": 2001
  },
+ "donor party|2023": {
+  "imdb": "tt20413650",
+  "kind": "movie",
+  "orig": "The Donor Party",
+  "src": "tmdb",
+  "ts": "2026-12-14",
+  "y": 2023
+ },
  "doom|2005": {
   "imdb": "tt0419706",
   "kind": "movie",
@@ -5011,6 +5099,14 @@
   "src": "tmdb",
   "ts": "2026-11-15",
   "y": 1992
+ },
+ "dzsungel fiu|1998": {
+  "imdb": "tt0116727",
+  "kind": "movie",
+  "orig": "Jungle Boy",
+  "src": "tmdb",
+  "ts": "2026-12-14",
+  "y": 1998
  },
  "dzsungelbol dzsungelbe|1997": {
   "imdb": "tt0119432",
@@ -6463,6 +6559,14 @@
   "ts": "2026-10-22",
   "y": 2024
  },
+ "escobar elveszett paradicsom|2014": {
+  "imdb": "tt2515030",
+  "kind": "movie",
+  "orig": "Escobar: Paradise Lost",
+  "src": "tmdb",
+  "ts": "2026-12-14",
+  "y": 2014
+ },
  "escobar|2017": {
   "imdb": "tt4682788",
   "kind": "movie",
@@ -7310,6 +7414,14 @@
   "ts": "2026-11-22",
   "y": 1990
  },
+ "fiu aki vilagga ment hogy megtanuljon felni|2014": {
+  "imdb": "tt4312830",
+  "kind": "movie",
+  "orig": "Von einem, der auszog, das Fürchten zu lernen",
+  "src": "tmdb",
+  "ts": "2026-12-14",
+  "y": 2014
+ },
  "fiuk a terrol|1967": {
   "imdb": "tt0061673",
   "kind": "movie",
@@ -7371,6 +7483,14 @@
   "src": "tmdb",
   "ts": "2026-11-20",
   "y": 2006
+ },
+ "focus a latszat csal|2015": {
+  "imdb": "tt2381941",
+  "kind": "movie",
+  "orig": "Focus",
+  "src": "tmdb",
+  "ts": "2026-12-14",
+  "y": 2015
  },
  "fogadom|2012": {
   "imdb": "tt1606389",
@@ -9544,6 +9664,14 @@
   "ts": "2026-11-12",
   "y": 1997
  },
+ "het mesterlovesz|2016": {
+  "imdb": "tt2404435",
+  "kind": "movie",
+  "orig": "The Magnificent Seven",
+  "src": "tmdb",
+  "ts": "2026-12-14",
+  "y": 2016
+ },
  "het nover|2017": {
   "imdb": "tt1536537",
   "kind": "movie",
@@ -10295,6 +10423,14 @@
   "ts": "2026-11-26",
   "y": 2022
  },
+ "igazi csoda|2017": {
+  "imdb": "tt2543472",
+  "kind": "movie",
+  "orig": "Wonder",
+  "src": "tmdb",
+  "ts": "2026-12-14",
+  "y": 2017
+ },
  "igazi mikulas|2005": {
   "imdb": "tt0414142",
   "kind": "movie",
@@ -10960,6 +11096,14 @@
   "src": "tmdb",
   "ts": "2026-10-30",
   "y": 2019
+ },
+ "jegkorszak 4 vandorlo kontinens|2012": {
+  "imdb": "tt1667889",
+  "kind": "movie",
+  "orig": "Ice Age: Continental Drift",
+  "src": "tmdb",
+  "ts": "2026-12-14",
+  "y": 2012
  },
  "jegkorszak a dinok hajnala|2009": {
   "imdb": "tt1080016",
@@ -12004,6 +12148,14 @@
   "ts": "2026-11-29",
   "y": 1980
  },
+ "kelekotya karacsony|2004": {
+  "imdb": "tt0388419",
+  "kind": "movie",
+  "orig": "Christmas with the Kranks",
+  "src": "tmdb",
+  "ts": "2026-12-14",
+  "y": 2004
+ },
  "kelet nyugati atjaro|2009": {
   "imdb": "tt1609137",
   "kind": "movie",
@@ -12364,6 +12516,14 @@
   "ts": "2026-11-25",
   "y": 1992
  },
+ "kezdo|2015": {
+  "imdb": "tt2361509",
+  "kind": "movie",
+  "orig": "The Intern",
+  "src": "tmdb",
+  "ts": "2026-12-14",
+  "y": 2015
+ },
  "ki a faszagyerek|2005": {
   "imdb": "tt0399327",
   "kind": "movie",
@@ -12407,7 +12567,7 @@
  "ki volt vajda janos titokzatos ginaja|2004": {
   "imdb": null,
   "src": "tmdb",
-  "ts": "2026-11-04"
+  "ts": "2026-12-14"
  },
  "ki voltal lanyom|2006": {
   "imdb": "tt0430650",
@@ -12930,6 +13090,14 @@
   "ts": "2026-12-03",
   "y": 2007
  },
+ "kojak budapesten|1980": {
+  "imdb": "tt0081006",
+  "kind": "movie",
+  "orig": "Kojak Budapesten",
+  "src": "tmdb",
+  "ts": "2026-12-14",
+  "y": 1980
+ },
  "kojot negy lelke|2023": {
   "imdb": "tt11736638",
   "kind": "movie",
@@ -13389,6 +13557,14 @@
   "src": "tmdb",
   "ts": "2026-11-12",
   "y": 2015
+ },
+ "kulonvelemeny|2002": {
+  "imdb": "tt0181689",
+  "kind": "movie",
+  "orig": "Minority Report",
+  "src": "tmdb",
+  "ts": "2026-12-14",
+  "y": 2002
  },
  "kulvaros melyen|2012": {
   "imdb": "tt1937133",
@@ -13940,6 +14116,15 @@
   "src": "tmdb",
   "ts": "2026-10-22",
   "y": 2004
+ },
+ "lengyel spicli|2019": {
+  "imdb": "tt1833116",
+  "kind": "movie",
+  "orig": "The Informer",
+  "src": "index",
+  "tmdb_tried": true,
+  "ts": "2026-12-14",
+  "y": 2019
  },
  "leny 2|1998": {
   "imdb": "tt0120841",
@@ -14683,6 +14868,14 @@
   "ts": "2026-12-13",
   "y": 2021
  },
+ "mancs orjarat a szuperfilm|2023": {
+  "imdb": "tt15837338",
+  "kind": "movie",
+  "orig": "PAW Patrol: The Mighty Movie",
+  "src": "tmdb",
+  "ts": "2026-12-14",
+  "y": 2023
+ },
  "mancs|2015": {
   "imdb": "tt3059612",
   "kind": "movie",
@@ -14973,6 +15166,14 @@
   "src": "tmdb",
   "ts": "2026-11-20",
   "y": 2023
+ },
+ "meg az oscapa|2018": {
+  "imdb": "tt4779682",
+  "kind": "movie",
+  "orig": "The Meg",
+  "src": "tmdb",
+  "ts": "2026-12-14",
+  "y": 2018
  },
  "meg egy kis panik|2002": {
   "imdb": "tt0289848",
@@ -16598,6 +16799,14 @@
   "src": "tmdb",
   "ts": "2026-12-12"
  },
+ "nem vennek valo videk|2007": {
+  "imdb": "tt0477348",
+  "kind": "movie",
+  "orig": "No Country for Old Men",
+  "src": "tmdb",
+  "ts": "2026-12-14",
+  "y": 2007
+ },
  "nema csend|2020": {
   "imdb": "tt7149730",
   "kind": "movie",
@@ -17946,6 +18155,14 @@
   "ts": "2026-10-22",
   "y": 2010
  },
+ "partiallat|2018": {
+  "imdb": "tt5619332",
+  "kind": "movie",
+  "orig": "Life of the Party",
+  "src": "tmdb",
+  "ts": "2026-12-14",
+  "y": 2018
+ },
  "partik nepe|2002": {
   "imdb": "tt10959248",
   "kind": "movie",
@@ -18238,6 +18455,14 @@
   "src": "tmdb",
   "ts": "2026-12-03",
   "y": 2017
+ },
+ "piri mindent tud|1932": {
+  "imdb": "tt0023340",
+  "kind": "movie",
+  "orig": "Piri mindent tud",
+  "src": "tmdb",
+  "ts": "2026-12-14",
+  "y": 1932
  },
  "piszkos alku|1986": {
   "imdb": "tt0091828",
@@ -21159,6 +21384,14 @@
   "ts": "2026-11-15",
   "y": 2020
  },
+ "szerelem a vegzetem|2014": {
+  "imdb": "tt2465146",
+  "kind": "movie",
+  "orig": "And So It Goes",
+  "src": "tmdb",
+  "ts": "2026-12-14",
+  "y": 2014
+ },
  "szerelem a vegzeten|2001": {
   "imdb": "tt0240890",
   "kind": "movie",
@@ -21430,6 +21663,14 @@
   "src": "tmdb",
   "ts": "2026-11-27",
   "y": 1996
+ },
+ "szerelmesfilm|1970": {
+  "imdb": "tt0066429",
+  "kind": "movie",
+  "orig": "Szerelmesfilm",
+  "src": "tmdb",
+  "ts": "2026-12-14",
+  "y": 1970
  },
  "szerelmet kerek karacsonyra|2019": {
   "imdb": "tt10925434",
@@ -23099,6 +23340,14 @@
   "ts": "2026-11-02",
   "y": 2012
  },
+ "tom es jerry a moziban|1992": {
+  "imdb": "tt0105616",
+  "kind": "movie",
+  "orig": "Tom and Jerry: The Movie",
+  "src": "tmdb",
+  "ts": "2026-12-14",
+  "y": 1992
+ },
  "tom es jerry|2021": {
   "imdb": "tt1361336",
   "kind": "movie",
@@ -23870,7 +24119,7 @@
  "unnepi forrodrot|2023": {
   "imdb": null,
   "src": "tmdb",
-  "ts": "2026-11-25"
+  "ts": "2026-12-14"
  },
  "unnepi menu|2021": {
   "imdb": "tt15057086",
@@ -24147,6 +24396,11 @@
   "ts": "2026-11-04",
   "y": 1995
  },
+ "uton hazafele 2 eltevedve san franciscoban|1996": {
+  "imdb": null,
+  "src": "tmdb",
+  "ts": "2026-12-14"
+ },
  "uton hazafele egy hihetetlen utazas|1993": {
   "imdb": "tt0107131",
   "kind": "movie",
@@ -24267,6 +24521,15 @@
   "src": "tmdb",
   "ts": "2026-10-28",
   "y": 2014
+ },
+ "vadkemping|2022": {
+  "imdb": "tt11535358",
+  "kind": "movie",
+  "orig": "Family Camp",
+  "src": "index",
+  "tmdb_tried": true,
+  "ts": "2026-12-14",
+  "y": 2022
  },
  "vadlovak hortobagyi mese|2021": {
   "imdb": "tt15477976",
@@ -25239,6 +25502,14 @@
   "ts": "2026-11-13",
   "y": 2022
  },
+ "virus|1995": {
+  "imdb": "tt0114069",
+  "kind": "movie",
+  "orig": "Outbreak",
+  "src": "tmdb",
+  "ts": "2026-12-14",
+  "y": 1995
+ },
  "visko|2017": {
   "imdb": "tt2872518",
   "kind": "movie",
@@ -25362,7 +25633,7 @@
  "viza egy oriashal utja|2021": {
   "imdb": null,
   "src": "tmdb",
-  "ts": "2026-11-01"
+  "ts": "2026-12-14"
  },
  "vizesnyolcas|1998": {
   "imdb": "tt0120484",
@@ -25855,6 +26126,11 @@
   "src": "tmdb",
   "ts": "2026-10-22",
   "y": 2024
+ },
+ "zootropolisz allati nagy balhe|2016": {
+  "imdb": null,
+  "src": "tmdb",
+  "ts": "2026-12-14"
  },
  "zorro alarca|1998": {
   "imdb": "tt0120746",
