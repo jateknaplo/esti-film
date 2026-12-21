@@ -377,7 +377,8 @@ class Matcher:
                     return {"imdb": c[0], "orig": c[3], "y": c[1], "kind": "movie", "src": "index"}
         return {"imdb": None, "src": "index"}
 
-    def match(self, title, year, ratings):
+    def match(self, title, year, ratings, alt=""):
+        """alt: az eredeti cím, ha a forrás megadja (port.hu URL) -- ha a magyar címmel nincs találat."""
         k = f"{norm(title)}|{year}"
         if k in self.manual or norm(title) in self.manual:
             tt = self.manual.get(k, self.manual.get(norm(title)))
@@ -401,6 +402,15 @@ class Matcher:
                 m = im
             elif m is None:
                 m = im
+        if alt and not m.get("imdb") and m.get("kind") != "tv" and norm(alt) != norm(title):
+            am = None
+            if self.key and not self.offline and not self.tmdb_dead:
+                am = self._tmdb_match(alt, year)
+            if not am or not am.get("imdb"):
+                am = self._index_match(alt, year, ratings)
+            if am.get("imdb"):
+                am["alt"] = alt
+                m = am
         m["ts"] = today
         self.cache[k] = m
         return m
@@ -496,7 +506,7 @@ def main():
             is_film, year = classify(ev)
             if is_film is False:
                 continue
-            m = matcher.match(ev["title"], year, ratings)
+            m = matcher.match(ev["title"], year, ratings, ev.get("alt", ""))
             if is_film is None and m.get("kind") != "movie":
                 continue
             tt = m.get("imdb")
