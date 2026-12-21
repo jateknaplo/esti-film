@@ -80,6 +80,9 @@ def tonight(ctx, d):
     rec = [f for f in fo if id(f) not in ids and between(f, d, time(17), time(23, 59, 59))
            and (good(f, ctx) or f["wl"])]
     rec.sort(key=lambda f: f["start"])
+    ids |= {id(f) for f in rec}
+    kids = sorted([f for f in fo if id(f) not in ids and f["kid"] and between(f, d, time(6), time(23, 59, 59))],
+                  key=lambda f: f["start"])
     proba = sorted([f for f in films if f["group"] == "proba" and between(f, d, time(17), time(23, 59, 59))],
                    key=lambda f: f["start"])
     kiz = sorted([f for f in films if f["group"] == "kizart" and between(f, d, time(17), time(23, 59, 59))
@@ -88,7 +91,9 @@ def tonight(ctx, d):
     out = [f'<h2>{NAPOK[d.weekday()].capitalize()}, {HONAP[d.month - 1]} {d.day}. — 20:30 és 21:30 között</h2>',
            table(main),
            '<h2>Felvehető <span class="hint">17:00–24:00, IMDb ≥ 7,0 vagy watchlist</span></h2>',
-           table(rec, "Ma este nincs más jó film.")]
+           table(rec, "Ma este nincs más jó film."),
+           '<h2>🧸 Mesék ma <span class="hint">animációs és családi filmek, 6:00-tól</span></h2>',
+           table(kids, "Ma nincs mese a figyelt csatornákon.")]
     if ctx["proba_kulon"]:
         note = ""
         if ctx.get("proba_kezdete"):
