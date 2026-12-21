@@ -31,11 +31,6 @@
   "ts": "2026-11-16",
   "y": 2020
  },
- "101 reklam|1995": {
-  "imdb": null,
-  "src": "tmdb",
-  "ts": "2026-11-20"
- },
  "109 utas|2008": {
   "imdb": "tt0449487",
   "kind": "movie",
@@ -91,11 +86,6 @@
   "src": "tmdb",
   "ts": "2026-10-22",
   "y": 2016
- },
- "169 ora|1994": {
-  "imdb": null,
-  "src": "tmdb",
-  "ts": "2026-11-24"
  },
  "19 es asztalnal ulok|2017": {
   "imdb": "tt1412528",
@@ -353,11 +343,6 @@
   "ts": "2026-10-25",
   "y": 1999
  },
- "60 lepes|2012": {
-  "imdb": null,
-  "src": "tmdb",
-  "ts": "2026-11-25"
- },
  "60 ora|2020": {
   "imdb": "tt10465786",
   "kind": "movie",
@@ -608,11 +593,6 @@
   "ts": "2026-10-25",
   "y": 2007
  },
- "ahol a szivarvany veget er|2003": {
-  "imdb": null,
-  "src": "tmdb",
-  "ts": "2026-12-16"
- },
  "ahol a szivarvany veget er|2014": {
   "imdb": "tt1638002",
   "kind": "movie",
@@ -736,11 +716,6 @@
   "src": "tmdb",
   "ts": "2026-11-20",
   "y": 1986
- },
- "alapitok es osok a szentendrei muvesztelep szuletesenek tortenete|2025": {
-  "imdb": null,
-  "src": "tmdb",
-  "ts": "2026-12-08"
  },
  "alarum|2025": {
   "imdb": "tt31456973",
@@ -1015,21 +990,6 @@
   "ts": "2026-10-24",
   "y": 2019
  },
- "alom es szerelem rosamunde pilcher a beigert menyasszony|2013": {
-  "imdb": null,
-  "src": "tmdb",
-  "ts": "2026-11-23"
- },
- "alom es szerelem rosamunde pilcher a boldogsag nyomaban|2000": {
-  "imdb": null,
-  "src": "tmdb",
-  "ts": "2026-10-25"
- },
- "alom es szerelem rosamunde pilcher a cassley kastely szelleme|2017": {
-  "imdb": null,
-  "src": "tmdb",
-  "ts": "2026-11-29"
- },
  "alom es szerelem rosamunde pilcher a mult arnyai|2000": {
   "imdb": "tt0159233",
   "kind": "movie",
@@ -1038,161 +998,6 @@
   "tmdb_tried": true,
   "ts": "2026-11-09",
   "y": 1999
- },
- "alom es szerelem rosamunde pilcher a mult arnyeka|2000": {
-  "imdb": null,
-  "src": "tmdb",
-  "ts": "2026-11-09"
- },
- "alom es szerelem rosamunde pilcher a szerelem gyozelme|2007": {
-  "imdb": null,
-  "src": "tmdb",
-  "ts": "2026-10-25"
- },
- "alom es szerelem rosamunde pilcher a szerelem mindent legyoz|2009": {
-  "imdb": null,
-  "src": "tmdb",
-  "ts": "2026-11-03"
- },
- "alom es szerelem rosamunde pilcher a szerelem nyilai|2008": {
-  "imdb": null,
-  "src": "tmdb",
-  "ts": "2026-10-26"
- },
- "alom es szerelem rosamunde pilcher a viragsziget titka|2018": {
-  "imdb": null,
-  "src": "tmdb",
-  "ts": "2026-12-13"
- },
- "alom es szerelem rosamunde pilcher amikor a hal nevet a vegen|2017": {
-  "imdb": null,
-  "src": "tmdb",
-  "ts": "2026-11-30"
- },
- "alom es szerelem rosamunde pilcher apank elso szerelme|2018": {
-  "imdb": null,
-  "src": "tmdb",
-  "ts": "2026-12-12"
- },
- "alom es szerelem rosamunde pilcher az eg cornwall folott|2006": {
-  "imdb": null,
-  "src": "tmdb",
-  "ts": "2026-11-09"
- },
- "alom es szerelem rosamunde pilcher bizni jo de szeretni meg jobb|2014": {
-  "imdb": null,
-  "src": "tmdb",
-  "ts": "2026-12-13"
- },
- "alom es szerelem rosamunde pilcher borondok a vilag korul|2019": {
-  "imdb": null,
-  "src": "tmdb",
-  "ts": "2026-12-21"
- },
- "alom es szerelem rosamunde pilcher csaladban marad|2016": {
-  "imdb": null,
-  "src": "tmdb",
-  "ts": "2026-12-14"
- },
- "alom es szerelem rosamunde pilcher csaladban marad|2019": {
-  "imdb": null,
-  "src": "tmdb",
-  "ts": "2026-12-20"
- },
- "alom es szerelem rosamunde pilcher dadus kerestetik|2018": {
-  "imdb": null,
-  "src": "tmdb",
-  "ts": "2026-12-12"
- },
- "alom es szerelem rosamunde pilcher derult egbol szerelem|2006": {
-  "imdb": null,
-  "src": "tmdb",
-  "ts": "2026-11-17"
- },
- "alom es szerelem rosamunde pilcher egy orvos es harom asszony|2016": {
-  "imdb": null,
-  "src": "tmdb",
-  "ts": "2026-12-14"
- },
- "alom es szerelem rosamunde pilcher foglalt szivek|2014": {
-  "imdb": null,
-  "src": "tmdb",
-  "ts": "2026-11-22"
- },
- "alom es szerelem rosamunde pilcher gyanus gyogyaszat|2019": {
-  "imdb": null,
-  "src": "tmdb",
-  "ts": "2026-12-21"
- },
- "alom es szerelem rosamunde pilcher ketsegek kozott|1999": {
-  "imdb": null,
-  "src": "tmdb",
-  "ts": "2026-11-01"
- },
- "alom es szerelem rosamunde pilcher megorokolt boldogsag|2017": {
-  "imdb": null,
-  "src": "tmdb",
-  "ts": "2026-12-06"
- },
- "alom es szerelem rosamunde pilcher megtort szivek|2000": {
-  "imdb": null,
-  "src": "tmdb",
-  "ts": "2026-11-08"
- },
- "alom es szerelem rosamunde pilcher nehez orokseg|2001": {
-  "imdb": null,
-  "src": "tmdb",
-  "ts": "2026-11-15"
- },
- "alom es szerelem rosamunde pilcher oreg sziv nem ven sziv|2013": {
-  "imdb": null,
-  "src": "tmdb",
-  "ts": "2026-12-01"
- },
- "alom es szerelem rosamunde pilcher siralyok a szelben|1999": {
-  "imdb": null,
-  "src": "tmdb",
-  "ts": "2026-12-19"
- },
- "alom es szerelem rosamunde pilcher szerelemre fel|2009": {
-  "imdb": null,
-  "src": "tmdb",
-  "ts": "2026-12-16"
- },
- "alom es szerelem rosamunde pilcher szivek a szelben|2008": {
-  "imdb": null,
-  "src": "tmdb",
-  "ts": "2026-11-02"
- },
- "alom es szerelem rosamunde pilcher ugyvedet nem csokolunk|2014": {
-  "imdb": null,
-  "src": "tmdb",
-  "ts": "2026-12-12"
- },
- "alom es szerelem rosamunde pilcher valasztasi beszedek es mas hazugsagok|2014": {
-  "imdb": null,
-  "src": "tmdb",
-  "ts": "2026-12-16"
- },
- "alom es szerelem rosamunde pilcher valaszutak|1999": {
-  "imdb": null,
-  "src": "tmdb",
-  "ts": "2026-12-20"
- },
- "alom es szerelem rosamunde pilcher valaszuton|2000": {
-  "imdb": null,
-  "src": "tmdb",
-  "ts": "2026-11-02"
- },
- "alom es szerelem rosamunde pilcher viharos reggelek szerelmes estek|2019": {
-  "imdb": null,
-  "src": "tmdb",
-  "ts": "2026-12-21"
- },
- "alom es szerelem rosamunde pilcher viragok az esoben|2001": {
-  "imdb": null,
-  "src": "tmdb",
-  "ts": "2026-11-10"
  },
  "alom net|2009": {
   "imdb": "tt1309000",
@@ -1209,11 +1014,6 @@
   "src": "tmdb",
   "ts": "2026-12-08",
   "y": 1989
- },
- "alomfogo|2021": {
-  "imdb": null,
-  "src": "tmdb",
-  "ts": "2026-12-12"
  },
  "alomgyar|2019": {
   "imdb": "tt8157074",
@@ -1272,16 +1072,6 @@
   "src": "tmdb",
   "ts": "2026-10-23",
   "y": 2018
- },
- "alpesi titkok otthon a hegyek kozott|2018": {
-  "imdb": null,
-  "src": "tmdb",
-  "ts": "2026-11-22"
- },
- "alpesi titkok viharfelhok|2018": {
-  "imdb": null,
-  "src": "tmdb",
-  "ts": "2026-11-23"
  },
  "alul semmi|1997": {
   "imdb": "tt0119164",
@@ -1530,11 +1320,6 @@
   "src": "tmdb",
   "ts": "2026-11-26",
   "y": 1997
- },
- "angelo mester fotografal|2004": {
-  "imdb": null,
-  "src": "tmdb",
-  "ts": "2026-11-18"
  },
  "angry birds a film|2016": {
   "imdb": "tt1985949",
@@ -2332,11 +2117,6 @@
   "ts": "2026-11-26",
   "y": 2000
  },
- "bagossy brothers company 10 eve uton|2023": {
-  "imdb": null,
-  "src": "tmdb",
-  "ts": "2026-12-19"
- },
  "bajkevero|2000": {
   "imdb": "tt0230030",
   "kind": "movie",
@@ -2465,11 +2245,6 @@
   "ts": "2026-12-10",
   "y": 2025
  },
- "bang jensen ugy|2008": {
-  "imdb": null,
-  "src": "tmdb",
-  "ts": "2026-10-31"
- },
  "bankcsapda|2011": {
   "imdb": "tt1541160",
   "kind": "movie",
@@ -2558,11 +2333,6 @@
   "ts": "2026-11-20",
   "y": 2020
  },
- "barbar|2006": {
-  "imdb": null,
-  "src": "tmdb",
-  "ts": "2026-11-14"
- },
  "barbie|2023": {
   "imdb": "tt1517268",
   "kind": "movie",
@@ -2602,11 +2372,6 @@
   "src": "tmdb",
   "ts": "2026-12-08",
   "y": 2017
- },
- "bartok hagyatek|2023": {
-  "imdb": null,
-  "src": "tmdb",
-  "ts": "2026-11-11"
  },
  "bartok|2017": {
   "imdb": "tt6871240",
@@ -2843,11 +2608,6 @@
   "ts": "2026-11-01",
   "y": 2003
  },
- "beethoven 6|2008": {
-  "imdb": null,
-  "src": "tmdb",
-  "ts": "2026-12-19"
- },
  "beethoven a meses kincs nyomaban|2014": {
   "imdb": "tt3124476",
   "kind": "movie",
@@ -2896,11 +2656,6 @@
   "src": "tmdb",
   "ts": "2026-12-04",
   "y": 2013
- },
- "bekakiralyfi|2001": {
-  "imdb": null,
-  "src": "tmdb",
-  "ts": "2026-12-06"
  },
  "bekebeli budapest|2016": {
   "imdb": "tt25012860",
@@ -3111,11 +2866,6 @@
   "src": "tmdb",
   "ts": "2026-10-22",
   "y": 1974
- },
- "beszelgetes balazsovits lajossal|2002": {
-  "imdb": null,
-  "src": "tmdb",
-  "ts": "2026-12-12"
  },
  "betalal a szerelem|2022": {
   "imdb": "tt14490594",
@@ -3430,11 +3180,6 @@
   "ts": "2026-12-08",
   "y": 2003
  },
- "boldog karacsonyt|2026": {
-  "imdb": null,
-  "src": "tmdb",
-  "ts": "2026-12-09"
- },
  "boldogito igen vagy nem|2004": {
   "imdb": "tt0420683",
   "kind": "movie",
@@ -3748,11 +3493,6 @@
   "ts": "2026-10-28",
   "y": 2021
  },
- "brody 80 sziget koncertfilm|2026": {
-  "imdb": null,
-  "src": "tmdb",
-  "ts": "2026-12-21"
- },
  "bronxi mese|1993": {
   "imdb": "tt0106489",
   "kind": "movie",
@@ -3810,11 +3550,6 @@
   "src": "tmdb",
   "ts": "2026-10-23",
   "y": 1977
- },
- "buddy a karacsonyi juhaszkutya|2014": {
-  "imdb": null,
-  "src": "tmdb",
-  "ts": "2026-12-16"
  },
  "bujj bujj ordog|1990": {
   "imdb": "tt0100475",
@@ -3887,11 +3622,6 @@
   "src": "tmdb",
   "ts": "2026-10-23",
   "y": 2021
- },
- "bunuldozes szabadon|2024": {
-  "imdb": null,
-  "src": "tmdb",
-  "ts": "2026-11-05"
  },
  "bunvadaszok|1977": {
   "imdb": "tt0074442",
@@ -4062,11 +3792,6 @@
   "ts": "2026-11-08",
   "y": 2001
  },
- "cimborak i nadi szelben|1958": {
-  "imdb": null,
-  "src": "tmdb",
-  "ts": "2026-10-31"
- },
  "cipobuvolo|2014": {
   "imdb": "tt3203616",
   "kind": "movie",
@@ -4074,11 +3799,6 @@
   "src": "tmdb",
   "ts": "2026-10-22",
   "y": 2014
- },
- "civil technikak|1988": {
-  "imdb": null,
-  "src": "tmdb",
-  "ts": "2026-11-17"
  },
  "cliffhanger fuggo jatszma|1993": {
   "imdb": "tt0106582",
@@ -4734,11 +4454,6 @@
   "ts": "2026-10-23",
   "y": 2007
  },
- "csillagpor|2017": {
-  "imdb": null,
-  "src": "tmdb",
-  "ts": "2026-10-22"
- },
  "csinibaba|1997": {
   "imdb": "tt0118906",
   "kind": "movie",
@@ -4988,11 +4703,6 @@
   "src": "tmdb",
   "ts": "2026-12-18",
   "y": 1996
- },
- "damon hill|2025": {
-  "imdb": null,
-  "src": "tmdb",
-  "ts": "2026-12-21"
  },
  "dan es a szerelem|2007": {
   "imdb": "tt0480242",
@@ -5540,11 +5250,6 @@
   "ts": "2026-11-15",
   "y": 2021
  },
- "dungeons and dragons 3 a satani sotetseg konyve|2012": {
-  "imdb": null,
-  "src": "tmdb",
-  "ts": "2026-11-22"
- },
  "dungeons and dragons a satani sotetseg konyve|2012": {
   "imdb": null,
   "kind": "tv",
@@ -5752,11 +5457,6 @@
   "ts": "2026-10-22",
   "y": 1979
  },
- "egodetox|2018": {
-  "imdb": null,
-  "src": "tmdb",
-  "ts": "2026-11-25"
- },
  "egri csillagok|1968": {
   "imdb": "tt0062925",
   "kind": "movie",
@@ -5828,11 +5528,6 @@
   "src": "tmdb",
   "ts": "2026-11-04",
   "y": 2023
- },
- "egy ev parhuzamos emlekezesek 1944 marcius 19 rol|2014": {
-  "imdb": null,
-  "src": "tmdb",
-  "ts": "2026-12-04"
  },
  "egy fiurol|2002": {
   "imdb": "tt0276751",
@@ -6260,11 +5955,6 @@
   "ts": "2026-10-22",
   "y": 2005
  },
- "elet jatek|1999": {
-  "imdb": null,
-  "src": "tmdb",
-  "ts": "2026-10-26"
- },
  "elet muzsikaja kalman imre|1984": {
   "imdb": "tt0174368",
   "kind": "movie",
@@ -6289,11 +5979,6 @@
   "src": "tmdb",
   "ts": "2026-10-22",
   "y": 1972
- },
- "eletbe tancoltatott lany|1964": {
-  "imdb": null,
-  "src": "tmdb",
-  "ts": "2026-10-22"
  },
  "eletbe tancoltatott leany|1964": {
   "imdb": "tt0058786",
@@ -6375,11 +6060,6 @@
   "src": "tmdb",
   "ts": "2026-10-22",
   "y": 2013
- },
- "elhallgatott valosag|2025": {
-  "imdb": null,
-  "src": "tmdb",
-  "ts": "2026-11-19"
  },
  "elhurcolva|2011": {
   "imdb": "tt1600195",
@@ -6671,16 +6351,6 @@
   "ts": "2026-12-08",
   "y": 2019
  },
- "eltitkolt kronikak rejtelyek melyen|2019": {
-  "imdb": null,
-  "src": "tmdb",
-  "ts": "2026-12-16"
- },
- "eltitkolt kronikak vegzetes zuhanas|2020": {
-  "imdb": null,
-  "src": "tmdb",
-  "ts": "2026-12-08"
- },
  "elvalt nok klubja|1996": {
   "imdb": "tt0116313",
   "kind": "movie",
@@ -6874,11 +6544,6 @@
   "ts": "2026-12-04",
   "y": 2010
  },
- "emlekezzunk 56 ra|2026": {
-  "imdb": null,
-  "src": "tmdb",
-  "ts": "2026-10-22"
- },
  "emlekmas|2012": {
   "imdb": "tt1386703",
   "kind": "movie",
@@ -6966,11 +6631,6 @@
   "src": "tmdb",
   "ts": "2026-11-20",
   "y": 2014
- },
- "en is teged nagyon|2012": {
-  "imdb": null,
-  "src": "tmdb",
-  "ts": "2026-10-29"
  },
  "en kicsi ponim a film|2017": {
   "imdb": null,
@@ -7187,11 +6847,6 @@
   "ts": "2026-10-22",
   "y": 1988
  },
- "esterhazy vacsora|1999": {
-  "imdb": null,
-  "src": "tmdb",
-  "ts": "2026-12-18"
- },
  "eszaki haromszog|2011": {
   "imdb": "tt1675427",
   "kind": "movie",
@@ -7304,11 +6959,6 @@
   "ts": "2026-12-09",
   "y": 2026
  },
- "ez a pillanatnyi csend az en 80 evem sandor ivan portre|2010": {
-  "imdb": null,
-  "src": "tmdb",
-  "ts": "2026-12-09"
- },
  "ez a villa elado|1935": {
   "imdb": "tt0026329",
   "kind": "movie",
@@ -7332,11 +6982,6 @@
   "src": "tmdb",
   "ts": "2026-11-15",
   "y": 2012
- },
- "ezereves vadvizorszag|2021": {
-  "imdb": null,
-  "src": "tmdb",
-  "ts": "2026-10-31"
  },
  "ezust pisztolygolyok|1985": {
   "imdb": "tt0090021",
@@ -7538,11 +7183,6 @@
   "ts": "2026-10-22",
   "y": 2012
  },
- "fejtetore allt vilag|2012": {
-  "imdb": null,
-  "src": "tmdb",
-  "ts": "2026-12-06"
- },
  "fek nelkul|2012": {
   "imdb": "tt1547234",
   "kind": "movie",
@@ -7665,11 +7305,6 @@
   "src": "tmdb",
   "ts": "2026-10-26",
   "y": 2011
- },
- "fektelen szaguldas|2018": {
-  "imdb": null,
-  "src": "tmdb",
-  "ts": "2026-11-17"
  },
  "fektelenul 2 teljes gozzel|1997": {
   "imdb": "tt0120179",
@@ -7847,11 +7482,6 @@
   "ts": "2026-11-20",
   "y": 2010
  },
- "felszin alatt|2026": {
-  "imdb": null,
-  "src": "tmdb",
-  "ts": "2026-12-16"
- },
  "feltamadas makucskan|1995": {
   "imdb": "tt0489476",
   "kind": "movie",
@@ -7868,19 +7498,9 @@
   "ts": "2026-10-22",
   "y": 2011
  },
- "felvetel indits|1973": {
-  "imdb": null,
-  "src": "tmdb",
-  "ts": "2026-11-15"
- },
  "femkeresok a film|2022": {
   "imdb": null,
   "kind": "tv",
-  "src": "tmdb",
-  "ts": "2026-10-22"
- },
- "fenevad arnyekeban|2008": {
-  "imdb": null,
   "src": "tmdb",
   "ts": "2026-10-22"
  },
@@ -7989,16 +7609,6 @@
   "ts": "2026-10-22",
   "y": 2007
  },
- "festoi korszakok 2 kemeny 80|2015": {
-  "imdb": null,
-  "src": "tmdb",
-  "ts": "2026-12-13"
- },
- "festoi korszakok 3 ganoczy maria|2016": {
-  "imdb": null,
-  "src": "tmdb",
-  "ts": "2026-12-08"
- },
  "festo|2024": {
   "imdb": "tt30253266",
   "kind": "movie",
@@ -8079,11 +7689,6 @@
   "src": "tmdb",
   "ts": "2026-11-15",
   "y": 2000
- },
- "flodni|2025": {
-  "imdb": null,
-  "src": "tmdb",
-  "ts": "2026-12-19"
  },
  "florence a tokeletlen hang|2016": {
   "imdb": "tt4136084",
@@ -8428,11 +8033,6 @@
   "ts": "2026-11-20",
   "y": 2009
  },
- "garas dezso portre|2002": {
-  "imdb": null,
-  "src": "tmdb",
-  "ts": "2026-12-10"
- },
  "garazsvasari rejtelyek csillogo gyemantok|2014": {
   "imdb": "tt3106464",
   "kind": "movie",
@@ -8497,11 +8097,6 @@
   "src": "tmdb",
   "ts": "2026-11-28",
   "y": 2003
- },
- "gengszterzsaruk 2|2025": {
-  "imdb": null,
-  "src": "tmdb",
-  "ts": "2026-12-03"
  },
  "gengszterzsaruk pantera|2025": {
   "imdb": "tt8008948",
@@ -8744,11 +8339,6 @@
   "ts": "2026-11-07",
   "y": 2020
  },
- "greti vilaga|2020": {
-  "imdb": null,
-  "src": "tmdb",
-  "ts": "2026-12-21"
- },
  "grimm mesek a halasz meg a felesege|2013": {
   "imdb": "tt3426230",
   "kind": "movie",
@@ -8854,11 +8444,6 @@
   "ts": "2026-11-10",
   "y": 1975
  },
- "gyemant ut pora|2022": {
-  "imdb": null,
-  "src": "tmdb",
-  "ts": "2026-11-20"
- },
  "gyerekgyilkossagok|1993": {
   "imdb": "tt0107064",
   "kind": "movie",
@@ -8923,11 +8508,6 @@
   "ts": "2026-10-23",
   "y": 1993
  },
- "gyilkos parti|2022": {
-  "imdb": null,
-  "src": "tmdb",
-  "ts": "2026-11-25"
- },
  "gyilkos sutik a csokis keksz rejtely|2015": {
   "imdb": "tt4621642",
   "kind": "movie",
@@ -8935,11 +8515,6 @@
   "src": "tmdb",
   "ts": "2026-11-10",
   "y": 2015
- },
- "gyilkos sutik a halalos recept|2016": {
-  "imdb": null,
-  "src": "tmdb",
-  "ts": "2026-11-19"
  },
  "gyilkos sutik a karacsonyi puding rejtely|2015": {
   "imdb": "tt4933782",
@@ -9133,11 +8708,6 @@
   "ts": "2026-11-12",
   "y": 2013
  },
- "hab az eskuvoi tortan|2023": {
-  "imdb": null,
-  "src": "tmdb",
-  "ts": "2026-10-22"
- },
  "haboru csaszara|2012": {
   "imdb": "tt2103264",
   "kind": "movie",
@@ -9260,16 +8830,6 @@
   "ts": "2026-10-28",
   "y": 2017
  },
- "hailey dean megoldja holtodiglan|2016": {
-  "imdb": null,
-  "src": "tmdb",
-  "ts": "2026-11-07"
- },
- "hailey dean megoldja lezaratlan ugyek|2018": {
-  "imdb": null,
-  "src": "tmdb",
-  "ts": "2026-11-08"
- },
  "hajnali haztetok|1985": {
   "imdb": "tt0091162",
   "kind": "movie",
@@ -9366,11 +8926,6 @@
   "ts": "2026-11-11",
   "y": 2004
  },
- "halalfutam 3|2012": {
-  "imdb": null,
-  "src": "tmdb",
-  "ts": "2026-11-03"
- },
  "halalfutam|2008": {
   "imdb": "tt0452608",
   "kind": "movie",
@@ -9418,11 +8973,6 @@
   "src": "tmdb",
   "ts": "2026-10-22",
   "y": 2024
- },
- "halallanc|2019": {
-  "imdb": null,
-  "src": "tmdb",
-  "ts": "2026-11-06"
  },
  "halalod napja|2005": {
   "imdb": "tt0431114",
@@ -9829,11 +9379,6 @@
   "ts": "2026-10-22",
   "y": 2013
  },
- "harcos legendaja|2017": {
-  "imdb": null,
-  "src": "tmdb",
-  "ts": "2026-11-03"
- },
  "harcosok klubja|1999": {
   "imdb": "tt0137523",
   "kind": "movie",
@@ -9907,11 +9452,6 @@
   "tmdb_tried": true,
   "ts": "2026-10-29",
   "y": 2008
- },
- "harom fenykep|2017": {
-  "imdb": null,
-  "src": "tmdb",
-  "ts": "2026-12-16"
  },
  "harom ferfi es egy kis holgy|1990": {
   "imdb": "tt0098966",
@@ -10040,11 +9580,6 @@
   "src": "tmdb",
   "ts": "2026-11-04",
   "y": 2011
- },
- "hatarontul|2004": {
-  "imdb": null,
-  "src": "tmdb",
-  "ts": "2026-10-30"
  },
  "hatarozat|1973": {
   "imdb": "tt0068681",
@@ -10175,11 +9710,6 @@
   "tmdb_tried": true,
   "ts": "2026-10-22",
   "y": 2019
- },
- "hazaterok|1994": {
-  "imdb": null,
-  "src": "tmdb",
-  "ts": "2026-11-01"
  },
  "hazibuli 2|1982": {
   "imdb": "tt0083686",
@@ -10602,11 +10132,6 @@
   "ts": "2026-12-04",
   "y": 1983
  },
- "hivatlanok harmadik fejezet|2026": {
-  "imdb": null,
-  "src": "tmdb",
-  "ts": "2026-12-10"
- },
  "hivatlanok masodik fejezet|2024": {
   "imdb": "tt28671344",
   "kind": "movie",
@@ -10929,11 +10454,6 @@
   "ts": "2026-11-12",
   "y": 1988
  },
- "hosok karacsonya|2019": {
-  "imdb": null,
-  "src": "tmdb",
-  "ts": "2026-12-20"
- },
  "hosok kora|2011": {
   "imdb": "tt1590950",
   "kind": "movie",
@@ -11147,11 +10667,6 @@
   "ts": "2026-12-11",
   "y": 2004
  },
- "idegen palyan|2016": {
-  "imdb": null,
-  "src": "tmdb",
-  "ts": "2026-12-12"
- },
  "idegen|2003": {
   "imdb": "tt0312700",
   "kind": "movie",
@@ -11336,11 +10851,6 @@
   "src": "tmdb",
   "ts": "2026-11-25",
   "y": 1965
- },
- "igy keszult broker marcsi|2025": {
-  "imdb": null,
-  "src": "tmdb",
-  "ts": "2026-10-29"
  },
  "igy neveld a sarkanyodat 2|2014": {
   "imdb": "tt1646971",
@@ -11618,11 +11128,6 @@
   "ts": "2026-10-22",
   "y": 1980
  },
- "istenek fegyverzete 2 kondor hadmuvelet|1991": {
-  "imdb": null,
-  "src": "tmdb",
-  "ts": "2026-12-13"
- },
  "istenek fegyverzete|1986": {
   "imdb": "tt0091431",
   "kind": "movie",
@@ -11743,11 +11248,6 @@
   "ts": "2026-10-28",
   "y": 2014
  },
- "jackie a jofiu|1997": {
-  "imdb": null,
-  "src": "tmdb",
-  "ts": "2026-11-08"
- },
  "jackie a legenda|2005": {
   "imdb": "tt0365847",
   "kind": "movie",
@@ -11823,11 +11323,6 @@
   "src": "tmdb",
   "ts": "2026-10-22",
   "y": 1973
- },
- "jane titokzatos esetei elveszett orokseg|2023": {
-  "imdb": null,
-  "src": "tmdb",
-  "ts": "2026-11-25"
  },
  "jane titokzatos esetei halalos recept|2024": {
   "imdb": "tt30887705",
@@ -11949,11 +11444,6 @@
   "src": "tmdb",
   "ts": "2026-11-12",
   "y": 2023
- },
- "jeghoki musical|2010": {
-  "imdb": null,
-  "src": "tmdb",
-  "ts": "2026-11-03"
  },
  "jeghotel fagyos odabent|2021": {
   "imdb": "tt14606600",
@@ -12640,11 +12130,6 @@
   "ts": "2026-11-29",
   "y": 2017
  },
- "karacsony miatt nyitva|2015": {
-  "imdb": null,
-  "src": "tmdb",
-  "ts": "2026-12-20"
- },
  "karacsony receptre|2025": {
   "imdb": "tt36454258",
   "kind": "movie",
@@ -12660,11 +12145,6 @@
   "src": "tmdb",
   "ts": "2026-10-31",
   "y": 2018
- },
- "karacsony szelleme|2015": {
-  "imdb": null,
-  "src": "tmdb",
-  "ts": "2026-12-16"
  },
  "karacsony szelleme|2018": {
   "imdb": "tt8846262",
@@ -12713,11 +12193,6 @@
   "src": "tmdb",
   "ts": "2026-12-18",
   "y": 2021
- },
- "karacsonyi dupla randi|2020": {
-  "imdb": null,
-  "src": "tmdb",
-  "ts": "2026-12-16"
  },
  "karacsonyi felismeres|2018": {
   "imdb": "tt8805246",
@@ -12774,11 +12249,6 @@
   "src": "tmdb",
   "ts": "2026-11-11",
   "y": 2016
- },
- "karacsonyi levelek|2010": {
-  "imdb": null,
-  "src": "tmdb",
-  "ts": "2026-12-06"
  },
  "karacsonyi randi apunak|2020": {
   "imdb": "tt11457736",
@@ -12996,11 +12466,6 @@
   "ts": "2026-10-30",
   "y": 2022
  },
- "kavehazi cigany zene|2025": {
-  "imdb": null,
-  "src": "tmdb",
-  "ts": "2026-11-19"
- },
  "kecskebuvolok|2009": {
   "imdb": "tt1234548",
   "kind": "movie",
@@ -13008,11 +12473,6 @@
   "src": "tmdb",
   "ts": "2026-11-13",
   "y": 2009
- },
- "kedvenc karacsonyi dalom|2021": {
-  "imdb": null,
-  "src": "tmdb",
-  "ts": "2026-11-03"
  },
  "kedvencek temetoje|2019": {
   "imdb": "tt0837563",
@@ -13294,16 +12754,6 @@
   "ts": "2026-10-24",
   "y": 2012
  },
- "kepek tajak emberek 3|2002": {
-  "imdb": null,
-  "src": "tmdb",
-  "ts": "2026-10-22"
- },
- "kepek tajak emberek 4|2002": {
-  "imdb": null,
-  "src": "tmdb",
-  "ts": "2026-10-22"
- },
  "keplet|2009": {
   "imdb": "tt0448011",
   "kind": "movie",
@@ -13441,11 +12891,6 @@
   "ts": "2026-11-18",
   "y": 2014
  },
- "ketelkedem tehat vagyok|2010": {
-  "imdb": null,
-  "src": "tmdb",
-  "ts": "2026-12-05"
- },
  "ketten a gyozelemert|2021": {
   "imdb": "tt13605268",
   "kind": "movie",
@@ -13558,11 +13003,6 @@
   "ts": "2026-12-04",
   "y": 1974
  },
- "ki volt vajda janos titokzatos ginaja|2004": {
-  "imdb": null,
-  "src": "tmdb",
-  "ts": "2026-12-14"
- },
  "ki voltal lanyom|2006": {
   "imdb": "tt0430650",
   "kind": "movie",
@@ -13667,11 +13107,6 @@
   "src": "tmdb",
   "ts": "2026-10-26",
   "y": 2019
- },
- "kimenekites|2026": {
-  "imdb": null,
-  "src": "tmdb",
-  "ts": "2026-10-30"
  },
  "kinai kapcsolat|2017": {
   "imdb": "tt6015706",
@@ -13889,11 +13324,6 @@
   "ts": "2026-10-22",
   "y": 2025
  },
- "kiskutya karacsonyra|2019": {
-  "imdb": null,
-  "src": "tmdb",
-  "ts": "2026-12-16"
- },
  "kismeno|2002": {
   "imdb": "tt0280590",
   "kind": "movie",
@@ -14078,11 +13508,6 @@
   "ts": "2026-10-26",
   "y": 2021
  },
- "kocsis intim megvilagitasban|2016": {
-  "imdb": null,
-  "src": "tmdb",
-  "ts": "2026-11-15"
- },
  "kodaly mindenkie|2018": {
   "imdb": "tt29345244",
   "kind": "movie",
@@ -14195,11 +13620,6 @@
   "src": "tmdb",
   "ts": "2026-11-23",
   "y": 2019
- },
- "kolibrikod|2013": {
-  "imdb": null,
-  "src": "tmdb",
-  "ts": "2026-11-19"
  },
  "kolorado kid|2009": {
   "imdb": "tt0856796",
@@ -14407,11 +13827,6 @@
   "ts": "2026-10-22",
   "y": 1956
  },
- "korniss peter kotodese|2012": {
-  "imdb": null,
-  "src": "tmdb",
-  "ts": "2026-11-03"
- },
  "korok|2017": {
   "imdb": "tt0498381",
   "kind": "movie",
@@ -14587,11 +14002,6 @@
   "src": "tmdb",
   "ts": "2026-12-16",
   "y": 2019
- },
- "kulonleges szallitmany|2010": {
-  "imdb": null,
-  "src": "tmdb",
-  "ts": "2026-11-11"
  },
  "kulonos hazassag|1951": {
   "imdb": "tt0042660",
@@ -14777,11 +14187,6 @@
   "ts": "2026-11-08",
   "y": 2017
  },
- "kuzdelem egy csatornaert|2013": {
-  "imdb": null,
-  "src": "tmdb",
-  "ts": "2026-12-09"
- },
  "kythera|2006": {
   "imdb": "tt0833489",
   "kind": "movie",
@@ -14953,16 +14358,6 @@
   "ts": "2026-12-10",
   "y": 2023
  },
- "latlelet egy korhazrol tetenyi 1956|2017": {
-  "imdb": null,
-  "src": "tmdb",
-  "ts": "2026-11-18"
- },
- "latlelet egy korhazrol|2017": {
-  "imdb": null,
-  "src": "tmdb",
-  "ts": "2026-11-27"
- },
  "latogatas|2010": {
   "imdb": "tt1337338",
   "kind": "movie",
@@ -15084,16 +14479,6 @@
   "src": "tmdb",
   "ts": "2026-12-21",
   "y": 2018
- },
- "legendas vitorlasok a balatonon addio 1943|2011": {
-  "imdb": null,
-  "src": "tmdb",
-  "ts": "2026-11-10"
- },
- "legendas vitorlasok a balatonon kishamis|2017": {
-  "imdb": null,
-  "src": "tmdb",
-  "ts": "2026-11-11"
  },
  "legenyanya|1989": {
   "imdb": "tt0097727",
@@ -15377,11 +14762,6 @@
   "src": "tmdb",
   "ts": "2026-11-04",
   "y": 2015
- },
- "libahercegno|2022": {
-  "imdb": null,
-  "src": "tmdb",
-  "ts": "2026-12-05"
  },
  "like a child fabian juli|2019": {
   "imdb": "tt11425690",
@@ -15812,11 +15192,6 @@
   "ts": "2026-11-29",
   "y": 1937
  },
- "maganyos tarsasag|2022": {
-  "imdb": null,
-  "src": "tmdb",
-  "ts": "2026-12-06"
- },
  "magas szoke ferfi visszater|1974": {
   "imdb": "tt0072080",
   "kind": "movie",
@@ -15923,11 +15298,6 @@
   "ts": "2026-11-18",
   "y": 2010
  },
- "magyar sylvie vartan|1997": {
-  "imdb": null,
-  "src": "tmdb",
-  "ts": "2026-11-17"
- },
  "magyar vandor|2004": {
   "imdb": "tt0370919",
   "kind": "movie",
@@ -15995,11 +15365,6 @@
   "ts": "2026-10-29",
   "y": 2008
  },
- "malenkij robot csepelen|2016": {
-  "imdb": null,
-  "src": "tmdb",
-  "ts": "2026-10-22"
- },
  "mamma mia sose hagyjuk abba|2018": {
   "imdb": "tt6911608",
   "kind": "movie",
@@ -16040,11 +15405,6 @@
   "ts": "2026-10-25",
   "y": 2015
  },
- "mandela|2013": {
-  "imdb": null,
-  "src": "tmdb",
-  "ts": "2026-12-04"
- },
  "mandzsuriai jelolt|2004": {
   "imdb": "tt0368008",
   "kind": "movie",
@@ -16077,16 +15437,6 @@
   "ts": "2026-10-22",
   "y": 2010
  },
- "maradona egy isten elete es halala|2021": {
-  "imdb": null,
-  "src": "tmdb",
-  "ts": "2026-11-02"
- },
- "marai sandor|2008": {
-  "imdb": null,
-  "src": "tmdb",
-  "ts": "2026-11-11"
- },
  "marco polo|2007": {
   "imdb": "tt0813789",
   "kind": "movie",
@@ -16111,11 +15461,6 @@
   "src": "tmdb",
   "ts": "2026-11-29",
   "y": 1991
- },
- "maria terezia szul|2022": {
-  "imdb": null,
-  "src": "tmdb",
-  "ts": "2026-10-27"
  },
  "maris hianyzol|2010": {
   "imdb": "tt1743360",
@@ -16277,11 +15622,6 @@
   "src": "tmdb",
   "ts": "2026-11-22",
   "y": 1994
- },
- "matchmaker mysteries a gyilkolas muveszete|2021": {
-  "imdb": null,
-  "src": "tmdb",
-  "ts": "2026-10-25"
  },
  "matrix feltamadasok|2021": {
   "imdb": "tt10838180",
@@ -16458,11 +15798,6 @@
   "src": "tmdb",
   "ts": "2026-10-26",
   "y": 2014
- },
- "megmento isten|2008": {
-  "imdb": null,
-  "src": "tmdb",
-  "ts": "2026-12-16"
  },
  "megmento|2004": {
   "imdb": "tt0377100",
@@ -16705,11 +16040,6 @@
   "ts": "2026-10-27",
   "y": 1987
  },
- "menetrend|2019": {
-  "imdb": null,
-  "src": "tmdb",
-  "ts": "2026-10-22"
- },
  "mennydorgo robaj|2005": {
   "imdb": "tt0318081",
   "kind": "movie",
@@ -16789,11 +16119,6 @@
   "src": "tmdb",
   "ts": "2026-12-05",
   "y": 2019
- },
- "merlin 2 a varazsloinas 1|2006": {
-  "imdb": null,
-  "src": "tmdb",
-  "ts": "2026-10-22"
  },
  "mersekelt egov|1970": {
   "imdb": "tt0066072",
@@ -17296,11 +16621,6 @@
   "ts": "2026-10-31",
   "y": 2009
  },
- "mogacs mesek|2022": {
-  "imdb": null,
-  "src": "tmdb",
-  "ts": "2026-12-18"
- },
  "mogyoro melo 2|2017": {
   "imdb": "tt3486626",
   "kind": "movie",
@@ -17324,11 +16644,6 @@
   "src": "tmdb",
   "ts": "2026-12-11",
   "y": 2003
- },
- "mondani a mondhatatlant ellie wiesel uzenete|1996": {
-  "imdb": null,
-  "src": "tmdb",
-  "ts": "2026-12-03"
  },
  "mondvacsinalt hos|1992": {
   "imdb": "tt0104412",
@@ -17546,11 +16861,6 @@
   "ts": "2026-12-18",
   "y": 1993
  },
- "ms randi|2023": {
-  "imdb": null,
-  "src": "tmdb",
-  "ts": "2026-11-24"
- },
  "mufasa az oroszlankiraly|2024": {
   "imdb": "tt13186482",
   "kind": "movie",
@@ -17647,21 +16957,6 @@
   "src": "tmdb",
   "ts": "2026-10-30",
   "y": 2017
- },
- "mutargy|1988": {
-  "imdb": null,
-  "src": "tmdb",
-  "ts": "2026-11-17"
- },
- "muzsa csokja kaffka margit bauer ervin|2002": {
-  "imdb": null,
-  "src": "tmdb",
-  "ts": "2026-12-16"
- },
- "muzsak tuze|2022": {
-  "imdb": null,
-  "src": "tmdb",
-  "ts": "2026-11-02"
  },
  "naga gyemant legendaja|2017": {
   "imdb": "tt6288650",
@@ -18115,11 +17410,6 @@
   "ts": "2026-11-29",
   "y": 2009
  },
- "nem szulettem hosnek|2025": {
-  "imdb": null,
-  "src": "tmdb",
-  "ts": "2026-12-12"
- },
  "nem vennek valo videk|2007": {
   "imdb": "tt0477348",
   "kind": "movie",
@@ -18273,11 +17563,6 @@
   "src": "tmdb",
   "ts": "2026-11-29",
   "y": 1989
- },
- "night board|2026": {
-  "imdb": null,
-  "src": "tmdb",
-  "ts": "2026-12-17"
  },
  "niko az unikornis|1998": {
   "imdb": "tt0119782",
@@ -18561,11 +17846,6 @@
   "ts": "2026-11-16",
   "y": 2004
  },
- "nyolcas szekcio|2022": {
-  "imdb": null,
-  "src": "tmdb",
-  "ts": "2026-12-12"
- },
  "nyomas alatt|1997": {
   "imdb": "tt0118670",
   "kind": "movie",
@@ -18831,11 +18111,6 @@
   "ts": "2026-12-08",
   "y": 2010
  },
- "ongyilkos osztag|2016": {
-  "imdb": null,
-  "src": "tmdb",
-  "ts": "2026-11-09"
- },
  "onkivulet|2015": {
   "imdb": "tt2140379",
   "kind": "movie",
@@ -18851,11 +18126,6 @@
   "src": "tmdb",
   "ts": "2026-11-26",
   "y": 1994
- },
- "orangyalhaz|2001": {
-  "imdb": null,
-  "src": "tmdb",
-  "ts": "2026-11-03"
  },
  "ordog a reszletekben|2021": {
   "imdb": "tt10016180",
@@ -18978,11 +18248,6 @@
   "ts": "2026-10-25",
   "y": 2019
  },
- "orokke ebren|2022": {
-  "imdb": null,
-  "src": "tmdb",
-  "ts": "2026-10-22"
- },
  "orokkon orokke|1998": {
   "imdb": "tt0120631",
   "kind": "movie",
@@ -19031,11 +18296,6 @@
   "tmdb_tried": true,
   "ts": "2026-11-01",
   "y": 1991
- },
- "oroszlanszaj|1980": {
-  "imdb": null,
-  "src": "tmdb",
-  "ts": "2026-10-22"
  },
  "oroszlansziv|1990": {
   "imdb": "tt0100029",
@@ -19157,11 +18417,6 @@
   "ts": "2026-11-12",
   "y": 1993
  },
- "osvat erno titokzatos elete|2005": {
-  "imdb": null,
-  "src": "tmdb",
-  "ts": "2026-12-16"
- },
  "osveny a viharsarokban|2013": {
   "imdb": "tt39369795",
   "kind": "movie",
@@ -19219,11 +18474,6 @@
   "tmdb_tried": true,
   "ts": "2026-10-22",
   "y": 2025
- },
- "otvenhat viharaban a vajdasag es 1956|2025": {
-  "imdb": null,
-  "src": "tmdb",
-  "ts": "2026-10-23"
  },
  "ovakodj a torpetol|1978": {
   "imdb": "tt0077578",
@@ -19346,11 +18596,6 @@
   "src": "tmdb",
   "ts": "2026-10-23",
   "y": 1969
- },
- "palackba zart szellem|2021": {
-  "imdb": null,
-  "src": "tmdb",
-  "ts": "2026-11-25"
  },
  "palackozott szerelem|2019": {
   "imdb": "tt9876408",
@@ -19618,11 +18863,6 @@
   "ts": "2026-10-22",
   "y": 2016
  },
- "partra vetve|2002": {
-  "imdb": null,
-  "src": "tmdb",
-  "ts": "2026-11-04"
- },
  "pata tanya baromi buli|2006": {
   "imdb": "tt0414853",
   "kind": "movie",
@@ -19784,11 +19024,6 @@
   "src": "tmdb",
   "ts": "2026-11-02",
   "y": 2002
- },
- "pesti lanyok|2017": {
-  "imdb": null,
-  "src": "tmdb",
-  "ts": "2026-11-22"
  },
  "phillips kapitany|2013": {
   "imdb": "tt1535109",
@@ -20000,11 +19235,6 @@
   "ts": "2026-11-23",
   "y": 1981
  },
- "pofon|2002": {
-  "imdb": null,
-  "src": "tmdb",
-  "ts": "2026-10-30"
- },
  "pogany kiraly|2018": {
   "imdb": "tt6020428",
   "kind": "movie",
@@ -20117,11 +19347,6 @@
   "src": "tmdb",
   "ts": "2026-11-15",
   "y": 2004
- },
- "pokoli egyezseg 2|2017": {
-  "imdb": null,
-  "src": "tmdb",
-  "ts": "2026-11-18"
  },
  "pokoli egyezseg|2013": {
   "imdb": "tt2268419",
@@ -20554,11 +19779,6 @@
   "ts": "2026-11-03",
   "y": 2018
  },
- "reality kozszolgalati musor|2016": {
-  "imdb": null,
-  "src": "tmdb",
-  "ts": "2026-11-04"
- },
  "red 2|2013": {
   "imdb": "tt1821694",
   "kind": "movie",
@@ -20574,16 +19794,6 @@
   "src": "tmdb",
   "ts": "2026-10-29",
   "y": 2010
- },
- "reggeli 2026|2026": {
-  "imdb": null,
-  "src": "tmdb",
-  "ts": "2026-10-22"
- },
- "reggeli show gyilkossag az etlapon|2018": {
-  "imdb": null,
-  "src": "tmdb",
-  "ts": "2026-12-06"
  },
  "reggeli show halalos recept|2018": {
   "imdb": "tt7785090",
@@ -20894,11 +20104,6 @@
   "ts": "2026-12-19",
   "y": 1994
  },
- "ricky az alibi barat|2024": {
-  "imdb": null,
-  "src": "tmdb",
-  "ts": "2026-12-06"
- },
  "rioi kaland|1964": {
   "imdb": "tt0058203",
   "kind": "movie",
@@ -21124,11 +20329,6 @@
   "ts": "2026-11-20",
   "y": 2008
  },
- "romy es michele|1997": {
-  "imdb": null,
-  "src": "tmdb",
-  "ts": "2026-11-06"
- },
  "roncsfilm|1992": {
   "imdb": "tt0105276",
   "kind": "movie",
@@ -21153,16 +20353,6 @@
   "tmdb_tried": true,
   "ts": "2026-10-28",
   "y": 2006
- },
- "rosamunde pilcher a boldogsag nyomaban|2000": {
-  "imdb": null,
-  "src": "tmdb",
-  "ts": "2026-10-22"
- },
- "rosamunde pilcher a szerelem gyozelme|2007": {
-  "imdb": null,
-  "src": "tmdb",
-  "ts": "2026-10-22"
  },
  "rosamunde pilcher a szerelem mindent legyoz|2009": {
   "imdb": "tt1178404",
@@ -21201,11 +20391,6 @@
   "src": "tmdb",
   "ts": "2026-10-22",
   "y": 2011
- },
- "rosamunde pilcher eljegyezve szerelmesen elveszve|2012": {
-  "imdb": null,
-  "src": "tmdb",
-  "ts": "2026-10-22"
  },
  "rosamunde pilcher siralyok a szelben|1999": {
   "imdb": "tt0222330",
@@ -21302,21 +20487,6 @@
   "ts": "2026-10-22",
   "y": 2006
  },
- "rozsaszinu kishaz|2017": {
-  "imdb": null,
-  "src": "tmdb",
-  "ts": "2026-12-02"
- },
- "rtl hirado esti kiadas|2026": {
-  "imdb": null,
-  "src": "tmdb",
-  "ts": "2026-10-22"
- },
- "rubens lany|2019": {
-  "imdb": null,
-  "src": "tmdb",
-  "ts": "2026-10-22"
- },
  "rumlis vakacio|2006": {
   "imdb": "tt0449089",
   "kind": "movie",
@@ -21362,11 +20532,6 @@
   "src": "tmdb",
   "ts": "2026-12-19",
   "y": 1964
- },
- "sajat erdo|2004": {
-  "imdb": null,
-  "src": "tmdb",
-  "ts": "2026-10-23"
  },
  "sajat erdo|2023": {
   "imdb": "tt23849788",
@@ -21415,16 +20580,6 @@
   "src": "tmdb",
   "ts": "2026-10-26",
   "y": 2023
- },
- "saman mitosz 1|2002": {
-  "imdb": null,
-  "src": "tmdb",
-  "ts": "2026-12-11"
- },
- "saman mitosz 2|2002": {
-  "imdb": null,
-  "src": "tmdb",
-  "ts": "2026-12-11"
  },
  "samanok kora|2024": {
   "imdb": "tt27589902",
@@ -21677,11 +20832,6 @@
   "ts": "2026-11-18",
   "y": 1967
  },
- "sello a pecsetgyurun i|1967": {
-  "imdb": null,
-  "src": "tmdb",
-  "ts": "2026-11-18"
- },
  "sello es a napkiraly|2022": {
   "imdb": "tt2328678",
   "kind": "movie",
@@ -21745,11 +20895,6 @@
   "src": "tmdb",
   "ts": "2026-10-28",
   "y": 2017
- },
- "seuso 2|2016": {
-  "imdb": null,
-  "src": "tmdb",
-  "ts": "2026-11-28"
  },
  "seveled|2019": {
   "imdb": "tt8448426",
@@ -21997,11 +21142,6 @@
   "ts": "2026-11-12",
   "y": 2015
  },
- "skorpiokiraly a lelkek konyve|2018": {
-  "imdb": null,
-  "src": "tmdb",
-  "ts": "2026-12-18"
- },
  "skorpiokiraly|2002": {
   "imdb": "tt0277296",
   "kind": "movie",
@@ -22009,16 +21149,6 @@
   "src": "tmdb",
   "ts": "2026-11-16",
   "y": 2002
- },
- "snetberger tanitvanyok a zene felemel|2016": {
-  "imdb": null,
-  "src": "tmdb",
-  "ts": "2026-11-20"
- },
- "snetberger tanitvanyok|2016": {
-  "imdb": null,
-  "src": "tmdb",
-  "ts": "2026-12-13"
  },
  "sniff es a tolvajbanda|2008": {
   "imdb": "tt2265555",
@@ -22085,11 +21215,6 @@
   "ts": "2026-10-27",
   "y": 2009
  },
- "solum sziget|2019": {
-  "imdb": null,
-  "src": "tmdb",
-  "ts": "2026-10-22"
- },
  "solyom nyomaban|1968": {
   "imdb": "tt0063638",
   "kind": "movie",
@@ -22129,11 +21254,6 @@
   "src": "tmdb",
   "ts": "2026-11-23",
   "y": 2020
- },
- "sose halunk meg|1986": {
-  "imdb": null,
-  "src": "tmdb",
-  "ts": "2026-10-22"
  },
  "sose halunk meg|1993": {
   "imdb": "tt0108194",
@@ -22230,16 +21350,6 @@
   "src": "tmdb",
   "ts": "2026-11-02",
   "y": 2008
- },
- "spartacus 1|2004": {
-  "imdb": null,
-  "src": "tmdb",
-  "ts": "2026-10-22"
- },
- "spartacus 2|2004": {
-  "imdb": null,
-  "src": "tmdb",
-  "ts": "2026-10-22"
  },
  "spartacus|1960": {
   "imdb": "tt0054331",
@@ -22377,11 +21487,6 @@
   "ts": "2026-11-11",
   "y": 2004
  },
- "steamboy gozfiu|2004": {
-  "imdb": null,
-  "src": "tmdb",
-  "ts": "2026-12-12"
- },
  "step up|2006": {
   "imdb": "tt0462590",
   "kind": "movie",
@@ -22430,11 +21535,6 @@
   "src": "tmdb",
   "ts": "2026-10-29",
   "y": 1994
- },
- "street heart beat|1999": {
-  "imdb": null,
-  "src": "tmdb",
-  "ts": "2026-12-08"
  },
  "streetdance step up 2|2008": {
   "imdb": "tt1023481",
@@ -22572,11 +21672,6 @@
   "src": "tmdb",
   "ts": "2026-11-01",
   "y": 2014
- },
- "szabaditsatok ki willy t 3 a mentoakcio|1997": {
-  "imdb": null,
-  "src": "tmdb",
-  "ts": "2026-12-04"
  },
  "szabaditsatok ki willyt 2|1995": {
   "imdb": "tt0113114",
@@ -23643,11 +22738,6 @@
   "ts": "2026-10-28",
   "y": 2022
  },
- "szinte karacsony|2016": {
-  "imdb": null,
-  "src": "tmdb",
-  "ts": "2026-11-25"
- },
  "sziv bajnokai|2009": {
   "imdb": "tt0878804",
   "kind": "movie",
@@ -23655,11 +22745,6 @@
   "src": "tmdb",
   "ts": "2026-10-22",
   "y": 2009
- },
- "sziv terhe|2022": {
-  "imdb": null,
-  "src": "tmdb",
-  "ts": "2026-11-30"
  },
  "szivek kikotoje|2020": {
   "imdb": "tt13972476",
@@ -23877,11 +22962,6 @@
   "src": "tmdb",
   "ts": "2026-10-28",
   "y": 2023
- },
- "szovjet levelezopajtas|2011": {
-  "imdb": null,
-  "src": "tmdb",
-  "ts": "2026-11-01"
  },
  "sztalin halala|2017": {
   "imdb": "tt4686844",
@@ -24154,11 +23234,6 @@
   "ts": "2026-12-18",
   "y": 1990
  },
- "tamad a hold|2012": {
-  "imdb": null,
-  "src": "tmdb",
-  "ts": "2026-12-16"
- },
  "tamad a mars|1996": {
   "imdb": "tt0116996",
   "kind": "movie",
@@ -24296,11 +23371,6 @@
   "src": "tmdb",
   "ts": "2026-10-25",
   "y": 2025
- },
- "tart kapukkal|2014": {
-  "imdb": null,
-  "src": "tmdb",
-  "ts": "2026-12-10"
  },
  "tartotiszt|2013": {
   "imdb": "tt4126248",
@@ -24462,16 +23532,6 @@
   "src": "tmdb",
   "ts": "2026-11-29",
   "y": 2007
- },
- "teleshop|2025": {
-  "imdb": null,
-  "src": "tmdb",
-  "ts": "2026-12-18"
- },
- "teleshop|2026": {
-  "imdb": null,
-  "src": "tmdb",
-  "ts": "2026-10-22"
  },
  "teli boldogsag|2018": {
   "imdb": "tt7594384",
@@ -24672,11 +23732,6 @@
   "src": "tmdb",
   "ts": "2026-11-18",
   "y": 2005
- },
- "terror ot napja|2022": {
-  "imdb": null,
-  "src": "tmdb",
-  "ts": "2026-10-22"
  },
  "terrorcsapda|2004": {
   "imdb": "tt0402127",
@@ -25279,11 +24334,6 @@
   "ts": "2026-10-29",
   "y": 2019
  },
- "tord meg az atkot|2023": {
-  "imdb": null,
-  "src": "tmdb",
-  "ts": "2026-11-11"
- },
  "toresvonal|2015": {
   "imdb": "tt2126355",
   "kind": "movie",
@@ -25398,21 +24448,6 @@
   "tmdb_tried": true,
   "ts": "2026-10-24",
   "y": 2019
- },
- "torvenyszeki esetek holttestek kozott|2018": {
-  "imdb": null,
-  "src": "tmdb",
-  "ts": "2026-11-25"
- },
- "torvenyszeki esetek vedtelen nok gyilkosa|2019": {
-  "imdb": null,
-  "src": "tmdb",
-  "ts": "2026-11-27"
- },
- "torzo portrevazlat szots istvanrol|1990": {
-  "imdb": null,
-  "src": "tmdb",
-  "ts": "2026-12-08"
  },
  "total gaz|2016": {
   "imdb": "tt4993964",
@@ -25716,11 +24751,6 @@
   "ts": "2026-11-15",
   "y": 2004
  },
- "tuz szajabol|2025": {
-  "imdb": null,
-  "src": "tmdb",
-  "ts": "2026-11-25"
- },
  "tuzfal|2006": {
   "imdb": "tt0408345",
   "kind": "movie",
@@ -25881,11 +24911,6 @@
   "src": "tmdb",
   "ts": "2026-12-16",
   "y": 2021
- },
- "ujabb rendorsztori|1992": {
-  "imdb": null,
-  "src": "tmdb",
-  "ts": "2026-11-16"
  },
  "ujoncok napja|2014": {
   "imdb": "tt2223990",
@@ -26291,11 +25316,6 @@
   "ts": "2026-11-04",
   "y": 1995
  },
- "uton hazafele 2 eltevedve san franciscoban|1996": {
-  "imdb": null,
-  "src": "tmdb",
-  "ts": "2026-12-21"
- },
  "uton hazafele egy hihetetlen utazas|1993": {
   "imdb": "tt0107131",
   "kind": "movie",
@@ -26434,11 +25454,6 @@
   "ts": "2026-10-23",
   "y": 2021
  },
- "vadlovak|2021": {
-  "imdb": null,
-  "src": "tmdb",
-  "ts": "2026-10-22"
- },
  "vadmacska|2024": {
   "imdb": "tt36153493",
   "kind": "movie",
@@ -26511,26 +25526,6 @@
   "src": "tmdb",
   "ts": "2026-10-22",
   "y": 2020
- },
- "vajdasag kincsenek orzoi|2021": {
-  "imdb": null,
-  "src": "tmdb",
-  "ts": "2026-12-01"
- },
- "vajdasagi triptichon a taj|2020": {
-  "imdb": null,
-  "src": "tmdb",
-  "ts": "2026-11-19"
- },
- "vajdasagi triptichon elmelkedes emberekrol es foldrol|2021": {
-  "imdb": null,
-  "src": "tmdb",
-  "ts": "2026-11-19"
- },
- "vajdasagi triptichon oroksegunk|2021": {
-  "imdb": null,
-  "src": "tmdb",
-  "ts": "2026-11-26"
  },
  "vak szenvedely|2001": {
   "imdb": "tt0259218",
@@ -27007,11 +26002,6 @@
   "ts": "2026-10-22",
   "y": 2022
  },
- "vegtelenben a ketto|2020": {
-  "imdb": null,
-  "src": "tmdb",
-  "ts": "2026-12-13"
- },
  "vegtelenben ketto|2020": {
   "imdb": "tt13225598",
   "kind": "movie",
@@ -27212,11 +26202,6 @@
   "ts": "2026-11-04",
   "y": 2012
  },
- "verfarkasok ejszakaja|2024": {
-  "imdb": null,
-  "src": "tmdb",
-  "ts": "2026-10-22"
- },
  "verfarkasok|2024": {
   "imdb": "tt15041836",
   "kind": "movie",
@@ -27249,11 +26234,6 @@
   "src": "tmdb",
   "ts": "2026-11-02",
   "y": 2013
- },
- "vermonti karacsony|2016": {
-  "imdb": null,
-  "src": "tmdb",
-  "ts": "2026-11-02"
  },
  "verszerzodes|1983": {
   "imdb": "tt0084878",
@@ -27303,11 +26283,6 @@
   "tmdb_tried": true,
   "ts": "2026-12-05",
   "y": 2009
- },
- "veszelyes viszonyok|2026": {
-  "imdb": null,
-  "src": "tmdb",
-  "ts": "2026-12-02"
  },
  "veszelyes vizeken|1994": {
   "imdb": "tt0110997",
@@ -27604,11 +26579,6 @@
   "src": "tmdb",
   "ts": "2026-10-22",
   "y": 2025
- },
- "viza egy oriashal utja|2021": {
-  "imdb": null,
-  "src": "tmdb",
-  "ts": "2026-12-14"
  },
  "vizesnyolcas|1998": {
   "imdb": "tt0120484",
@@ -27938,11 +26908,6 @@
   "ts": "2026-10-30",
   "y": 2019
  },
- "yes|2014": {
-  "imdb": null,
-  "src": "tmdb",
-  "ts": "2026-10-22"
- },
  "z az elveszett varos|2016": {
   "imdb": "tt1212428",
   "kind": "movie",
@@ -27991,11 +26956,6 @@
   "src": "tmdb",
   "ts": "2026-10-22",
   "y": 2016
- },
- "zene ereje|2011": {
-  "imdb": null,
-  "src": "tmdb",
-  "ts": "2026-11-27"
  },
  "zene es szoveg|2007": {
   "imdb": "tt0758766",
