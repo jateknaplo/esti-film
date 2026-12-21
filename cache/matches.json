@@ -655,6 +655,15 @@
   "ts": "2026-11-04",
   "y": 1980
  },
+ "ajandeksuttogo|2022": {
+  "alt": "jolly good christmas",
+  "imdb": "tt18077672",
+  "kind": "movie",
+  "orig": "Jolly Good Christmas",
+  "src": "tmdb",
+  "ts": "2026-12-21",
+  "y": 2022
+ },
  "akac es a meze a legmagyarabb fa tortenete|2022": {
   "imdb": "tt30506197",
   "kind": "movie",
@@ -1132,6 +1141,14 @@
   "ts": "2026-12-05",
   "y": 1969
  },
+ "alvilagi lovagok|2025": {
+  "imdb": "tt21815562",
+  "kind": "movie",
+  "orig": "The Alto Knights",
+  "src": "tmdb",
+  "ts": "2026-12-21",
+  "y": 2025
+ },
  "alvin es a mokusok a mokas menet|2015": {
   "imdb": "tt2974918",
   "kind": "movie",
@@ -1355,6 +1372,14 @@
   "src": "tmdb",
   "ts": "2026-11-26",
   "y": 1997
+ },
+ "angry birds 2 a film|2019": {
+  "imdb": "tt6095472",
+  "kind": "movie",
+  "orig": "The Angry Birds Movie 2",
+  "src": "tmdb",
+  "ts": "2026-12-21",
+  "y": 2019
  },
  "angry birds a film|2016": {
   "imdb": "tt1985949",
@@ -2823,6 +2848,14 @@
   "src": "tmdb",
   "ts": "2026-11-01",
   "y": 2024
+ },
+ "bergyilkos mary|2018": {
+  "imdb": "tt6421110",
+  "kind": "movie",
+  "orig": "Proud Mary",
+  "src": "tmdb",
+  "ts": "2026-12-21",
+  "y": 2018
  },
  "bergyilkosek|2010": {
   "imdb": "tt1103153",
@@ -4567,6 +4600,14 @@
   "ts": "2026-11-15",
   "y": 2016
  },
+ "csodak utjan|2023": {
+  "imdb": "tt12712604",
+  "kind": "movie",
+  "orig": "The Miracle Club",
+  "src": "tmdb",
+  "ts": "2026-12-21",
+  "y": 2023
+ },
  "csodalatos julia|2004": {
   "imdb": "tt0340012",
   "kind": "movie",
@@ -5310,6 +5351,11 @@
   "ts": "2026-11-15",
   "y": 2021
  },
+ "dungeons and dragons 3 a satani sotetseg konyve|2012": {
+  "imdb": null,
+  "src": "tmdb",
+  "ts": "2026-12-21"
+ },
  "dungeons and dragons a satani sotetseg konyve|2012": {
   "imdb": null,
   "kind": "tv",
@@ -5838,6 +5884,14 @@
   "ts": "2026-10-22",
   "y": 2016
  },
+ "egykutya|2025": {
+  "imdb": "tt35205649",
+  "kind": "movie",
+  "orig": "Egykutya",
+  "src": "tmdb",
+  "ts": "2026-12-21",
+  "y": 2025
+ },
  "egyszemelyes hadsereg|2016": {
   "imdb": "tt4382824",
   "kind": "movie",
@@ -6202,6 +6256,15 @@
   "ts": "2026-11-20",
   "y": 2001
  },
+ "ellenseg koztunk van harom kemtortenet|2010": {
+  "imdb": "tt1911535",
+  "kind": "movie",
+  "orig": "Az ellenség köztünk van",
+  "src": "index",
+  "tmdb_tried": true,
+  "ts": "2026-12-21",
+  "y": 2010
+ },
  "ellenseges terulet|2001": {
   "imdb": "tt0159273",
   "kind": "movie",
@@ -6482,6 +6545,14 @@
   "src": "tmdb",
   "ts": "2026-11-11",
   "y": 2011
+ },
+ "elveszve marokkoban|2013": {
+  "imdb": "tt1680123",
+  "kind": "movie",
+  "orig": "Collision",
+  "src": "tmdb",
+  "ts": "2026-12-21",
+  "y": 2013
  },
  "elvetemult gyilkos|2024": {
   "imdb": "tt21151212",
@@ -7223,6 +7294,14 @@
   "src": "tmdb",
   "ts": "2026-11-16",
   "y": 2016
+ },
+ "feher farkasok|1969": {
+  "imdb": "tt0063798",
+  "kind": "movie",
+  "orig": "Weisse Wölfe",
+  "src": "tmdb",
+  "ts": "2026-12-21",
+  "y": 1969
  },
  "feher pokol|2012": {
   "imdb": "tt1601913",
@@ -8009,6 +8088,14 @@
   "ts": "2026-10-22",
   "y": 1968
  },
+ "fure lepni szabad|1960": {
+  "imdb": "tt0053847",
+  "kind": "movie",
+  "orig": "Fűre lépni szabad",
+  "src": "tmdb",
+  "ts": "2026-12-21",
+  "y": 1960
+ },
  "furesz 3|2006": {
   "imdb": "tt0489270",
   "kind": "movie",
@@ -8033,6 +8120,14 @@
   "ts": "2026-11-12",
   "y": 2024
  },
+ "fustolgo aszok|2006": {
+  "imdb": "tt0475394",
+  "kind": "movie",
+  "orig": "Smokin' Aces",
+  "src": "tmdb",
+  "ts": "2026-12-21",
+  "y": 2006
+ },
  "futar|2019": {
   "imdb": "tt8075016",
   "kind": "movie",
@@ -8040,6 +8135,14 @@
   "src": "tmdb",
   "ts": "2026-11-29",
   "y": 2019
+ },
+ "futni mentem|2024": {
+  "imdb": "tt14466284",
+  "kind": "movie",
+  "orig": "Futni mentem",
+  "src": "tmdb",
+  "ts": "2026-12-21",
+  "y": 2024
  },
  "futotuz|2005": {
   "imdb": null,
@@ -9211,6 +9314,14 @@
   "ts": "2026-11-07",
   "y": 2012
  },
+ "halalos tevedes|1970": {
+  "imdb": "tt0066496",
+  "kind": "movie",
+  "orig": "Tödlicher Irrtum",
+  "src": "tmdb",
+  "ts": "2026-12-21",
+  "y": 1970
+ },
  "halalra jelolve|1990": {
   "imdb": "tt0100114",
   "kind": "movie",
@@ -9808,6 +9919,14 @@
   "ts": "2026-11-02",
   "y": 1980
  },
+ "hazinyuszi|2008": {
+  "imdb": "tt0852713",
+  "kind": "movie",
+  "orig": "The House Bunny",
+  "src": "tmdb",
+  "ts": "2026-12-21",
+  "y": 2008
+ },
  "hazugsag muveszete|2019": {
   "imdb": "tt5563334",
   "kind": "movie",
@@ -10187,6 +10306,14 @@
   "src": "tmdb",
   "ts": "2026-10-28",
   "y": 2015
+ },
+ "hitmen a bergyilkos hajsza|2023": {
+  "imdb": "tt16248294",
+  "kind": "movie",
+  "orig": "Hitmen",
+  "src": "tmdb",
+  "ts": "2026-12-21",
+  "y": 2023
  },
  "hivatali karacsony|2016": {
   "imdb": "tt1711525",
@@ -10669,6 +10796,14 @@
   "ts": "2026-11-09",
   "y": 2009
  },
+ "hunter killer kuldetes|2018": {
+  "imdb": "tt1846589",
+  "kind": "movie",
+  "orig": "Hunter Killer",
+  "src": "tmdb",
+  "ts": "2026-12-21",
+  "y": 2018
+ },
  "hunyady sandor negy apro tortenet|2021": {
   "imdb": "tt35820180",
   "kind": "movie",
@@ -11139,6 +11274,14 @@
   "ts": "2026-10-22",
   "y": 2019
  },
+ "ip man a becsulet utjan|2008": {
+  "imdb": "tt1220719",
+  "kind": "movie",
+  "orig": "葉問",
+  "src": "tmdb",
+  "ts": "2026-12-21",
+  "y": 2008
+ },
  "ip man a vedelmezo|2015": {
   "imdb": "tt2888046",
   "kind": "movie",
@@ -11408,6 +11551,15 @@
   "src": "tmdb",
   "ts": "2026-10-22",
   "y": 1973
+ },
+ "james bond casino royale|2006": {
+  "imdb": "tt0381061",
+  "kind": "movie",
+  "orig": "Casino Royale",
+  "src": "index",
+  "tmdb_tried": true,
+  "ts": "2026-12-21",
+  "y": 2006
  },
  "jane titokzatos esetei halalos recept|2024": {
   "imdb": "tt30887705",
@@ -12268,6 +12420,14 @@
   "ts": "2026-10-29",
   "y": 2018
  },
+ "karacsonyi atalakitas|2022": {
+  "imdb": "tt21821322",
+  "kind": "movie",
+  "orig": "Designing Christmas",
+  "src": "tmdb",
+  "ts": "2026-12-21",
+  "y": 2022
+ },
  "karacsonyi casanova|2023": {
   "imdb": "tt27728751",
   "kind": "movie",
@@ -12752,6 +12912,15 @@
   "src": "tmdb",
   "ts": "2026-12-11",
   "y": 2020
+ },
+ "kemek a porfeszekben rimner gabor tortenete|2009": {
+  "imdb": "tt1373451",
+  "kind": "movie",
+  "orig": "Kémek a porfészekben",
+  "src": "index",
+  "tmdb_tried": true,
+  "ts": "2026-12-21",
+  "y": 2009
  },
  "kemek mint mi|1985": {
   "imdb": "tt0090056",
@@ -13539,6 +13708,14 @@
   "src": "tmdb",
   "ts": "2026-11-09",
   "y": 2008
+ },
+ "kleopatra|1963": {
+  "imdb": "tt0056937",
+  "kind": "movie",
+  "orig": "Cleopatra",
+  "src": "tmdb",
+  "ts": "2026-12-21",
+  "y": 1963
  },
  "klinika husz ev mulva|2005": {
   "imdb": "tt0441789",
@@ -15775,6 +15952,14 @@
   "ts": "2026-11-20",
   "y": 2023
  },
+ "medal|2003": {
+  "imdb": "tt0288045",
+  "kind": "movie",
+  "orig": "The Medallion",
+  "src": "tmdb",
+  "ts": "2026-12-21",
+  "y": 2003
+ },
  "meg 2 az arok|2023": {
   "imdb": "tt9224104",
   "kind": "movie",
@@ -16434,6 +16619,14 @@
   "ts": "2026-11-23",
   "y": 2025
  },
+ "micsoda ejszaka|1958": {
+  "imdb": "tt0157995",
+  "kind": "movie",
+  "orig": "Micsoda éjszaka!",
+  "src": "tmdb",
+  "ts": "2026-12-21",
+  "y": 1958
+ },
  "micsoda hosno|2022": {
   "imdb": "tt15676954",
   "kind": "movie",
@@ -16457,6 +16650,14 @@
   "src": "tmdb",
   "ts": "2026-11-23",
   "y": 2016
+ },
+ "mig a jackpot el nem valaszt|2008": {
+  "imdb": "tt1033643",
+  "kind": "movie",
+  "orig": "What Happens in Vegas",
+  "src": "tmdb",
+  "ts": "2026-12-21",
+  "y": 2008
  },
  "mignon|2019": {
   "imdb": "tt8546392",
@@ -17482,6 +17683,14 @@
   "src": "tmdb",
   "ts": "2026-10-22",
   "y": 1986
+ },
+ "negybalkez|2001": {
+  "imdb": "tt0161083",
+  "kind": "movie",
+  "orig": "What's the Worst That Could Happen?",
+  "src": "tmdb",
+  "ts": "2026-12-21",
+  "y": 2001
  },
  "negyedik|2011": {
   "imdb": "tt1464540",
@@ -20563,6 +20772,14 @@
   "ts": "2026-11-09",
   "y": 2017
  },
+ "rossz anyak|2016": {
+  "imdb": "tt4651520",
+  "kind": "movie",
+  "orig": "Bad Moms",
+  "src": "tmdb",
+  "ts": "2026-12-21",
+  "y": 2016
+ },
  "rossz hold|1996": {
   "imdb": "tt0115610",
   "kind": "movie",
@@ -20611,6 +20828,14 @@
   "ts": "2026-10-22",
   "y": 2006
  },
+ "rubinvoros|2013": {
+  "imdb": "tt2418558",
+  "kind": "movie",
+  "orig": "Rubinrot",
+  "src": "tmdb",
+  "ts": "2026-12-21",
+  "y": 2013
+ },
  "rumlis vakacio|2006": {
   "imdb": "tt0449089",
   "kind": "movie",
@@ -20640,6 +20865,14 @@
   "kind": "tv",
   "src": "tmdb",
   "ts": "2026-11-03"
+ },
+ "s w a t tuzveszely|2011": {
+  "imdb": "tt1621429",
+  "kind": "movie",
+  "orig": "S.W.A.T.: Firefight",
+  "src": "tmdb",
+  "ts": "2026-12-21",
+  "y": 2011
  },
  "sabrina|1995": {
   "imdb": "tt0114319",
@@ -22240,6 +22473,14 @@
   "ts": "2026-10-22",
   "y": 2006
  },
+ "szent gyorgy es a sarkany|2004": {
+  "imdb": "tt0306892",
+  "kind": "movie",
+  "orig": "George and the Dragon",
+  "src": "tmdb",
+  "ts": "2026-12-21",
+  "y": 2004
+ },
  "szent peter esernyoje|1958": {
   "imdb": "tt0052263",
   "kind": "movie",
@@ -22359,6 +22600,14 @@
   "src": "tmdb",
   "ts": "2026-11-23",
   "y": 2001
+ },
+ "szerelem algoritmusa|2021": {
+  "imdb": "tt13897490",
+  "kind": "movie",
+  "orig": "The Perfect Wedding Match",
+  "src": "tmdb",
+  "ts": "2026-12-21",
+  "y": 2021
  },
  "szerelem angolosan|2014": {
   "imdb": "tt1725986",
@@ -23091,6 +23340,11 @@
   "src": "tmdb",
   "ts": "2026-10-28",
   "y": 2023
+ },
+ "szovjet levelezopajtas|2011": {
+  "imdb": null,
+  "src": "tmdb",
+  "ts": "2026-12-21"
  },
  "sztalin halala|2017": {
   "imdb": "tt4686844",
@@ -25059,6 +25313,14 @@
   "ts": "2026-11-23",
   "y": 2014
  },
+ "ujra a palyan|2022": {
+  "imdb": "tt6048442",
+  "kind": "movie",
+  "orig": "Back on the Strip",
+  "src": "tmdb",
+  "ts": "2026-12-21",
+  "y": 2023
+ },
  "ujra az irodaban|2025": {
   "imdb": "tt35304920",
   "kind": "movie",
@@ -25454,6 +25716,14 @@
   "src": "tmdb",
   "ts": "2026-11-04",
   "y": 1995
+ },
+ "utolso vakacio|2006": {
+  "imdb": "tt0408985",
+  "kind": "movie",
+  "orig": "Last Holiday",
+  "src": "tmdb",
+  "ts": "2026-12-21",
+  "y": 2006
  },
  "uton hazafele 2 eltevedve san franciscoban|1996": {
   "imdb": null,
@@ -26539,6 +26809,14 @@
   "src": "tmdb",
   "ts": "2026-11-08",
   "y": 2000
+ },
+ "viragarus|2026": {
+  "imdb": "tt33214716",
+  "kind": "movie",
+  "orig": "The Florist",
+  "src": "tmdb",
+  "ts": "2026-12-21",
+  "y": 2026
  },
  "viragok volgye|2006": {
   "imdb": "tt0392883",
