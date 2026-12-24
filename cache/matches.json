@@ -779,6 +779,14 @@
   "ts": "2026-10-24",
   "y": 2004
  },
+ "ali g indahouse|2002": {
+  "imdb": "tt0284837",
+  "kind": "movie",
+  "orig": "Ali G Indahouse",
+  "src": "tmdb",
+  "ts": "2026-12-24",
+  "y": 2002
+ },
  "alibi com|2017": {
   "imdb": "tt5657028",
   "kind": "movie",
@@ -938,6 +946,14 @@
   "src": "tmdb",
   "ts": "2026-11-18",
   "y": 1973
+ },
+ "almaink lova|2020": {
+  "imdb": "tt9883996",
+  "kind": "movie",
+  "orig": "Dream Horse",
+  "src": "tmdb",
+  "ts": "2026-12-24",
+  "y": 2021
  },
  "almatlansag|2002": {
   "imdb": "tt0278504",
@@ -1536,6 +1552,14 @@
   "ts": "2026-12-19",
   "y": 2020
  },
+ "anyak elszabadulva|2017": {
+  "imdb": "tt5829040",
+  "kind": "movie",
+  "orig": "Fun Mom Dinner",
+  "src": "tmdb",
+  "ts": "2026-12-24",
+  "y": 2017
+ },
  "anyak napja|2016": {
   "imdb": "tt4824302",
   "kind": "movie",
@@ -2008,6 +2032,14 @@
   "src": "tmdb",
   "ts": "2026-10-26",
   "y": 1998
+ },
+ "atkozottul veszett sokkoloan gonosz es hitvany|2018": {
+  "imdb": "tt2481498",
+  "kind": "movie",
+  "orig": "Extremely Wicked, Shockingly Evil and Vile",
+  "src": "tmdb",
+  "ts": "2026-12-24",
+  "y": 2019
  },
  "atlantis leall|2011": {
   "imdb": "tt1578259",
@@ -3832,6 +3864,14 @@
   "ts": "2026-12-02",
   "y": 2017
  },
+ "casino|1995": {
+  "imdb": "tt0112641",
+  "kind": "movie",
+  "orig": "Casino",
+  "src": "tmdb",
+  "ts": "2026-12-24",
+  "y": 1995
+ },
  "casper|1995": {
   "imdb": "tt0112642",
   "kind": "movie",
@@ -4794,6 +4834,11 @@
   "ts": "2026-12-16",
   "y": 1988
  },
+ "curtis a legismertebb senki|2026": {
+  "imdb": null,
+  "src": "tmdb",
+  "ts": "2026-12-24"
+ },
  "curtiz|2018": {
   "imdb": "tt6774588",
   "kind": "movie",
@@ -5214,6 +5259,14 @@
   "src": "tmdb",
   "ts": "2026-10-22",
   "y": 2003
+ },
+ "dol a mone|2012": {
+  "imdb": "tt0404978",
+  "kind": "movie",
+  "orig": "Gambit",
+  "src": "tmdb",
+  "ts": "2026-12-24",
+  "y": 2012
  },
  "dolcsi vita|1998": {
   "imdb": "tt0120678",
@@ -5972,6 +6025,14 @@
   "ts": "2026-11-18",
   "y": 2016
  },
+ "egyszeruen bonyolult|2009": {
+  "imdb": "tt1230414",
+  "kind": "movie",
+  "orig": "It's Complicated",
+  "src": "tmdb",
+  "ts": "2026-12-24",
+  "y": 2009
+ },
  "egyutt kezdtuk|2022": {
   "imdb": "tt14028056",
   "kind": "movie",
@@ -6593,6 +6654,14 @@
   "src": "tmdb",
   "ts": "2026-12-18",
   "y": 2011
+ },
+ "elveszett konyvtar fosztogatoi|2022": {
+  "imdb": "tt21160106",
+  "kind": "movie",
+  "orig": "Либерея: Охотники за сокровищами",
+  "src": "tmdb",
+  "ts": "2026-12-24",
+  "y": 2022
  },
  "elveszett remeny|2006": {
   "imdb": "tt0469045",
@@ -7538,6 +7607,15 @@
   "ts": "2026-10-26",
   "y": 2011
  },
+ "fektelen szaguldas|2018": {
+  "alt": "25 kmh",
+  "imdb": "tt7225386",
+  "kind": "movie",
+  "orig": "25 km/h",
+  "src": "tmdb",
+  "ts": "2026-12-24",
+  "y": 2018
+ },
  "fektelenul 2 teljes gozzel|1997": {
   "imdb": "tt0120179",
   "kind": "movie",
@@ -7913,6 +7991,14 @@
   "tmdb_tried": true,
   "ts": "2026-11-02",
   "y": 2002
+ },
+ "fletch 2 szenzacios ajanlat|1989": {
+  "imdb": "tt0097366",
+  "kind": "movie",
+  "orig": "Fletch Lives",
+  "src": "tmdb",
+  "ts": "2026-12-24",
+  "y": 1989
  },
  "fletch|1985": {
   "imdb": "tt0089155",
@@ -8503,6 +8589,14 @@
   "src": "tmdb",
   "ts": "2026-12-23",
   "y": 1998
+ },
+ "godzilla|2014": {
+  "imdb": "tt0831387",
+  "kind": "movie",
+  "orig": "Godzilla",
+  "src": "tmdb",
+  "ts": "2026-12-24",
+  "y": 2014
  },
  "golyak|2016": {
   "imdb": "tt4624424",
@@ -10346,6 +10440,14 @@
   "ts": "2026-10-28",
   "y": 1993
  },
+ "hianyzo hozzavalo|2021": {
+  "imdb": "tt14757296",
+  "kind": "movie",
+  "orig": "The Baker's Son",
+  "src": "tmdb",
+  "ts": "2026-12-24",
+  "y": 2021
+ },
  "hid a kwai folyon|1957": {
   "imdb": "tt0050212",
   "kind": "movie",
@@ -11714,6 +11816,15 @@
   "ts": "2026-12-21",
   "y": 2006
  },
+ "james bond skyfall|2012": {
+  "imdb": "tt1074638",
+  "kind": "movie",
+  "orig": "Skyfall",
+  "src": "index",
+  "tmdb_tried": true,
+  "ts": "2026-12-24",
+  "y": 2012
+ },
  "jane titokzatos esetei halalos recept|2024": {
   "imdb": "tt30887705",
   "kind": "movie",
@@ -12134,6 +12245,14 @@
   "ts": "2026-11-08",
   "y": 2002
  },
+ "joszomszedi iszony|2003": {
+  "imdb": "tt0266489",
+  "kind": "movie",
+  "orig": "Duplex",
+  "src": "tmdb",
+  "ts": "2026-12-24",
+  "y": 2003
+ },
  "jotekony karacsony|2019": {
   "imdb": "tt8416396",
   "kind": "movie",
@@ -12262,6 +12381,14 @@
   "src": "tmdb",
   "ts": "2026-11-08",
   "y": 1977
+ },
+ "k9 farkasok varosa|2025": {
+  "imdb": "tt32395062",
+  "kind": "movie",
+  "orig": "Muzzle: City of Wolves",
+  "src": "tmdb",
+  "ts": "2026-12-24",
+  "y": 2025
  },
  "kabalapasi|2007": {
   "imdb": "tt0452625",
@@ -14097,6 +14224,14 @@
   "ts": "2026-10-22",
   "y": 2003
  },
+ "kolyok|1959": {
+  "imdb": "tt0052983",
+  "kind": "movie",
+  "orig": "Kölyök",
+  "src": "tmdb",
+  "ts": "2026-12-24",
+  "y": 1959
+ },
  "komajmok haza|2014": {
   "imdb": "tt4303474",
   "kind": "movie",
@@ -15781,6 +15916,14 @@
   "ts": "2026-10-27",
   "y": 2003
  },
+ "majd elvalik|1998": {
+  "imdb": "tt0119313",
+  "kind": "movie",
+  "orig": "Hope Floats",
+  "src": "tmdb",
+  "ts": "2026-12-24",
+  "y": 1998
+ },
  "majd ha fagy|1999": {
   "imdb": "tt0134618",
   "kind": "movie",
@@ -16820,6 +16963,14 @@
   "ts": "2026-11-23",
   "y": 2016
  },
+ "miert eppen minnesota|2009": {
+  "imdb": "tt1095174",
+  "kind": "movie",
+  "orig": "New in Town",
+  "src": "tmdb",
+  "ts": "2026-12-24",
+  "y": 2009
+ },
  "mig a jackpot el nem valaszt|2008": {
   "imdb": "tt1033643",
   "kind": "movie",
@@ -17200,6 +17351,14 @@
   "src": "tmdb",
   "ts": "2026-12-03",
   "y": 1997
+ },
+ "mortal kombat|1995": {
+  "imdb": "tt0113855",
+  "kind": "movie",
+  "orig": "Mortal Kombat",
+  "src": "tmdb",
+  "ts": "2026-12-24",
+  "y": 1995
  },
  "mortal kombat|2021": {
   "imdb": "tt0293429",
@@ -17813,6 +17972,14 @@
   "ts": "2026-10-26",
   "y": 2001
  },
+ "ne szorakozz zohannal|2008": {
+  "imdb": "tt0960144",
+  "kind": "movie",
+  "orig": "You Don't Mess with the Zohan",
+  "src": "tmdb",
+  "ts": "2026-12-24",
+  "y": 2008
+ },
  "ned kelly a torvenyen kivuli|2003": {
   "imdb": "tt0277941",
   "kind": "movie",
@@ -17958,6 +18125,14 @@
   "src": "tmdb",
   "ts": "2026-11-29",
   "y": 2003
+ },
+ "nem|1965": {
+  "imdb": "tt0174976",
+  "kind": "movie",
+  "orig": "Nem",
+  "src": "tmdb",
+  "ts": "2026-12-24",
+  "y": 1965
  },
  "nevem sam|2001": {
   "imdb": "tt0277027",
@@ -20018,6 +20193,14 @@
   "ts": "2026-10-22",
   "y": 1995
  },
+ "preda|2019": {
+  "imdb": "tt8364368",
+  "kind": "movie",
+  "orig": "Crawl",
+  "src": "tmdb",
+  "ts": "2026-12-24",
+  "y": 2019
+ },
  "preri urai|2016": {
   "imdb": "tt2582782",
   "kind": "movie",
@@ -20209,6 +20392,14 @@
   "src": "tmdb",
   "ts": "2026-12-08",
   "y": 2010
+ },
+ "ragadozo|2014": {
+  "imdb": "tt2996684",
+  "kind": "movie",
+  "orig": "Animal",
+  "src": "tmdb",
+  "ts": "2026-12-24",
+  "y": 2014
  },
  "rajtautes 2|2014": {
   "imdb": "tt2265171",
@@ -21726,6 +21917,14 @@
   "src": "tmdb",
   "ts": "2026-11-16",
   "y": 2002
+ },
+ "smaragdzold|2016": {
+  "imdb": "tt4960934",
+  "kind": "movie",
+  "orig": "Smaragdgrün",
+  "src": "tmdb",
+  "ts": "2026-12-24",
+  "y": 2016
  },
  "sniff es a tolvajbanda|2008": {
   "imdb": "tt2265555",
@@ -24325,6 +24524,14 @@
   "ts": "2026-10-22",
   "y": 2003
  },
+ "terminator a halaloszto|1984": {
+  "imdb": "tt0088247",
+  "kind": "movie",
+  "orig": "The Terminator",
+  "src": "tmdb",
+  "ts": "2026-12-24",
+  "y": 1984
+ },
  "terminator genisys|2015": {
   "imdb": "tt1340138",
   "kind": "movie",
@@ -25342,6 +25549,14 @@
   "ts": "2026-10-22",
   "y": 2007
  },
+ "turne|1993": {
+  "imdb": "tt0108408",
+  "kind": "movie",
+  "orig": "A turné",
+  "src": "tmdb",
+  "ts": "2026-12-24",
+  "y": 1993
+ },
  "tuszjatszma|2011": {
   "imdb": "tt1674784",
   "kind": "movie",
@@ -25624,6 +25839,14 @@
   "ts": "2026-11-12",
   "y": 2006
  },
+ "underworld verozon|2016": {
+  "imdb": "tt3717252",
+  "kind": "movie",
+  "orig": "Underworld: Blood Wars",
+  "src": "tmdb",
+  "ts": "2026-12-24",
+  "y": 2016
+ },
  "underworld|2003": {
   "imdb": "tt0320691",
   "kind": "movie",
@@ -25850,6 +26073,14 @@
   "src": "tmdb",
   "ts": "2026-10-31",
   "y": 2015
+ },
+ "utolso cserkesz|1991": {
+  "imdb": "tt0102266",
+  "kind": "movie",
+  "orig": "The Last Boy Scout",
+  "src": "tmdb",
+  "ts": "2026-12-24",
+  "y": 1991
  },
  "utolso elotti itelet|1979": {
   "imdb": "tt0080071",
@@ -26171,6 +26402,14 @@
   "src": "tmdb",
   "ts": "2026-12-03",
   "y": 2022
+ },
+ "vagy es vezekles|2007": {
+  "imdb": "tt0783233",
+  "kind": "movie",
+  "orig": "Atonement",
+  "src": "tmdb",
+  "ts": "2026-12-24",
+  "y": 2007
  },
  "vagyak szigete|2020": {
   "imdb": "tt0983946",
@@ -26912,6 +27151,14 @@
   "src": "tmdb",
   "ts": "2026-12-10",
   "y": 1983
+ },
+ "verszomjas pancserek|2022": {
+  "imdb": "tt17221298",
+  "kind": "movie",
+  "orig": "Unhuman",
+  "src": "tmdb",
+  "ts": "2026-12-24",
+  "y": 2022
  },
  "verszomjas terror varosa|2016": {
   "imdb": "tt4291700",
@@ -27808,6 +28055,30 @@
   "src": "tmdb",
   "ts": "2026-10-22",
   "y": 2005
+ },
+ "zsarolo zsaruk 2|1990": {
+  "imdb": "tt0100496",
+  "kind": "movie",
+  "orig": "Ripoux contre Ripoux",
+  "src": "tmdb",
+  "ts": "2026-12-24",
+  "y": 1990
+ },
+ "zsarolo zsaruk 3|2003": {
+  "imdb": "tt0351795",
+  "kind": "movie",
+  "orig": "Ripoux 3",
+  "src": "tmdb",
+  "ts": "2026-12-24",
+  "y": 2003
+ },
+ "zsarolo zsaruk|1984": {
+  "imdb": "tt0088002",
+  "kind": "movie",
+  "orig": "Les Ripoux",
+  "src": "tmdb",
+  "ts": "2026-12-24",
+  "y": 1984
  },
  "zsaru butik|2021": {
   "imdb": "tt5748448",
