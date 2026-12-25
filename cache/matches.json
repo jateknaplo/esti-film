@@ -7,6 +7,14 @@
   "ts": "2026-12-16",
   "y": 2021
  },
+ "007 spectre a fantom visszater|2015": {
+  "imdb": "tt2379713",
+  "kind": "movie",
+  "orig": "Spectre",
+  "src": "tmdb",
+  "ts": "2026-12-25",
+  "y": 2015
+ },
  "10 dolog amit meg kell tennunk szakitas elott|2020": {
   "imdb": "tt7939428",
   "kind": "movie",
@@ -318,6 +326,14 @@
   "src": "tmdb",
   "ts": "2026-12-12",
   "y": 2016
+ },
+ "5 mint viktoria|1991": {
+  "imdb": "tt0103184",
+  "kind": "movie",
+  "orig": "V.I. Warshawski",
+  "src": "tmdb",
+  "ts": "2026-12-25",
+  "y": 1991
  },
  "50 elso randi|2004": {
   "imdb": "tt0343660",
@@ -707,6 +723,14 @@
   "ts": "2026-10-28",
   "y": 2006
  },
+ "akik az eletemre tornek|2021": {
+  "imdb": "tt3215824",
+  "kind": "movie",
+  "orig": "Those Who Wish Me Dead",
+  "src": "tmdb",
+  "ts": "2026-12-25",
+  "y": 2021
+ },
  "akit bulldozernek hivtak|1978": {
   "imdb": "tt0077864",
   "kind": "movie",
@@ -1058,6 +1082,14 @@
   "imdb": null,
   "src": "tmdb",
   "ts": "2026-12-21"
+ },
+ "alom luxuskivitelben|1961": {
+  "imdb": "tt0054698",
+  "kind": "movie",
+  "orig": "Breakfast at Tiffany's",
+  "src": "tmdb",
+  "ts": "2026-12-25",
+  "y": 1961
  },
  "alom net|2009": {
   "imdb": "tt1309000",
@@ -2689,6 +2721,14 @@
   "ts": "2026-11-09",
   "y": 2005
  },
+ "beepitett szepseg|2000": {
+  "imdb": "tt0212346",
+  "kind": "movie",
+  "orig": "Miss Congeniality",
+  "src": "tmdb",
+  "ts": "2026-12-25",
+  "y": 2000
+ },
  "beepulve az escobar ugy|2016": {
   "imdb": "tt1355631",
   "kind": "movie",
@@ -3378,6 +3418,14 @@
   "ts": "2026-10-28",
   "y": 2011
  },
+ "borat kazah nep nagy feher gyermeke menni muvelodni amerika|2006": {
+  "imdb": "tt0443453",
+  "kind": "movie",
+  "orig": "Borat: Cultural Learnings of America for Make Benefit Glorious Nation of Kazakhstan",
+  "src": "tmdb",
+  "ts": "2026-12-25",
+  "y": 2006
+ },
  "bordertown atkelo a halalba|2006": {
   "imdb": "tt0445935",
   "kind": "movie",
@@ -3952,6 +4000,14 @@
   "ts": "2026-11-08",
   "y": 2001
  },
+ "cimzett ismeretlen|1935": {
+  "imdb": "tt0142206",
+  "kind": "movie",
+  "orig": "Címzett ismeretlen",
+  "src": "tmdb",
+  "ts": "2026-12-25",
+  "y": 1935
+ },
  "cipobuvolo|2014": {
   "imdb": "tt3203616",
   "kind": "movie",
@@ -4412,6 +4468,14 @@
   "src": "tmdb",
   "ts": "2026-11-26",
   "y": 2002
+ },
+ "csatahajo|2012": {
+  "imdb": "tt1440129",
+  "kind": "movie",
+  "orig": "Battleship",
+  "src": "tmdb",
+  "ts": "2026-12-25",
+  "y": 2012
  },
  "csatater|1978": {
   "imdb": "tt0174566",
@@ -4914,6 +4978,11 @@
   "ts": "2026-12-08",
   "y": 2022
  },
+ "darido szilveszter|2025": {
+  "imdb": null,
+  "src": "tmdb",
+  "ts": "2026-12-25"
+ },
  "darrow es darrow a gyilkossag hangjan|2018": {
   "imdb": "tt8202020",
   "kind": "movie",
@@ -5411,6 +5480,14 @@
   "src": "tmdb",
   "ts": "2026-11-09",
   "y": 2012
+ },
+ "dumaszinhaz 20 rohogve kibirtuk|2023": {
+  "imdb": "tt30750857",
+  "kind": "movie",
+  "orig": "Dumaszínház 20 - Röhögve Kibírtuk!",
+  "src": "tmdb",
+  "ts": "2026-12-25",
+  "y": 2024
  },
  "dumb es dumber dilibogyok|1994": {
   "imdb": "tt0109686",
@@ -7372,6 +7449,14 @@
   "ts": "2026-11-17",
   "y": 1996
  },
+ "farkas es az oroszlan|2021": {
+  "imdb": "tt10945288",
+  "kind": "movie",
+  "orig": "Le Loup et le Lion",
+  "src": "tmdb",
+  "ts": "2026-12-25",
+  "y": 2021
+ },
  "farkasember|2010": {
   "imdb": "tt0780653",
   "kind": "movie",
@@ -8532,6 +8617,22 @@
   "src": "tmdb",
   "ts": "2026-10-22",
   "y": 2018
+ },
+ "gettomilliomos|2008": {
+  "imdb": "tt1010048",
+  "kind": "movie",
+  "orig": "Slumdog Millionaire",
+  "src": "tmdb",
+  "ts": "2026-12-25",
+  "y": 2008
+ },
+ "ghost|1990": {
+  "imdb": "tt0099653",
+  "kind": "movie",
+  "orig": "Ghost",
+  "src": "tmdb",
+  "ts": "2026-12-25",
+  "y": 1990
  },
  "gigantikus tehetseg elviselhetetlen sulya|2022": {
   "imdb": "tt11291274",
@@ -10278,6 +10379,14 @@
   "ts": "2026-12-12",
   "y": 2006
  },
+ "herceg medveborben|2015": {
+  "imdb": "tt4733142",
+  "kind": "movie",
+  "orig": "Der Prinz im Bärenfell",
+  "src": "tmdb",
+  "ts": "2026-12-25",
+  "y": 2015
+ },
  "herceg menyasszonya|1987": {
   "imdb": "tt0093779",
   "kind": "movie",
@@ -10721,6 +10830,14 @@
   "ts": "2026-10-25",
   "y": 1938
  },
+ "holgyvalasz|2004": {
+  "imdb": "tt0358135",
+  "kind": "movie",
+  "orig": "Shall We Dance?",
+  "src": "tmdb",
+  "ts": "2026-12-25",
+  "y": 2004
+ },
  "holiday|2006": {
   "imdb": "tt0457939",
   "kind": "movie",
@@ -11098,6 +11215,14 @@
   "src": "tmdb",
   "ts": "2026-10-22",
   "y": 2002
+ },
+ "hyppolit a lakaj|1931": {
+  "imdb": "tt0021985",
+  "kind": "movie",
+  "orig": "Hyppolit a lakáj",
+  "src": "tmdb",
+  "ts": "2026-12-25",
+  "y": 1931
  },
  "i alice|2024": {
   "imdb": "tt24871974",
@@ -11881,6 +12006,11 @@
   "ts": "2026-12-05",
   "y": 2016
  },
+ "jatek a pimasszal|2026": {
+  "imdb": null,
+  "src": "tmdb",
+  "ts": "2026-12-25"
+ },
  "jatekido|2011": {
   "imdb": "tt1628055",
   "kind": "movie",
@@ -12276,6 +12406,14 @@
   "src": "tmdb",
   "ts": "2026-10-26",
   "y": 2016
+ },
+ "joy|2015": {
+  "imdb": "tt2446980",
+  "kind": "movie",
+  "orig": "Joy",
+  "src": "tmdb",
+  "ts": "2026-12-25",
+  "y": 2015
  },
  "jozsef az almok kiralya|2000": {
   "imdb": "tt0264734",
@@ -14264,6 +14402,14 @@
   "ts": "2026-11-07",
   "y": 2012
  },
+ "kong koponya sziget|2017": {
+  "imdb": "tt3731562",
+  "kind": "movie",
+  "orig": "Kong: Skull Island",
+  "src": "tmdb",
+  "ts": "2026-12-25",
+  "y": 2017
+ },
  "konnyed erkolcsok|2008": {
   "imdb": "tt0808244",
   "kind": "movie",
@@ -14295,6 +14441,11 @@
   "src": "tmdb",
   "ts": "2026-10-22",
   "y": 2010
+ },
+ "kontroll szilveszter a valtozas eve|2026": {
+  "imdb": null,
+  "src": "tmdb",
+  "ts": "2026-12-25"
  },
  "kontroll|2003": {
   "imdb": "tt0373981",
@@ -15502,6 +15653,14 @@
   "ts": "2026-10-25",
   "y": 2007
  },
+ "lovagias ugy|1936": {
+  "imdb": "tt0027907",
+  "kind": "movie",
+  "orig": "Lovagias ügy",
+  "src": "tmdb",
+  "ts": "2026-12-25",
+  "y": 1937
+ },
  "lovagok haboruja 2 harc a tronert|2014": {
   "imdb": "tt2404583",
   "kind": "movie",
@@ -15784,6 +15943,14 @@
   "src": "tmdb",
   "ts": "2026-11-26",
   "y": 1974
+ },
+ "maggie terve|2015": {
+  "imdb": "tt3471098",
+  "kind": "movie",
+  "orig": "Maggie's Plan",
+  "src": "tmdb",
+  "ts": "2026-12-25",
+  "y": 2016
  },
  "magic mike utolso tanca|2023": {
   "imdb": "tt16280138",
@@ -16758,6 +16925,14 @@
   "tmdb_tried": true,
   "ts": "2026-12-02",
   "y": 2020
+ },
+ "meseauto|1934": {
+  "imdb": "tt0027958",
+  "kind": "movie",
+  "orig": "Meseautó",
+  "src": "tmdb",
+  "ts": "2026-12-25",
+  "y": 1934
  },
  "meseauto|2000": {
   "imdb": "tt0265317",
@@ -17932,6 +18107,14 @@
   "ts": "2026-11-29",
   "y": 2003
  },
+ "nasz ajanlat|2009": {
+  "imdb": "tt1041829",
+  "kind": "movie",
+  "orig": "The Proposal",
+  "src": "tmdb",
+  "ts": "2026-12-25",
+  "y": 2009
+ },
  "naszfrasz|2007": {
   "imdb": "tt0762114",
   "kind": "movie",
@@ -17955,6 +18138,14 @@
   "src": "tmdb",
   "ts": "2026-11-01",
   "y": 1998
+ },
+ "naszut felaron|1936": {
+  "imdb": "tt0028049",
+  "kind": "movie",
+  "orig": "Nászút féláron",
+  "src": "tmdb",
+  "ts": "2026-12-25",
+  "y": 1936
  },
  "ne hagyd magad bill|2007": {
   "imdb": "tt0790623",
@@ -19073,6 +19264,14 @@
   "src": "tmdb",
   "ts": "2026-10-22",
   "y": 1991
+ },
+ "osharag oh mah legendaja|2018": {
+  "imdb": "tt5688868",
+  "kind": "movie",
+  "orig": "Primal Rage",
+  "src": "tmdb",
+  "ts": "2026-12-25",
+  "y": 2018
  },
  "osok kardja|2010": {
   "imdb": "tt1038685",
@@ -21622,6 +21821,14 @@
   "ts": "2026-10-26",
   "y": 2007
  },
+ "serenity|2005": {
+  "imdb": "tt0379786",
+  "kind": "movie",
+  "orig": "Serenity",
+  "src": "tmdb",
+  "ts": "2026-12-25",
+  "y": 2005
+ },
  "seriff az egbol|1979": {
   "imdb": "tt0079859",
   "kind": "movie",
@@ -23199,6 +23406,14 @@
   "ts": "2026-11-28",
   "y": 2021
  },
+ "szerelem receptje|2021": {
+  "imdb": "tt13842628",
+  "kind": "movie",
+  "orig": "Cooking Up Love",
+  "src": "tmdb",
+  "ts": "2026-12-25",
+  "y": 2021
+ },
  "szerelem szepsegei|2021": {
   "imdb": "tt14796552",
   "kind": "movie",
@@ -23775,6 +23990,11 @@
   "src": "tmdb",
   "ts": "2026-10-22",
   "y": 2017
+ },
+ "sztarban sztar szilveszteri best of|2026": {
+  "imdb": null,
+  "src": "tmdb",
+  "ts": "2026-12-25"
  },
  "sztarkivetett|2005": {
   "imdb": "tt0409011",
@@ -25109,6 +25329,14 @@
   "ts": "2026-12-19",
   "y": 2022
  },
+ "tombolo terror|1985": {
+  "imdb": "tt0089348",
+  "kind": "movie",
+  "orig": "Invasion U.S.A.",
+  "src": "tmdb",
+  "ts": "2026-12-25",
+  "y": 1985
+ },
  "tomurisz a sztyeppe kiralynoje|2019": {
   "imdb": "tt7985648",
   "kind": "movie",
@@ -25213,6 +25441,14 @@
   "tmdb_tried": true,
   "ts": "2026-10-22",
   "y": 2011
+ },
+ "torrente 5 a kezdo tizenegy|2014": {
+  "imdb": "tt3321428",
+  "kind": "movie",
+  "orig": "Torrente 5: Operación Eurovegas",
+  "src": "tmdb",
+  "ts": "2026-12-25",
+  "y": 2014
  },
  "torrente a torveny ket balkeze|1998": {
   "imdb": "tt0120868",
@@ -25791,6 +26027,14 @@
   "ts": "2026-11-04",
   "y": 1993
  },
+ "ujra otthon|2017": {
+  "imdb": "tt5719700",
+  "kind": "movie",
+  "orig": "Home Again",
+  "src": "tmdb",
+  "ts": "2026-12-25",
+  "y": 2017
+ },
  "ujraelt szerelem|2019": {
   "imdb": "tt8130252",
   "kind": "movie",
@@ -25991,6 +26235,14 @@
   "src": "tmdb",
   "ts": "2026-12-16",
   "y": 2008
+ },
+ "utazas a halhatatlansag fele|2009": {
+  "imdb": "tt1129410",
+  "kind": "movie",
+  "orig": "The Immortal Voyage of Captain Drake",
+  "src": "tmdb",
+  "ts": "2026-12-25",
+  "y": 2009
  },
  "utazas a rejtelyes szigetre|2012": {
   "imdb": "tt1397514",
@@ -27665,6 +27917,14 @@
   "src": "tmdb",
   "ts": "2026-12-13",
   "y": 2022
+ },
+ "wall street farkasa|2013": {
+  "imdb": "tt0993846",
+  "kind": "movie",
+  "orig": "The Wolf of Wall Street",
+  "src": "tmdb",
+  "ts": "2026-12-25",
+  "y": 2013
  },
  "walter mitty titkos elete|2013": {
   "imdb": "tt0359950",
