@@ -39,6 +39,11 @@
   "ts": "2026-11-16",
   "y": 2020
  },
+ "101 reklam|1995": {
+  "imdb": null,
+  "src": "tmdb",
+  "ts": "2026-12-26"
+ },
  "109 utas|2008": {
   "imdb": "tt0449487",
   "kind": "movie",
@@ -2310,6 +2315,14 @@
   "ts": "2026-12-19",
   "y": 1957
  },
+ "balaton retro|2007": {
+  "imdb": "tt1179760",
+  "kind": "movie",
+  "orig": "Balaton retró",
+  "src": "tmdb",
+  "ts": "2026-12-26",
+  "y": 2007
+ },
  "balekok|1983": {
   "imdb": "tt0085354",
   "kind": "movie",
@@ -3065,6 +3078,15 @@
   "ts": "2026-11-29",
   "y": 2015
  },
+ "betoro|2025": {
+  "imdb": "tt48841848",
+  "kind": "movie",
+  "orig": "Betörö",
+  "src": "index",
+  "tmdb_tried": true,
+  "ts": "2026-12-26",
+  "y": 2025
+ },
  "beugro a paradicsomba|2022": {
   "imdb": "tt14109724",
   "kind": "movie",
@@ -3273,6 +3295,14 @@
   "src": "tmdb",
   "ts": "2026-10-22",
   "y": 2015
+ },
+ "bloff|2000": {
+  "imdb": "tt0208092",
+  "kind": "movie",
+  "orig": "Snatch",
+  "src": "tmdb",
+  "ts": "2026-12-26",
+  "y": 2000
  },
  "bloodshot|2020": {
   "imdb": "tt1634106",
@@ -4000,6 +4030,14 @@
   "ts": "2026-11-08",
   "y": 2001
  },
+ "cicaverzum|2023": {
+  "imdb": "tt20672560",
+  "kind": "movie",
+  "orig": "Cicaverzum",
+  "src": "tmdb",
+  "ts": "2026-12-26",
+  "y": 2023
+ },
  "cimzett ismeretlen|1935": {
   "imdb": "tt0142206",
   "kind": "movie",
@@ -4339,6 +4377,14 @@
   "src": "tmdb",
   "ts": "2026-11-12",
   "y": 2018
+ },
+ "csaladi terapia|2024": {
+  "imdb": "tt27821575",
+  "kind": "movie",
+  "orig": "Jamais sans mon psy",
+  "src": "tmdb",
+  "ts": "2026-12-26",
+  "y": 2024
  },
  "csaladi urutazas|2006": {
   "imdb": "tt0469263",
@@ -6531,6 +6577,11 @@
   "ts": "2026-11-22",
   "y": 1996
  },
+ "elnoki koszonto 2026 2027|2026": {
+  "imdb": null,
+  "src": "tmdb",
+  "ts": "2026-12-26"
+ },
  "elnokkisasszony|1935": {
   "imdb": "tt0026311",
   "kind": "movie",
@@ -6940,6 +6991,14 @@
   "src": "tmdb",
   "ts": "2026-11-27",
   "y": 2012
+ },
+ "en a vizilovakkal vagyok|1979": {
+  "imdb": "tt0079351",
+  "kind": "movie",
+  "orig": "Io sto con gli ippopotami",
+  "src": "tmdb",
+  "ts": "2026-12-26",
+  "y": 1979
  },
  "en es a hercegem 2 a kiralyi eskuvo|2006": {
   "imdb": "tt0477072",
@@ -9153,6 +9212,14 @@
   "ts": "2026-10-31",
   "y": 1994
  },
+ "ha eljon joe black|1998": {
+  "imdb": "tt0119643",
+  "kind": "movie",
+  "orig": "Meet Joe Black",
+  "src": "tmdb",
+  "ts": "2026-12-26",
+  "y": 1998
+ },
  "ha en gazdag lennek|2019": {
   "imdb": "tt9010802",
   "kind": "movie",
@@ -10589,6 +10656,16 @@
   "ts": "2026-11-15",
   "y": 2002
  },
+ "himnusz es ujevi koszonto|2026": {
+  "imdb": null,
+  "src": "tmdb",
+  "ts": "2026-12-26"
+ },
+ "himnusz koztarsasagi elnoki beszed|2027": {
+  "imdb": null,
+  "src": "tmdb",
+  "ts": "2026-12-26"
+ },
  "hipervandor|2008": {
   "imdb": "tt0489099",
   "kind": "movie",
@@ -11890,6 +11967,14 @@
   "tmdb_tried": true,
   "ts": "2026-10-22",
   "y": 1993
+ },
+ "jackpot|2024": {
+  "imdb": "tt26940324",
+  "kind": "movie",
+  "orig": "Jackpot!",
+  "src": "tmdb",
+  "ts": "2026-12-26",
+  "y": 2024
  },
  "jade demon kiralysaga|2014": {
   "imdb": "tt3465456",
@@ -14410,6 +14495,14 @@
   "ts": "2026-12-25",
   "y": 2017
  },
+ "kongo|1995": {
+  "imdb": "tt0112715",
+  "kind": "movie",
+  "orig": "Congo",
+  "src": "tmdb",
+  "ts": "2026-12-26",
+  "y": 1995
+ },
  "konnyed erkolcsok|2008": {
   "imdb": "tt0808244",
   "kind": "movie",
@@ -15053,6 +15146,14 @@
   "ts": "2026-10-22",
   "y": 2011
  },
+ "las bandidas|2006": {
+  "imdb": "tt0416496",
+  "kind": "movie",
+  "orig": "Bandidas",
+  "src": "tmdb",
+  "ts": "2026-12-26",
+  "y": 2006
+ },
  "lassie allati mentoakcio|2023": {
   "imdb": "tt23023256",
   "kind": "movie",
@@ -15223,6 +15324,14 @@
   "src": "tmdb",
   "ts": "2026-12-13",
   "y": 1989
+ },
+ "legenybucsu|2025": {
+  "imdb": "tt38492476",
+  "kind": "movie",
+  "orig": "Legénybúcsú",
+  "src": "tmdb",
+  "ts": "2026-12-26",
+  "y": 2025
  },
  "legeslegjobb baratok|2023": {
   "imdb": "tt20221460",
@@ -17038,6 +17147,11 @@
   "ts": "2026-11-22",
   "y": 2000
  },
+ "mi kis falunk maskepp bakiparade pajkaszegen|2021": {
+  "imdb": null,
+  "src": "tmdb",
+  "ts": "2026-12-26"
+ },
  "mi kodalyunk psalmus hungaricus|2022": {
   "imdb": "tt20874624",
   "kind": "movie",
@@ -17121,6 +17235,14 @@
   "src": "tmdb",
   "ts": "2026-10-22",
   "y": 2022
+ },
+ "micsoda no|1990": {
+  "imdb": "tt0100405",
+  "kind": "movie",
+  "orig": "Pretty Woman",
+  "src": "tmdb",
+  "ts": "2026-12-26",
+  "y": 1990
  },
  "micsoda srac ez a lany|2006": {
   "imdb": "tt0454945",
@@ -18677,6 +18799,15 @@
   "ts": "2026-10-22",
   "y": 2013
  },
+ "nyero csapat|2023": {
+  "alt": "a winning team",
+  "imdb": "tt23057712",
+  "kind": "movie",
+  "orig": "A Winning Team",
+  "src": "tmdb",
+  "ts": "2026-12-26",
+  "y": 2023
+ },
  "nyero paros|1997": {
   "imdb": "tt0119013",
   "kind": "movie",
@@ -19925,6 +20056,14 @@
   "src": "tmdb",
   "ts": "2026-11-02",
   "y": 2002
+ },
+ "pesti balhe|2020": {
+  "imdb": "tt10319486",
+  "kind": "movie",
+  "orig": "Pesti balhé",
+  "src": "tmdb",
+  "ts": "2026-12-26",
+  "y": 2020
  },
  "phillips kapitany|2013": {
   "imdb": "tt1535109",
@@ -22519,6 +22658,11 @@
   "ts": "2026-12-20",
   "y": 2010
  },
+ "straub dezso 70 leltar miatt nyitva|2023": {
+  "imdb": null,
+  "src": "tmdb",
+  "ts": "2026-12-26"
+ },
  "street fighter harc a vegsokig|1994": {
   "imdb": "tt0111301",
   "kind": "movie",
@@ -23598,6 +23742,14 @@
   "ts": "2026-10-24",
   "y": 2019
  },
+ "szeretnem ha szeretnel|2001": {
+  "imdb": "tt0209475",
+  "kind": "movie",
+  "orig": "The Wedding Planner",
+  "src": "tmdb",
+  "ts": "2026-12-26",
+  "y": 2001
+ },
  "szeretni tehozzad szegodtem|1997": {
   "imdb": "tt37496334",
   "kind": "movie",
@@ -24138,6 +24290,11 @@
   "src": "tmdb",
   "ts": "2026-11-11",
   "y": 1985
+ },
+ "szuperlotto sorsolas|2026": {
+  "imdb": null,
+  "src": "tmdb",
+  "ts": "2026-12-26"
  },
  "szuperzsaru|1980": {
   "imdb": "tt0082924",
@@ -25199,6 +25356,14 @@
   "src": "tmdb",
   "ts": "2026-11-20",
   "y": 2005
+ },
+ "tokeletes tars|2021": {
+  "imdb": "tt13893668",
+  "kind": "movie",
+  "orig": "Love's Match",
+  "src": "tmdb",
+  "ts": "2026-12-26",
+  "y": 2021
  },
  "tokeletes trukk|2006": {
   "imdb": "tt0482571",
