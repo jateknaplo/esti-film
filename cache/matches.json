@@ -437,6 +437,14 @@
   "ts": "2026-12-11",
   "y": 2008
  },
+ "9 golyo|2022": {
+  "imdb": "tt13680520",
+  "kind": "movie",
+  "orig": "9 Bullets",
+  "src": "tmdb",
+  "ts": "2026-12-27",
+  "y": 2022
+ },
  "a hulye sziv|2017": {
   "imdb": "tt6175820",
   "kind": "movie",
@@ -1338,6 +1346,14 @@
   "ts": "2026-11-04",
   "y": 1985
  },
+ "amerikai ostrom|2021": {
+  "imdb": "tt13496236",
+  "kind": "movie",
+  "orig": "American Siege",
+  "src": "tmdb",
+  "ts": "2026-12-27",
+  "y": 2022
+ },
  "amerikai pite 2|2001": {
   "imdb": "tt0252866",
   "kind": "movie",
@@ -1717,6 +1733,14 @@
   "src": "tmdb",
   "ts": "2026-10-25",
   "y": 2004
+ },
+ "apocalypto|2006": {
+  "imdb": "tt0472043",
+  "kind": "movie",
+  "orig": "Apocalypto",
+  "src": "tmdb",
+  "ts": "2026-12-27",
+  "y": 2006
  },
  "apokalipszis most|1979": {
   "imdb": "tt0078788",
@@ -2214,6 +2238,14 @@
   "ts": "2026-10-22",
   "y": 2008
  },
+ "babylon|2022": {
+  "imdb": "tt10640346",
+  "kind": "movie",
+  "orig": "Babylon",
+  "src": "tmdb",
+  "ts": "2026-12-27",
+  "y": 2022
+ },
  "babysitting a felvigyazo|2014": {
   "imdb": "tt3013602",
   "kind": "movie",
@@ -2266,6 +2298,11 @@
   "imdb": null,
   "src": "tmdb",
   "ts": "2026-12-21"
+ },
+ "bahrtalo|2008": {
+  "imdb": null,
+  "src": "tmdb",
+  "ts": "2026-12-27"
  },
  "bajkevero|2000": {
   "imdb": "tt0230030",
@@ -3200,6 +3237,14 @@
   "ts": "2026-12-05",
   "y": 1989
  },
+ "billy madison a dilidiak|1995": {
+  "imdb": "tt0112508",
+  "kind": "movie",
+  "orig": "Billy Madison",
+  "src": "tmdb",
+  "ts": "2026-12-27",
+  "y": 1995
+ },
  "bingo zsebesnek all a vilag|2011": {
   "imdb": "tt1568337",
   "kind": "movie",
@@ -3624,6 +3669,14 @@
   "src": "tmdb",
   "ts": "2026-10-24",
   "y": 2011
+ },
+ "boudica a haboru istennoje|2023": {
+  "imdb": "tt22688572",
+  "kind": "movie",
+  "orig": "Boudica",
+  "src": "tmdb",
+  "ts": "2026-12-27",
+  "y": 2023
  },
  "bourne csapda|2004": {
   "imdb": "tt0372183",
@@ -4354,6 +4407,14 @@
   "ts": "2026-10-26",
   "y": 2011
  },
+ "csalad csak egy van|2011": {
+  "imdb": "tt1726889",
+  "kind": "movie",
+  "orig": "On ne choisit pas sa famille",
+  "src": "tmdb",
+  "ts": "2026-12-27",
+  "y": 2011
+ },
  "csaladban marad|2012": {
   "imdb": "tt1826813",
   "kind": "movie",
@@ -4676,6 +4737,14 @@
   "src": "tmdb",
   "ts": "2026-11-25",
   "y": 2021
+ },
+ "csibefutam|2000": {
+  "imdb": "tt0120630",
+  "kind": "movie",
+  "orig": "Chicken Run",
+  "src": "tmdb",
+  "ts": "2026-12-27",
+  "y": 2000
  },
  "csillag szuletik|2018": {
   "imdb": "tt1517451",
@@ -5738,6 +5807,14 @@
   "src": "tmdb",
   "ts": "2026-10-26",
   "y": 2002
+ },
+ "edes paros|2020": {
+  "imdb": "tt14008268",
+  "kind": "movie",
+  "orig": "For the Love of Chocolate",
+  "src": "tmdb",
+  "ts": "2026-12-27",
+  "y": 2021
  },
  "edes romanc|2021": {
   "imdb": "tt14599718",
@@ -7476,6 +7553,14 @@
   "ts": "2026-10-22",
   "y": 2006
  },
+ "fanboys rajongok haboruja|2009": {
+  "imdb": "tt0489049",
+  "kind": "movie",
+  "orig": "Fanboys",
+  "src": "tmdb",
+  "ts": "2026-12-27",
+  "y": 2009
+ },
  "fantasztikus mauricius|2022": {
   "imdb": "tt10473036",
   "kind": "movie",
@@ -7579,6 +7664,14 @@
   "src": "tmdb",
   "ts": "2026-10-22",
   "y": 2020
+ },
+ "fedoneve takarito|2007": {
+  "imdb": "tt0462229",
+  "kind": "movie",
+  "orig": "Code Name: The Cleaner",
+  "src": "tmdb",
+  "ts": "2026-12-27",
+  "y": 2007
  },
  "fegyver ket vegen|2007": {
   "imdb": "tt0799951",
@@ -8398,6 +8491,14 @@
   "ts": "2026-11-05",
   "y": 1966
  },
+ "fuggetlenseg napja|1996": {
+  "imdb": "tt0116629",
+  "kind": "movie",
+  "orig": "Independence Day",
+  "src": "tmdb",
+  "ts": "2026-12-27",
+  "y": 1996
+ },
  "fukushima|2020": {
   "imdb": "tt9318772",
   "kind": "movie",
@@ -8733,6 +8834,14 @@
   "src": "tmdb",
   "ts": "2026-10-22",
   "y": 2019
+ },
+ "godzilla kong ellen|2021": {
+  "imdb": "tt5034838",
+  "kind": "movie",
+  "orig": "Godzilla vs. Kong",
+  "src": "tmdb",
+  "ts": "2026-12-27",
+  "y": 2021
  },
  "godzilla x kong az uj birodalom|2024": {
   "imdb": "tt14539740",
@@ -9712,6 +9821,15 @@
   "ts": "2026-12-21",
   "y": 1970
  },
+ "halalosabb iramban|2003": {
+  "imdb": "tt0322259",
+  "kind": "movie",
+  "orig": "2 Fast 2 Furious",
+  "src": "index",
+  "tmdb_tried": true,
+  "ts": "2026-12-27",
+  "y": 2003
+ },
  "halalra jelolve|1990": {
   "imdb": "tt0100114",
   "kind": "movie",
@@ -10146,6 +10264,14 @@
   "ts": "2026-11-10",
   "y": 2014
  },
+ "hat nap het ejszaka|1998": {
+  "imdb": "tt0120828",
+  "kind": "movie",
+  "orig": "Six Days Seven Nights",
+  "src": "tmdb",
+  "ts": "2026-12-27",
+  "y": 1998
+ },
  "hatalmas aranyos|1996": {
   "imdb": "tt0116823",
   "kind": "movie",
@@ -10258,6 +10384,14 @@
   "ts": "2026-12-19",
   "y": 2012
  },
+ "haz az utca vegen|2012": {
+  "imdb": "tt1582507",
+  "kind": "movie",
+  "orig": "House at the End of the Street",
+  "src": "tmdb",
+  "ts": "2026-12-27",
+  "y": 2012
+ },
  "hazafiak napja|2017": {
   "imdb": "tt4572514",
   "kind": "movie",
@@ -10340,6 +10474,14 @@
   "src": "tmdb",
   "ts": "2026-11-16",
   "y": 2020
+ },
+ "hazugsagok haloja|2008": {
+  "imdb": "tt0758774",
+  "kind": "movie",
+  "orig": "Body of Lies",
+  "src": "tmdb",
+  "ts": "2026-12-27",
+  "y": 2008
  },
  "hazugsagok varosa|2018": {
   "imdb": "tt2677722",
@@ -10810,6 +10952,14 @@
   "src": "tmdb",
   "ts": "2026-10-27",
   "y": 2004
+ },
+ "hofeher es a vadasz|2012": {
+  "imdb": "tt1735898",
+  "kind": "movie",
+  "orig": "Snow White and the Huntsman",
+  "src": "tmdb",
+  "ts": "2026-12-27",
+  "y": 2012
  },
  "hofeherke a terror meseje|1997": {
   "imdb": "tt0119227",
@@ -11472,6 +11622,14 @@
   "ts": "2026-11-08",
   "y": 2015
  },
+ "igazsag mecenasa|2006": {
+  "imdb": "tt0427528",
+  "kind": "movie",
+  "orig": "Mercenary for Justice",
+  "src": "tmdb",
+  "ts": "2026-12-27",
+  "y": 2006
+ },
  "igazsag napja|1999": {
   "imdb": "tt0139668",
   "kind": "movie",
@@ -11778,6 +11936,14 @@
   "src": "tmdb",
   "ts": "2026-12-12",
   "y": 1989
+ },
+ "ismeros a multbol|2023": {
+  "imdb": "tt15333984",
+  "kind": "movie",
+  "orig": "Somebody I Used to Know",
+  "src": "tmdb",
+  "ts": "2026-12-27",
+  "y": 2023
  },
  "istenek a fejukre estek 2|1989": {
   "imdb": "tt0097443",
@@ -13618,6 +13784,14 @@
   "ts": "2026-10-31",
   "y": 2018
  },
+ "kerul amibe kerul|2000": {
+  "imdb": "tt0202402",
+  "kind": "movie",
+  "orig": "Whatever It Takes",
+  "src": "tmdb",
+  "ts": "2026-12-27",
+  "y": 2000
+ },
  "kesonerok|2014": {
   "imdb": "tt2034031",
   "kind": "movie",
@@ -14413,6 +14587,15 @@
   "ts": "2026-11-23",
   "y": 2019
  },
+ "kolibrikod|2013": {
+  "alt": "hummingbird",
+  "imdb": "tt1893256",
+  "kind": "movie",
+  "orig": "Hummingbird",
+  "src": "tmdb",
+  "ts": "2026-12-27",
+  "y": 2013
+ },
  "kolorado kid|2009": {
   "imdb": "tt0856796",
   "kind": "movie",
@@ -14486,6 +14669,14 @@
   "src": "tmdb",
   "ts": "2026-11-07",
   "y": 2012
+ },
+ "koncert|1982": {
+  "imdb": "tt0160437",
+  "kind": "movie",
+  "orig": "A koncert",
+  "src": "tmdb",
+  "ts": "2026-12-27",
+  "y": 1981
  },
  "kong koponya sziget|2017": {
   "imdb": "tt3731562",
@@ -16061,6 +16252,14 @@
   "ts": "2026-12-25",
   "y": 2016
  },
+ "magic boys|2012": {
+  "imdb": "tt1385591",
+  "kind": "movie",
+  "orig": "Magic Boys",
+  "src": "tmdb",
+  "ts": "2026-12-27",
+  "y": 2012
+ },
  "magic mike utolso tanca|2023": {
   "imdb": "tt16280138",
   "kind": "movie",
@@ -16612,6 +16811,14 @@
   "ts": "2026-11-23",
   "y": 2014
  },
+ "megfelelo ember|1959": {
+  "imdb": "tt0054072",
+  "kind": "movie",
+  "orig": "A megfelelö ember",
+  "src": "tmdb",
+  "ts": "2026-12-27",
+  "y": 1960
+ },
  "meggyozodes|2010": {
   "imdb": "tt1244754",
   "kind": "movie",
@@ -16736,6 +16943,14 @@
   "src": "tmdb",
   "ts": "2026-10-22",
   "y": 2013
+ },
+ "megtisztulas ejjel nappal|2021": {
+  "imdb": "tt10327252",
+  "kind": "movie",
+  "orig": "The Forever Purge",
+  "src": "tmdb",
+  "ts": "2026-12-27",
+  "y": 2021
  },
  "megtisztulas ejszakaja a sziget|2018": {
   "imdb": "tt6133466",
@@ -19596,6 +19811,14 @@
   "ts": "2026-12-11",
   "y": 2007
  },
+ "pain and gain|2013": {
+  "imdb": "tt1980209",
+  "kind": "movie",
+  "orig": "Pain & Gain",
+  "src": "tmdb",
+  "ts": "2026-12-27",
+  "y": 2013
+ },
  "pal utcai fiuk|1967": {
   "imdb": "tt0062164",
   "kind": "movie",
@@ -20282,6 +20505,14 @@
   "src": "tmdb",
   "ts": "2026-11-02",
   "y": 2018
+ },
+ "pogany madonna|1980": {
+  "imdb": "tt0081349",
+  "kind": "movie",
+  "orig": "A Pogány Madonna",
+  "src": "tmdb",
+  "ts": "2026-12-27",
+  "y": 1981
  },
  "pokember 2|2004": {
   "imdb": "tt0316654",
@@ -22687,6 +22918,14 @@
   "src": "tmdb",
   "ts": "2026-10-22",
   "y": 2022
+ },
+ "stuart little kiseger|1999": {
+  "imdb": "tt0164912",
+  "kind": "movie",
+  "orig": "Stuart Little",
+  "src": "tmdb",
+  "ts": "2026-12-27",
+  "y": 1999
  },
  "suicide squad az ongyilkos osztag|2021": {
   "imdb": "tt6334354",
@@ -25389,6 +25628,14 @@
   "ts": "2026-11-01",
   "y": 2002
  },
+ "tokos csavo 2|2014": {
+  "imdb": "tt2996648",
+  "kind": "movie",
+  "orig": "Bad Ass 2: Bad Asses",
+  "src": "tmdb",
+  "ts": "2026-12-27",
+  "y": 2014
+ },
  "tokos otos|2016": {
   "imdb": "tt4741714",
   "kind": "movie",
@@ -26876,6 +27123,14 @@
   "ts": "2026-11-15",
   "y": 2018
  },
+ "valami amerika|2002": {
+  "imdb": "tt0303184",
+  "kind": "movie",
+  "orig": "Valami Amerika",
+  "src": "tmdb",
+  "ts": "2026-12-27",
+  "y": 2002
+ },
  "valentin nap|2010": {
   "imdb": "tt0817230",
   "kind": "movie",
@@ -27117,6 +27372,14 @@
   "ts": "2026-10-25",
   "y": 1993
  },
+ "vasokol|2011": {
+  "imdb": "tt0433035",
+  "kind": "movie",
+  "orig": "Real Steel",
+  "src": "tmdb",
+  "ts": "2026-12-27",
+  "y": 2011
+ },
  "vasott szulok|1989": {
   "imdb": "tt0098067",
   "kind": "movie",
@@ -27124,6 +27387,15 @@
   "src": "tmdb",
   "ts": "2026-11-09",
   "y": 1989
+ },
+ "vas|2004": {
+  "imdb": "tt0329691",
+  "kind": "movie",
+  "orig": "Torque",
+  "src": "index",
+  "tmdb_tried": true,
+  "ts": "2026-12-27",
+  "y": 2004
  },
  "vedelmezo 2|2018": {
   "imdb": "tt3766354",
@@ -28553,6 +28825,14 @@
   "src": "tmdb",
   "ts": "2026-10-22",
   "y": 2016
+ },
+ "zsotem|1992": {
+  "imdb": "tt0105902",
+  "kind": "movie",
+  "orig": "Zsötem",
+  "src": "tmdb",
+  "ts": "2026-12-27",
+  "y": 1992
  },
  "zuhanas kozben|1987": {
   "imdb": "tt0300695",
