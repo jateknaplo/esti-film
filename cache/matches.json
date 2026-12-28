@@ -186,6 +186,14 @@
   "ts": "2026-11-05",
   "y": 2008
  },
+ "21 las vegas ostroma|2008": {
+  "imdb": "tt0478087",
+  "kind": "movie",
+  "orig": "21",
+  "src": "tmdb",
+  "ts": "2026-12-28",
+  "y": 2008
+ },
  "22 jump street a tulkoros osztag|2014": {
   "imdb": "tt2294449",
   "kind": "movie",
@@ -210,6 +218,14 @@
   "tmdb_tried": true,
   "ts": "2026-11-08",
   "y": 2015
+ },
+ "27 idegen igen|2008": {
+  "imdb": "tt0988595",
+  "kind": "movie",
+  "orig": "27 Dresses",
+  "src": "tmdb",
+  "ts": "2026-12-28",
+  "y": 2008
  },
  "28 hettel kesobb|2007": {
   "imdb": "tt0463854",
@@ -625,7 +641,7 @@
  "ahol a szivarvany veget er|2003": {
   "imdb": null,
   "src": "tmdb",
-  "ts": "2026-12-21"
+  "ts": "2026-12-28"
  },
  "ahol a szivarvany veget er|2014": {
   "imdb": "tt1638002",
@@ -1057,6 +1073,14 @@
   "ts": "2026-10-24",
   "y": 2019
  },
+ "aloha|2015": {
+  "imdb": "tt1243974",
+  "kind": "movie",
+  "orig": "Aloha",
+  "src": "tmdb",
+  "ts": "2026-12-28",
+  "y": 2015
+ },
  "alom es szerelem rosamunde pilcher a mult arnyai|2000": {
   "imdb": "tt0159233",
   "kind": "movie",
@@ -1067,14 +1091,28 @@
   "y": 1999
  },
  "alom es szerelem rosamunde pilcher borondok a vilag korul|2019": {
-  "imdb": null,
+  "alt": "rosamunde pilcher pralinen zum fruhstuck",
+  "imdb": "tt10917356",
+  "kind": "movie",
+  "orig": "Rosamunde Pilcher: Pralinen zum Frühstück",
   "src": "tmdb",
-  "ts": "2026-12-21"
+  "ts": "2026-12-28",
+  "y": 2019
  },
  "alom es szerelem rosamunde pilcher gyanus gyogyaszat|2019": {
   "imdb": null,
   "src": "tmdb",
   "ts": "2026-12-21"
+ },
+ "alom es szerelem rosamunde pilcher kagylokeresok 1|2006": {
+  "imdb": null,
+  "src": "tmdb",
+  "ts": "2026-12-28"
+ },
+ "alom es szerelem rosamunde pilcher kagylokeresok 2|2006": {
+  "imdb": null,
+  "src": "tmdb",
+  "ts": "2026-12-28"
  },
  "alom es szerelem rosamunde pilcher siralyok a szelben|1999": {
   "imdb": null,
@@ -2070,6 +2108,14 @@
   "ts": "2026-11-05",
   "y": 2024
  },
+ "aszteroida a vegso becsapodas|2015": {
+  "imdb": "tt4529524",
+  "kind": "movie",
+  "orig": "Meteor Assault",
+  "src": "tmdb",
+  "ts": "2026-12-28",
+  "y": 2015
+ },
  "atejtve|2018": {
   "imdb": "tt1563742",
   "kind": "movie",
@@ -2359,6 +2405,14 @@
   "src": "tmdb",
   "ts": "2026-12-26",
   "y": 2007
+ },
+ "balekok a pacban|2019": {
+  "imdb": "tt10384744",
+  "kind": "movie",
+  "orig": "La odisea de los giles",
+  "src": "tmdb",
+  "ts": "2026-12-28",
+  "y": 2019
  },
  "balekok|1983": {
   "imdb": "tt0085354",
@@ -2820,9 +2874,13 @@
   "y": 2003
  },
  "beethoven 6|2008": {
-  "imdb": null,
+  "alt": "beethovens big break",
+  "imdb": "tt1176410",
+  "kind": "movie",
+  "orig": "Beethoven's Big Break",
   "src": "tmdb",
-  "ts": "2026-12-21"
+  "ts": "2026-12-28",
+  "y": 2008
  },
  "beethoven a meses kincs nyomaban|2014": {
   "imdb": "tt3124476",
@@ -3244,6 +3302,14 @@
   "src": "tmdb",
   "ts": "2026-12-27",
   "y": 1995
+ },
+ "bimbozo szerelem|2019": {
+  "imdb": "tt9759938",
+  "kind": "movie",
+  "orig": "True Love Blooms",
+  "src": "tmdb",
+  "ts": "2026-12-28",
+  "y": 2019
  },
  "bingo zsebesnek all a vilag|2011": {
   "imdb": "tt1568337",
@@ -3769,7 +3835,7 @@
  "brody 80 sziget koncertfilm|2026": {
   "imdb": null,
   "src": "tmdb",
-  "ts": "2026-12-21"
+  "ts": "2026-12-28"
  },
  "bronxi mese|1993": {
   "imdb": "tt0106489",
@@ -3830,9 +3896,13 @@
   "y": 1977
  },
  "buddy a karacsonyi juhaszkutya|2014": {
-  "imdb": null,
+  "alt": "the christmas shepherd",
+  "imdb": "tt4222522",
+  "kind": "movie",
+  "orig": "The Christmas Shepherd",
   "src": "tmdb",
-  "ts": "2026-12-21"
+  "ts": "2026-12-28",
+  "y": 2014
  },
  "bujj bujj ordog|1990": {
   "imdb": "tt0100475",
@@ -3971,6 +4041,14 @@
   "ts": "2026-11-03",
   "y": 2015
  },
+ "capa visszavag|2003": {
+  "imdb": "tt0365677",
+  "kind": "movie",
+  "orig": "Red Water",
+  "src": "tmdb",
+  "ts": "2026-12-28",
+  "y": 2003
+ },
  "capamese|2004": {
   "imdb": "tt0307453",
   "kind": "movie",
@@ -4090,6 +4168,11 @@
   "src": "tmdb",
   "ts": "2026-12-26",
   "y": 2023
+ },
+ "cimborak i nadi szelben|1958": {
+  "imdb": null,
+  "src": "tmdb",
+  "ts": "2026-12-28"
  },
  "cimzett ismeretlen|1935": {
   "imdb": "tt0142206",
@@ -5244,6 +5327,14 @@
   "ts": "2026-12-12",
   "y": 2019
  },
+ "dermeszto remulet|2013": {
+  "imdb": "tt2005374",
+  "kind": "movie",
+  "orig": "The Frozen Ground",
+  "src": "tmdb",
+  "ts": "2026-12-28",
+  "y": 2013
+ },
  "derult egbol apu|2016": {
   "imdb": "tt5078204",
   "kind": "movie",
@@ -5394,6 +5485,14 @@
   "src": "tmdb",
   "ts": "2026-12-02",
   "y": 1949
+ },
+ "divat es szerelem|2021": {
+  "imdb": "tt14200784",
+  "kind": "movie",
+  "orig": "Love on Trend",
+  "src": "tmdb",
+  "ts": "2026-12-28",
+  "y": 2021
  },
  "doa elve vagy halva|2006": {
   "imdb": "tt0398913",
@@ -5645,9 +5744,13 @@
   "y": 2021
  },
  "dungeons and dragons 3 a satani sotetseg konyve|2012": {
-  "imdb": null,
+  "alt": "dungeons dragons the book of vile darkness",
+  "imdb": "tt1733125",
+  "kind": "movie",
+  "orig": "Dungeons & Dragons: The Book of Vile Darkness",
   "src": "tmdb",
-  "ts": "2026-12-21"
+  "ts": "2026-12-28",
+  "y": 2012
  },
  "dungeons and dragons a satani sotetseg konyve|2012": {
   "imdb": null,
@@ -8491,6 +8594,14 @@
   "ts": "2026-11-05",
   "y": 1966
  },
+ "fuggetlenseg napja feltamadas|2016": {
+  "imdb": "tt1628841",
+  "kind": "movie",
+  "orig": "Independence Day: Resurgence",
+  "src": "tmdb",
+  "ts": "2026-12-28",
+  "y": 2016
+ },
  "fuggetlenseg napja|1996": {
   "imdb": "tt0116629",
   "kind": "movie",
@@ -8914,6 +9025,14 @@
   "src": "tmdb",
   "ts": "2026-12-18",
   "y": 2020
+ },
+ "gondozoo|2011": {
+  "imdb": "tt1222817",
+  "kind": "movie",
+  "orig": "Zookeeper",
+  "src": "tmdb",
+  "ts": "2026-12-28",
+  "y": 2011
  },
  "good will hunting|1997": {
   "imdb": "tt0119217",
@@ -9595,6 +9714,14 @@
   "ts": "2026-10-30",
   "y": 2008
  },
+ "halal a niluson|2022": {
+  "imdb": "tt7657566",
+  "kind": "movie",
+  "orig": "Death on the Nile",
+  "src": "tmdb",
+  "ts": "2026-12-28",
+  "y": 2022
+ },
  "halal nyomaban|2004": {
   "imdb": "tt0367478",
   "kind": "movie",
@@ -9877,6 +10004,11 @@
   "src": "tmdb",
   "ts": "2026-10-25",
   "y": 2018
+ },
+ "halotti beszed|2010": {
+  "imdb": null,
+  "src": "tmdb",
+  "ts": "2026-12-28"
  },
  "halozat csapdajaban|1995": {
   "imdb": "tt0113957",
@@ -12594,6 +12726,14 @@
   "ts": "2026-11-18",
   "y": 2020
  },
+ "jojo nyuszi|2019": {
+  "imdb": "tt2584384",
+  "kind": "movie",
+  "orig": "Jojo Rabbit",
+  "src": "tmdb",
+  "ts": "2026-12-28",
+  "y": 2019
+ },
  "joker ketszemelyes teboly|2024": {
   "imdb": "tt11315808",
   "kind": "movie",
@@ -13037,9 +13177,13 @@
   "y": 2017
  },
  "karacsony miatt nyitva|2015": {
-  "imdb": null,
+  "alt": "northpole open for christmas",
+  "imdb": "tt4843046",
+  "kind": "movie",
+  "orig": "Northpole: Open for Christmas",
   "src": "tmdb",
-  "ts": "2026-12-21"
+  "ts": "2026-12-28",
+  "y": 2015
  },
  "karacsony receptre|2025": {
   "imdb": "tt36454258",
@@ -13122,9 +13266,13 @@
   "y": 2026
  },
  "karacsonyi dupla randi|2020": {
-  "imdb": null,
+  "alt": "the christmas setup",
+  "imdb": "tt13147656",
+  "kind": "movie",
+  "orig": "The Christmas Setup",
   "src": "tmdb",
-  "ts": "2026-12-21"
+  "ts": "2026-12-28",
+  "y": 2020
  },
  "karacsonyi felismeres|2018": {
   "imdb": "tt8805246",
@@ -13181,6 +13329,15 @@
   "src": "tmdb",
   "ts": "2026-11-11",
   "y": 2016
+ },
+ "karacsonyi levelek|2010": {
+  "alt": "christmas mail",
+  "imdb": "tt1663628",
+  "kind": "movie",
+  "orig": "Christmas Mail",
+  "src": "tmdb",
+  "ts": "2026-12-28",
+  "y": 2010
  },
  "karacsonyi randi apunak|2020": {
   "imdb": "tt11457736",
@@ -13413,6 +13570,14 @@
   "src": "tmdb",
   "ts": "2026-11-24",
   "y": 2019
+ },
+ "kedves eleanor|2016": {
+  "imdb": "tt2927212",
+  "kind": "movie",
+  "orig": "Dear Eleanor",
+  "src": "tmdb",
+  "ts": "2026-12-28",
+  "y": 2016
  },
  "kedves john|2010": {
   "imdb": "tt0989757",
@@ -14871,6 +15036,14 @@
   "ts": "2026-10-23",
   "y": 1965
  },
+ "koszonom hogy elgazolt|1935": {
+  "imdb": "tt0026588",
+  "kind": "movie",
+  "orig": "Köszönöm, hogy elgázolt",
+  "src": "tmdb",
+  "ts": "2026-12-28",
+  "y": 1935
+ },
  "koszoruslanyok|2011": {
   "imdb": "tt1478338",
   "kind": "movie",
@@ -15953,6 +16126,14 @@
   "ts": "2026-10-25",
   "y": 2007
  },
+ "los angeles i tundermese|2004": {
+  "imdb": "tt0356470",
+  "kind": "movie",
+  "orig": "A Cinderella Story",
+  "src": "tmdb",
+  "ts": "2026-12-28",
+  "y": 2004
+ },
  "lovagias ugy|1936": {
   "imdb": "tt0027907",
   "kind": "movie",
@@ -16154,6 +16335,14 @@
   "src": "tmdb",
   "ts": "2026-11-27",
   "y": 2015
+ },
+ "madame web|2023": {
+  "imdb": "tt11057302",
+  "kind": "movie",
+  "orig": "Madame Web",
+  "src": "tmdb",
+  "ts": "2026-12-28",
+  "y": 2024
  },
  "madarak|1963": {
   "imdb": "tt0056869",
@@ -16406,6 +16595,14 @@
   "src": "tmdb",
   "ts": "2026-10-28",
   "y": 1999
+ },
+ "majmok bolygoja|1968": {
+  "imdb": "tt0063442",
+  "kind": "movie",
+  "orig": "Planet of the Apes",
+  "src": "tmdb",
+  "ts": "2026-12-28",
+  "y": 1968
  },
  "makrancos holgy|1967": {
   "imdb": "tt0061407",
@@ -16884,9 +17081,13 @@
   "y": 2014
  },
  "megmento isten|2008": {
-  "imdb": null,
+  "alt": "saving god",
+  "imdb": "tt1187046",
+  "kind": "movie",
+  "orig": "Saving God",
   "src": "tmdb",
-  "ts": "2026-12-21"
+  "ts": "2026-12-28",
+  "y": 2008
  },
  "megmento|2004": {
   "imdb": "tt0377100",
@@ -17546,6 +17747,14 @@
   "src": "tmdb",
   "ts": "2026-12-10",
   "y": 1997
+ },
+ "minden ut romaba vezet|2015": {
+  "imdb": "tt4119278",
+  "kind": "movie",
+  "orig": "All Roads Lead to Rome",
+  "src": "tmdb",
+  "ts": "2026-12-28",
+  "y": 2016
  },
  "minden vegzet nehez|2003": {
   "imdb": "tt0337741",
@@ -18762,7 +18971,7 @@
  "night board|2026": {
   "imdb": null,
   "src": "tmdb",
-  "ts": "2026-12-21"
+  "ts": "2026-12-28"
  },
  "niko az unikornis|1998": {
   "imdb": "tt0119782",
@@ -18877,6 +19086,14 @@
   "src": "tmdb",
   "ts": "2026-10-22",
   "y": 2007
+ },
+ "noi szervek|2013": {
+  "imdb": "tt2404463",
+  "kind": "movie",
+  "orig": "The Heat",
+  "src": "tmdb",
+  "ts": "2026-12-28",
+  "y": 2013
  },
  "nok|2008": {
   "imdb": "tt0430770",
@@ -19352,6 +19569,14 @@
   "src": "tmdb",
   "ts": "2026-12-06",
   "y": 2021
+ },
+ "ordog jobb es bal keze|1970": {
+  "imdb": "tt0067355",
+  "kind": "movie",
+  "orig": "Lo chiamavano Trinità...",
+  "src": "tmdb",
+  "ts": "2026-12-28",
+  "y": 1970
  },
  "ordog osszes embere|2018": {
   "imdb": "tt6012244",
@@ -20151,6 +20376,15 @@
   "src": "tmdb",
   "ts": "2026-12-13",
   "y": 2018
+ },
+ "patyolat akcio|1965": {
+  "imdb": "tt0059574",
+  "kind": "movie",
+  "orig": "Patyolat akció",
+  "src": "index",
+  "tmdb_tried": true,
+  "ts": "2026-12-28",
+  "y": 1965
  },
  "peacemaker|1997": {
   "imdb": "tt0119874",
@@ -21782,6 +22016,14 @@
   "ts": "2026-10-28",
   "y": 2002
  },
+ "rozsak haboruja|1989": {
+  "imdb": "tt0098621",
+  "kind": "movie",
+  "orig": "The War of the Roses",
+  "src": "tmdb",
+  "ts": "2026-12-28",
+  "y": 1989
+ },
  "rozsaszin parduc 2|2009": {
   "imdb": "tt0838232",
   "kind": "movie",
@@ -22880,6 +23122,14 @@
   "src": "tmdb",
   "ts": "2026-10-30",
   "y": 2014
+ },
+ "stones|2010": {
+  "imdb": "tt1548014",
+  "kind": "movie",
+  "orig": "Stones",
+  "src": "tmdb",
+  "ts": "2026-12-28",
+  "y": 2009
  },
  "stone|2009": {
   "imdb": "tt1423995",
@@ -24152,6 +24402,15 @@
   "ts": "2026-10-22",
   "y": 2009
  },
+ "sziv terhe|2022": {
+  "alt": "heart of the matter",
+  "imdb": "tt18075790",
+  "kind": "movie",
+  "orig": "Heart of the Matter",
+  "src": "tmdb",
+  "ts": "2026-12-28",
+  "y": 2022
+ },
  "szivek kikotoje|2020": {
   "imdb": "tt13972476",
   "kind": "movie",
@@ -24372,7 +24631,7 @@
  "szovjet levelezopajtas|2011": {
   "imdb": null,
   "src": "tmdb",
-  "ts": "2026-12-21"
+  "ts": "2026-12-28"
  },
  "sztalin halala|2017": {
   "imdb": "tt4686844",
@@ -24962,7 +25221,7 @@
  "teleshop|2025": {
   "imdb": null,
   "src": "tmdb",
-  "ts": "2026-12-21"
+  "ts": "2026-12-28"
  },
  "teli boldogsag|2018": {
   "imdb": "tt7594384",
@@ -25252,6 +25511,14 @@
   "ts": "2026-10-22",
   "y": 2011
  },
+ "texasi lancfureszes az orokseg|2013": {
+  "imdb": "tt1572315",
+  "kind": "movie",
+  "orig": "Texas Chainsaw 3D",
+  "src": "tmdb",
+  "ts": "2026-12-28",
+  "y": 2013
+ },
  "texasi lancfureszes|2003": {
   "imdb": "tt0324216",
   "kind": "movie",
@@ -25426,6 +25693,15 @@
   "src": "tmdb",
   "ts": "2026-10-24",
   "y": 2020
+ },
+ "titkos szam|2010": {
+  "imdb": "tt1911530",
+  "kind": "movie",
+  "orig": "A titkos szám",
+  "src": "index",
+  "tmdb_tried": true,
+  "ts": "2026-12-28",
+  "y": 2011
  },
  "titkos telapo nyomaban|2022": {
   "imdb": "tt22185852",
@@ -25611,6 +25887,14 @@
   "src": "tmdb",
   "ts": "2026-11-22",
   "y": 2006
+ },
+ "tokeletes vilag|1993": {
+  "imdb": "tt0107808",
+  "kind": "movie",
+  "orig": "A Perfect World",
+  "src": "tmdb",
+  "ts": "2026-12-28",
+  "y": 1993
  },
  "tokmag es gazolaj vakacio negy kereken|2015": {
   "imdb": "tt3882000",
@@ -25918,6 +26202,14 @@
   "src": "tmdb",
   "ts": "2026-11-12",
   "y": 2001
+ },
+ "torvenyre torve|1991": {
+  "imdb": "tt0102614",
+  "kind": "movie",
+  "orig": "Out for Justice",
+  "src": "tmdb",
+  "ts": "2026-12-28",
+  "y": 1991
  },
  "torvenyszeki esetek a halalos szer|2019": {
   "imdb": "tt10187476",
@@ -26309,6 +26601,14 @@
   "src": "tmdb",
   "ts": "2026-11-02",
   "y": 1996
+ },
+ "twist|2021": {
+  "imdb": "tt10077034",
+  "kind": "movie",
+  "orig": "Twist",
+  "src": "tmdb",
+  "ts": "2026-12-28",
+  "y": 2021
  },
  "u n c l e embere|2015": {
   "imdb": "tt1638355",
@@ -27114,6 +27414,14 @@
   "src": "tmdb",
   "ts": "2026-10-30",
   "y": 2002
+ },
+ "valami amerika 2|2008": {
+  "imdb": "tt1235075",
+  "kind": "movie",
+  "orig": "Valami Amerika 2.",
+  "src": "tmdb",
+  "ts": "2026-12-28",
+  "y": 2008
  },
  "valami amerika 3|2018": {
   "imdb": "tt6877164",
