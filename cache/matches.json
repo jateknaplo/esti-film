@@ -2590,6 +2590,15 @@
   "ts": "2026-11-20",
   "y": 2020
  },
+ "barbar|2006": {
+  "alt": "pathfinder",
+  "imdb": "tt0446013",
+  "kind": "movie",
+  "orig": "Pathfinder",
+  "src": "tmdb",
+  "ts": "2026-12-29",
+  "y": 2007
+ },
  "barbie|2023": {
   "imdb": "tt1517268",
   "kind": "movie",
@@ -3414,6 +3423,14 @@
   "src": "tmdb",
   "ts": "2026-12-26",
   "y": 2000
+ },
+ "bloodrayne a harmadik birodalom|2011": {
+  "imdb": "tt1153546",
+  "kind": "movie",
+  "orig": "BloodRayne: The Third Reich",
+  "src": "tmdb",
+  "ts": "2026-12-29",
+  "y": 2010
  },
  "bloodshot|2020": {
   "imdb": "tt1634106",
@@ -6505,6 +6522,14 @@
   "ts": "2026-10-22",
   "y": 2005
  },
+ "elet izei|2014": {
+  "imdb": "tt2980648",
+  "kind": "movie",
+  "orig": "The Hundred-Foot Journey",
+  "src": "tmdb",
+  "ts": "2026-12-29",
+  "y": 2014
+ },
  "elet muzsikaja kalman imre|1984": {
   "imdb": "tt0174368",
   "kind": "movie",
@@ -6946,6 +6971,15 @@
   "src": "tmdb",
   "ts": "2026-10-23",
   "y": 1986
+ },
+ "elveszett europai wallenberg|2015": {
+  "imdb": "tt4345870",
+  "kind": "movie",
+  "orig": "Az elveszett európai",
+  "src": "index",
+  "tmdb_tried": true,
+  "ts": "2026-12-29",
+  "y": 2015
  },
  "elveszett frigylada fosztogatoi|1981": {
   "imdb": "tt0082971",
@@ -7792,6 +7826,14 @@
   "ts": "2026-11-16",
   "y": 2016
  },
+ "feher elefant|2022": {
+  "imdb": "tt14686544",
+  "kind": "movie",
+  "orig": "White Elephant",
+  "src": "tmdb",
+  "ts": "2026-12-29",
+  "y": 2022
+ },
  "feher farkasok|1969": {
   "imdb": "tt0063798",
   "kind": "movie",
@@ -8506,6 +8548,14 @@
   "ts": "2026-11-01",
   "y": 1974
  },
+ "forras|2006": {
+  "imdb": "tt0414993",
+  "kind": "movie",
+  "orig": "The Fountain",
+  "src": "tmdb",
+  "ts": "2026-12-29",
+  "y": 2006
+ },
  "forrest gump|1994": {
   "imdb": "tt0109830",
   "kind": "movie",
@@ -8816,6 +8866,14 @@
   "tmdb_tried": true,
   "ts": "2026-10-24",
   "y": 1975
+ },
+ "gemini man|2019": {
+  "imdb": "tt1025100",
+  "kind": "movie",
+  "orig": "Gemini Man",
+  "src": "tmdb",
+  "ts": "2026-12-29",
+  "y": 2019
  },
  "gengszter romanc|2003": {
   "imdb": "tt0299930",
@@ -9947,6 +10005,14 @@
   "src": "tmdb",
   "ts": "2026-12-21",
   "y": 1970
+ },
+ "halalos viadal|1994": {
+  "imdb": "tt0110805",
+  "kind": "movie",
+  "orig": "Pentathlon",
+  "src": "tmdb",
+  "ts": "2026-12-29",
+  "y": 1994
  },
  "halalosabb iramban|2003": {
   "imdb": "tt0322259",
@@ -11397,6 +11463,14 @@
   "ts": "2026-11-27",
   "y": 1997
  },
+ "hotel artemis a bun szallodaja|2018": {
+  "imdb": "tt5834262",
+  "kind": "movie",
+  "orig": "Hotel Artemis",
+  "src": "tmdb",
+  "ts": "2026-12-29",
+  "y": 2018
+ },
  "hotel transylvania 2 ahol meg mindig szornyen jo|2015": {
   "imdb": "tt2510894",
   "kind": "movie",
@@ -12077,6 +12151,14 @@
   "ts": "2026-12-27",
   "y": 2023
  },
+ "isten megbocsat en nem|1967": {
+  "imdb": "tt0061576",
+  "kind": "movie",
+  "orig": "Dio perdona... Io no!",
+  "src": "tmdb",
+  "ts": "2026-12-29",
+  "y": 1967
+ },
  "istenek a fejukre estek 2|1989": {
   "imdb": "tt0097443",
   "kind": "movie",
@@ -12418,6 +12500,14 @@
   "src": "tmdb",
   "ts": "2026-11-27",
   "y": 1997
+ },
+ "jatszma|2022": {
+  "imdb": "tt13400142",
+  "kind": "movie",
+  "orig": "A játszma",
+  "src": "tmdb",
+  "ts": "2026-12-29",
+  "y": 2022
  },
  "jazz ramsey jo szimat rossz ugy|2024": {
   "imdb": "tt32890175",
@@ -14181,6 +14271,14 @@
   "ts": "2026-11-26",
   "y": 1978
  },
+ "kikepzes|2001": {
+  "imdb": "tt0139654",
+  "kind": "movie",
+  "orig": "Training Day",
+  "src": "tmdb",
+  "ts": "2026-12-29",
+  "y": 2001
+ },
  "kilencedik kapu|1999": {
   "imdb": "tt0142688",
   "kind": "movie",
@@ -15680,6 +15778,11 @@
   "src": "tmdb",
   "ts": "2026-12-21",
   "y": 2018
+ },
+ "legendas vitorlasok a balatonon kishamis|2017": {
+  "imdb": null,
+  "src": "tmdb",
+  "ts": "2026-12-29"
  },
  "legenyanya|1989": {
   "imdb": "tt0097727",
@@ -17876,6 +17979,14 @@
   "ts": "2026-11-18",
   "y": 1990
  },
+ "minyonok gru szinre lep|2022": {
+  "imdb": "tt5113044",
+  "kind": "movie",
+  "orig": "Minions: The Rise of Gru",
+  "src": "tmdb",
+  "ts": "2026-12-29",
+  "y": 2022
+ },
  "mirol almodik a lany|2003": {
   "imdb": "tt0286788",
   "kind": "movie",
@@ -18249,6 +18360,14 @@
   "src": "tmdb",
   "ts": "2026-11-20",
   "y": 2019
+ },
+ "mult pengei|2022": {
+  "imdb": "tt3706352",
+  "kind": "movie",
+  "orig": "All the Old Knives",
+  "src": "tmdb",
+  "ts": "2026-12-29",
+  "y": 2022
  },
  "mult tuzeben|2025": {
   "imdb": "tt35330717",
@@ -20619,6 +20738,14 @@
   "ts": "2026-12-03",
   "y": 2017
  },
+ "piranha 3dd|2012": {
+  "imdb": "tt1714203",
+  "kind": "movie",
+  "orig": "Piranha 3DD",
+  "src": "tmdb",
+  "ts": "2026-12-29",
+  "y": 2012
+ },
  "piri mindent tud|1932": {
   "imdb": "tt0023340",
   "kind": "movie",
@@ -22826,6 +22953,14 @@
   "ts": "2026-10-27",
   "y": 2001
  },
+ "solyomasszony|1985": {
+  "imdb": "tt0089457",
+  "kind": "movie",
+  "orig": "Ladyhawke",
+  "src": "tmdb",
+  "ts": "2026-12-29",
+  "y": 1985
+ },
  "sonic a sundiszno 2|2022": {
   "imdb": "tt12412888",
   "kind": "movie",
@@ -23395,6 +23530,14 @@
   "src": "tmdb",
   "ts": "2026-11-22",
   "y": 2005
+ },
+ "szajhos tv|2022": {
+  "imdb": "tt15245786",
+  "kind": "movie",
+  "orig": "Szájhős.tv",
+  "src": "tmdb",
+  "ts": "2026-12-29",
+  "y": 2022
  },
  "szakacs a pacban|2000": {
   "imdb": "tt0216279",
@@ -24882,6 +25025,11 @@
   "ts": "2026-11-20",
   "y": 2013
  },
+ "take away song|2017": {
+  "imdb": null,
+  "src": "tmdb",
+  "ts": "2026-12-29"
+ },
  "talpig fegyverben|2019": {
   "imdb": "tt6902676",
   "kind": "movie",
@@ -26179,6 +26327,11 @@
   "ts": "2026-11-20",
   "y": 2015
  },
+ "tortenetek a magyar filmrol fabri zoltan i|1980": {
+  "imdb": null,
+  "src": "tmdb",
+  "ts": "2026-12-29"
+ },
  "torveny gyilkosa|2008": {
   "imdb": "tt1034331",
   "kind": "movie",
@@ -26251,6 +26404,14 @@
   "src": "tmdb",
   "ts": "2026-10-25",
   "y": 2014
+ },
+ "transformers az utolso lovag|2017": {
+  "imdb": "tt3371366",
+  "kind": "movie",
+  "orig": "Transformers: The Last Knight",
+  "src": "tmdb",
+  "ts": "2026-12-29",
+  "y": 2017
  },
  "transformers|2007": {
   "imdb": "tt0418279",
@@ -28317,6 +28478,15 @@
   "src": "tmdb",
   "ts": "2026-12-21",
   "y": 2026
+ },
+ "viragbolti rejtelyek kulonos krizantemok|2016": {
+  "imdb": "tt5211694",
+  "kind": "movie",
+  "orig": "Flower Shop Mystery: Mum's the Word",
+  "src": "index",
+  "tmdb_tried": true,
+  "ts": "2026-12-29",
+  "y": 2016
  },
  "viragok volgye|2006": {
   "imdb": "tt0392883",
