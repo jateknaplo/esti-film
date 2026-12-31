@@ -1400,6 +1400,14 @@
   "ts": "2026-12-18",
   "y": 2001
  },
+ "amerikai pite 5 pucer maraton|2006": {
+  "imdb": "tt0808146",
+  "kind": "movie",
+  "orig": "American Pie Presents: The Naked Mile",
+  "src": "tmdb",
+  "ts": "2026-12-31",
+  "y": 2006
+ },
  "amerikai pite a talalkozo|2012": {
   "imdb": "tt1605630",
   "kind": "movie",
@@ -5856,6 +5864,14 @@
   "ts": "2026-10-22",
   "y": 1961
  },
+ "duvad|1961": {
+  "imdb": "tt0052768",
+  "kind": "movie",
+  "orig": "Dúvad",
+  "src": "tmdb",
+  "ts": "2026-12-31",
+  "y": 1961
+ },
  "dzsentlemanus|1992": {
   "imdb": "tt0104114",
   "kind": "movie",
@@ -7817,6 +7833,14 @@
   "src": "tmdb",
   "ts": "2026-10-22",
   "y": 2014
+ },
+ "farkas|1994": {
+  "imdb": "tt0111742",
+  "kind": "movie",
+  "orig": "Wolf",
+  "src": "tmdb",
+  "ts": "2026-12-31",
+  "y": 1994
  },
  "faterok motoron|2007": {
   "imdb": "tt0486946",
@@ -10268,6 +10292,14 @@
   "src": "tmdb",
   "ts": "2026-10-22",
   "y": 1956
+ },
+ "hannibal|2001": {
+  "imdb": "tt0212985",
+  "kind": "movie",
+  "orig": "Hannibal",
+  "src": "tmdb",
+  "ts": "2026-12-31",
+  "y": 2001
  },
  "hanta boy|1997": {
   "imdb": "tt0119528",
@@ -13170,6 +13202,14 @@
   "ts": "2026-10-22",
   "y": 2026
  },
+ "kampokez|2021": {
+  "imdb": "tt9347730",
+  "kind": "movie",
+  "orig": "Candyman",
+  "src": "tmdb",
+  "ts": "2026-12-31",
+  "y": 2021
+ },
  "kamukem|2001": {
   "imdb": "tt0271946",
   "kind": "movie",
@@ -15896,6 +15936,14 @@
   "ts": "2026-12-13",
   "y": 1989
  },
+ "legenybucsu 2 az utolso kisertes|2008": {
+  "imdb": "tt0954541",
+  "kind": "movie",
+  "orig": "Bachelor Party 2: The Last Temptation",
+  "src": "tmdb",
+  "ts": "2026-12-31",
+  "y": 2008
+ },
  "legenybucsu|2025": {
   "imdb": "tt38492476",
   "kind": "movie",
@@ -17577,6 +17625,14 @@
   "ts": "2026-10-24",
   "y": 2013
  },
+ "mentes maskepp|2021": {
+  "imdb": "tt15110792",
+  "kind": "movie",
+  "orig": "Mentés másképp",
+  "src": "tmdb",
+  "ts": "2026-12-31",
+  "y": 2021
+ },
  "mentoakcio|2015": {
   "imdb": "tt4382872",
   "kind": "movie",
@@ -18866,6 +18922,14 @@
   "src": "tmdb",
   "ts": "2026-10-22",
   "y": 1999
+ },
+ "napfeny|2007": {
+  "imdb": "tt0448134",
+  "kind": "movie",
+  "orig": "Sunshine",
+  "src": "tmdb",
+  "ts": "2026-12-31",
+  "y": 2007
  },
  "napfordulo|1977": {
   "imdb": "tt0164777",
@@ -20201,6 +20265,14 @@
   "src": "tmdb",
   "ts": "2026-11-04",
   "y": 2018
+ },
+ "overnight|2007": {
+  "imdb": "tt0830938",
+  "kind": "movie",
+  "orig": "Overnight",
+  "src": "tmdb",
+  "ts": "2026-12-31",
+  "y": 2007
  },
  "oviapu 2|2007": {
   "imdb": "tt0462244",
@@ -23072,6 +23144,14 @@
   "src": "tmdb",
   "ts": "2026-10-27",
   "y": 2009
+ },
+ "solum sziget|2019": {
+  "imdb": "tt8069980",
+  "kind": "movie",
+  "orig": "Solum",
+  "src": "tmdb",
+  "ts": "2026-12-31",
+  "y": 2019
  },
  "solyom nyomaban|1968": {
   "imdb": "tt0063638",
@@ -26477,6 +26557,11 @@
   "ts": "2026-12-30",
   "y": 1982
  },
+ "tortenetek a magyar filmrol ranody laszlo|1980": {
+  "imdb": null,
+  "src": "tmdb",
+  "ts": "2026-12-31"
+ },
  "torveny gyilkosa|2008": {
   "imdb": "tt1034331",
   "kind": "movie",
@@ -26690,6 +26775,14 @@
   "src": "tmdb",
   "ts": "2026-12-16",
   "y": 1963
+ },
+ "tukrom tukrom|1996": {
+  "imdb": "tt0117057",
+  "kind": "movie",
+  "orig": "The Mirror Has Two Faces",
+  "src": "tmdb",
+  "ts": "2026-12-31",
+  "y": 1996
  },
  "tukrom tukrom|2012": {
   "imdb": "tt1667353",
@@ -27302,6 +27395,14 @@
   "ts": "2026-10-25",
   "y": 2010
  },
+ "utca csaszarai|2008": {
+  "imdb": "tt1084697",
+  "kind": "movie",
+  "orig": "Jump Out Boys",
+  "src": "tmdb",
+  "ts": "2026-12-31",
+  "y": 2008
+ },
  "utodomra utok|2010": {
   "imdb": "tt0970866",
   "kind": "movie",
@@ -27729,6 +27830,14 @@
   "ts": "2026-11-22",
   "y": 1989
  },
+ "vaksotet 2|2021": {
+  "imdb": "tt6246322",
+  "kind": "movie",
+  "orig": "Don't Breathe 2",
+  "src": "tmdb",
+  "ts": "2026-12-31",
+  "y": 2021
+ },
  "vakvaganyon|2002": {
   "imdb": "tt0298296",
   "kind": "movie",
@@ -27985,6 +28094,11 @@
   "src": "tmdb",
   "ts": "2026-11-04",
   "y": 1979
+ },
+ "vasjanko|2020": {
+  "imdb": null,
+  "src": "tmdb",
+  "ts": "2026-12-31"
  },
  "vasmacska kolykei|1987": {
   "imdb": "tt0093693",
@@ -28646,6 +28760,15 @@
   "orig": "Flower Shop Mystery: Snipped in the Bud",
   "src": "tmdb",
   "ts": "2026-12-30",
+  "y": 2016
+ },
+ "viragbolti rejtelyek gyilkossag az eskuvon|2016": {
+  "imdb": "tt5541330",
+  "kind": "movie",
+  "orig": "Flower Shop Mystery: Dearly Depotted",
+  "src": "index",
+  "tmdb_tried": true,
+  "ts": "2026-12-31",
   "y": 2016
  },
  "viragbolti rejtelyek kulonos krizantemok|2016": {
