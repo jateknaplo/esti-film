@@ -461,6 +461,14 @@
   "ts": "2026-12-27",
   "y": 2022
  },
+ "97 perc|2023": {
+  "imdb": "tt16496386",
+  "kind": "movie",
+  "orig": "97 Minutes",
+  "src": "tmdb",
+  "ts": "2027-01-01",
+  "y": 2023
+ },
  "a hulye sziv|2017": {
   "imdb": "tt6175820",
   "kind": "movie",
@@ -999,6 +1007,14 @@
   "src": "tmdb",
   "ts": "2026-11-18",
   "y": 1973
+ },
+ "almafa viraga|2023": {
+  "imdb": "tt16358200",
+  "kind": "movie",
+  "orig": "Az almafa virága",
+  "src": "tmdb",
+  "ts": "2027-01-01",
+  "y": 2023
  },
  "almaink lova|2020": {
   "imdb": "tt9883996",
@@ -2115,6 +2131,14 @@
   "src": "tmdb",
   "ts": "2026-11-05",
   "y": 2024
+ },
+ "aszok asza|1982": {
+  "imdb": "tt0083580",
+  "kind": "movie",
+  "orig": "L'As des as",
+  "src": "tmdb",
+  "ts": "2027-01-01",
+  "y": 1982
  },
  "aszteroida a vegso becsapodas|2015": {
   "imdb": "tt4529524",
@@ -4387,6 +4411,14 @@
   "ts": "2026-10-22",
   "y": 2011
  },
+ "cowboyok es urlenyek|2011": {
+  "imdb": "tt0409847",
+  "kind": "movie",
+  "orig": "Cowboys & Aliens",
+  "src": "tmdb",
+  "ts": "2027-01-01",
+  "y": 2011
+ },
  "crank felporogve|2006": {
   "imdb": "tt0479884",
   "kind": "movie",
@@ -5244,7 +5276,7 @@
  "darido szilveszter|2025": {
   "imdb": null,
   "src": "tmdb",
-  "ts": "2026-12-25"
+  "ts": "2027-01-01"
  },
  "darrow es darrow a gyilkossag hangjan|2018": {
   "imdb": "tt8202020",
@@ -5688,6 +5720,14 @@
   "ts": "2026-12-19",
   "y": 2019
  },
+ "downton abbey|2019": {
+  "imdb": "tt6398184",
+  "kind": "movie",
+  "orig": "Downton Abbey",
+  "src": "tmdb",
+  "ts": "2027-01-01",
+  "y": 2019
+ },
  "dr dolittle millio dollaros szormokok|2009": {
   "imdb": "tt1080926",
   "kind": "movie",
@@ -5799,6 +5839,11 @@
   "src": "tmdb",
   "ts": "2026-11-01",
   "y": 1995
+ },
+ "dunanak mekongnak egy a hangja|2017": {
+  "imdb": null,
+  "src": "tmdb",
+  "ts": "2027-01-01"
  },
  "dune masodik resz|2024": {
   "imdb": "tt15239678",
@@ -5959,6 +6004,14 @@
   "src": "tmdb",
   "ts": "2026-11-28",
   "y": 2010
+ },
+ "ecc pecc ki lehetsz|2022": {
+  "imdb": "tt13640696",
+  "kind": "movie",
+  "orig": "See How They Run",
+  "src": "tmdb",
+  "ts": "2027-01-01",
+  "y": 2022
  },
  "eddie a sas|2016": {
   "imdb": "tt1083452",
@@ -6821,6 +6874,14 @@
   "src": "tmdb",
   "ts": "2026-10-29",
   "y": 2018
+ },
+ "elnok kulongepe terror a fedelzeten|2024": {
+  "imdb": "tt27708700",
+  "kind": "movie",
+  "orig": "Air Force One Down",
+  "src": "tmdb",
+  "ts": "2027-01-01",
+  "y": 2024
  },
  "elnok vegveszelyben|2013": {
   "imdb": "tt2334879",
@@ -11399,6 +11460,14 @@
   "ts": "2026-12-13",
   "y": 2003
  },
+ "holmes es watson|2018": {
+  "imdb": "tt1255919",
+  "kind": "movie",
+  "orig": "Holmes & Watson",
+  "src": "tmdb",
+  "ts": "2027-01-01",
+  "y": 2018
+ },
  "holnap haboruja|2021": {
   "imdb": "tt9777666",
   "kind": "movie",
@@ -11834,6 +11903,14 @@
   "src": "tmdb",
   "ts": "2026-10-22",
   "y": 1981
+ },
+ "idetlen idokig|1993": {
+  "imdb": "tt0107048",
+  "kind": "movie",
+  "orig": "Groundhog Day",
+  "src": "tmdb",
+  "ts": "2027-01-01",
+  "y": 1993
  },
  "idocsavar|2017": {
   "imdb": "tt1620680",
@@ -14159,6 +14236,14 @@
   "ts": "2026-12-08",
   "y": 1968
  },
+ "kereszthalal|2017": {
+  "imdb": "tt4181782",
+  "kind": "movie",
+  "orig": "The Crucifixion",
+  "src": "tmdb",
+  "ts": "2027-01-01",
+  "y": 2017
+ },
  "kereszttuzben|2021": {
   "imdb": "tt12861508",
   "kind": "movie",
@@ -14270,6 +14355,14 @@
   "src": "tmdb",
   "ts": "2026-10-22",
   "y": 1995
+ },
+ "kettos jatek|2009": {
+  "imdb": "tt1135487",
+  "kind": "movie",
+  "orig": "Duplicity",
+  "src": "tmdb",
+  "ts": "2027-01-01",
+  "y": 2009
  },
  "kettos kockazat|1999": {
   "imdb": "tt0150377",
@@ -14463,6 +14556,14 @@
   "src": "tmdb",
   "ts": "2026-10-26",
   "y": 2019
+ },
+ "kimeletlen bosszu|2011": {
+  "imdb": "tt1839591",
+  "kind": "movie",
+  "orig": "Recoil",
+  "src": "tmdb",
+  "ts": "2027-01-01",
+  "y": 2012
  },
  "kinai kapcsolat|2017": {
   "imdb": "tt6015706",
@@ -18520,6 +18621,14 @@
   "ts": "2026-12-30",
   "y": 2005
  },
+ "ms randi|2023": {
+  "imdb": "tt20893734",
+  "kind": "movie",
+  "orig": "Ms. Match",
+  "src": "tmdb",
+  "ts": "2027-01-01",
+  "y": 2023
+ },
  "mufasa az oroszlankiraly|2024": {
   "imdb": "tt13186482",
   "kind": "movie",
@@ -19107,6 +19216,14 @@
   "src": "tmdb",
   "ts": "2026-12-16",
   "y": 1957
+ },
+ "nekem 8|1997": {
+  "imdb": "tt0119807",
+  "kind": "movie",
+  "orig": "Nothing to Lose",
+  "src": "tmdb",
+  "ts": "2027-01-01",
+  "y": 1997
  },
  "nem elhetek muzsikaszo nelkul|1979": {
   "imdb": "tt0077982",
@@ -20970,6 +21087,14 @@
   "ts": "2026-10-22",
   "y": 1986
  },
+ "piszkos hadviseles miniszteriuma|2024": {
+  "imdb": "tt5177120",
+  "kind": "movie",
+  "orig": "The Ministry of Ungentlemanly Warfare",
+  "src": "tmdb",
+  "ts": "2027-01-01",
+  "y": 2024
+ },
  "piszkos lappal|2008": {
   "imdb": "tt1014801",
   "kind": "movie",
@@ -21879,6 +22004,14 @@
   "src": "tmdb",
   "ts": "2026-11-13",
   "y": 2004
+ },
+ "repulos bandita|2022": {
+  "imdb": "tt9853500",
+  "kind": "movie",
+  "orig": "Bandit",
+  "src": "tmdb",
+  "ts": "2027-01-01",
+  "y": 2022
  },
  "res a pajzson|1996": {
   "imdb": "tt0115759",
@@ -23503,6 +23636,11 @@
   "ts": "2026-10-29",
   "y": 1994
  },
+ "street heart beat|1999": {
+  "imdb": null,
+  "src": "tmdb",
+  "ts": "2027-01-01"
+ },
  "streetdance step up 2|2008": {
   "imdb": "tt1023481",
   "kind": "movie",
@@ -23663,6 +23801,14 @@
   "src": "tmdb",
   "ts": "2026-11-12",
   "y": 1993
+ },
+ "szabadlabon velenceben|1980": {
+  "imdb": "tt0079252",
+  "kind": "movie",
+  "orig": "Le Guignolo",
+  "src": "tmdb",
+  "ts": "2027-01-01",
+  "y": 1980
  },
  "szabadsag bolond korei|2018": {
   "imdb": "tt9581996",
@@ -23900,6 +24046,14 @@
   "tmdb_tried": true,
   "ts": "2026-11-02",
   "y": 2020
+ },
+ "szavak nelkul|2018": {
+  "imdb": "tt6948326",
+  "kind": "movie",
+  "orig": "Un homme pressé",
+  "src": "tmdb",
+  "ts": "2027-01-01",
+  "y": 2018
  },
  "szazkaratos szerelem|2013": {
   "imdb": "tt2234261",
@@ -25152,6 +25306,14 @@
   "imdb": null,
   "src": "tmdb",
   "ts": "2026-12-26"
+ },
+ "szupervihar|2004": {
+  "imdb": "tt0428144",
+  "kind": "movie",
+  "orig": "Category 6: Day of Destruction",
+  "src": "tmdb",
+  "ts": "2027-01-01",
+  "y": 2004
  },
  "szuperzsaru|1980": {
   "imdb": "tt0082924",
@@ -26863,6 +27025,14 @@
   "src": "tmdb",
   "ts": "2026-10-29",
   "y": 2013
+ },
+ "tulipanos fanfan|2003": {
+  "imdb": "tt0305568",
+  "kind": "movie",
+  "orig": "Fanfan la Tulipe",
+  "src": "tmdb",
+  "ts": "2027-01-01",
+  "y": 2003
  },
  "tultolva|2019": {
   "imdb": "tt6511932",
@@ -28600,6 +28770,14 @@
   "src": "tmdb",
   "ts": "2026-10-29",
   "y": 2016
+ },
+ "vertestverek|1975": {
+  "imdb": "tt0072717",
+  "kind": "movie",
+  "orig": "Blutsbrüder",
+  "src": "tmdb",
+  "ts": "2027-01-01",
+  "y": 1975
  },
  "verzo acel|2017": {
   "imdb": "tt5813366",
