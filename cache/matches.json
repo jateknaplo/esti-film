@@ -2252,6 +2252,14 @@
   "ts": "2026-10-22",
   "y": 1975
  },
+ "auto|1975": {
+  "imdb": "tt0071178",
+  "kind": "movie",
+  "orig": "Autó",
+  "src": "tmdb",
+  "ts": "2027-01-02",
+  "y": 1975
+ },
  "ava|2020": {
   "imdb": "tt8784956",
   "kind": "movie",
@@ -5206,6 +5214,14 @@
   "ts": "2026-12-14",
   "y": 2019
  },
+ "czukor show|2010": {
+  "imdb": "tt1254724",
+  "kind": "movie",
+  "orig": "Czukor Show",
+  "src": "tmdb",
+  "ts": "2027-01-02",
+  "y": 2010
+ },
  "d tox|2002": {
   "imdb": "tt0160184",
   "kind": "movie",
@@ -5272,6 +5288,14 @@
   "src": "tmdb",
   "ts": "2026-12-08",
   "y": 2022
+ },
+ "daredevil a fenegyerek|2003": {
+  "imdb": "tt0287978",
+  "kind": "movie",
+  "orig": "Daredevil",
+  "src": "tmdb",
+  "ts": "2027-01-02",
+  "y": 2003
  },
  "darido szilveszter|2025": {
   "imdb": null,
@@ -5463,6 +5487,14 @@
   "src": "tmdb",
   "ts": "2026-12-13",
   "y": 2004
+ },
+ "derult egbol szerelem|2009": {
+  "imdb": "tt0899106",
+  "kind": "movie",
+  "orig": "Love Happens",
+  "src": "tmdb",
+  "ts": "2027-01-02",
+  "y": 2009
  },
  "desperado|1995": {
   "imdb": "tt0112851",
@@ -6133,6 +6165,14 @@
   "ts": "2026-10-22",
   "y": 1968
  },
+ "egy agyban az ellenseggel|1991": {
+  "imdb": "tt0102945",
+  "kind": "movie",
+  "orig": "Sleeping with the Enemy",
+  "src": "tmdb",
+  "ts": "2027-01-02",
+  "y": 1991
+ },
  "egy alagut kinaba|1997": {
   "imdb": "tt0118980",
   "kind": "movie",
@@ -6614,6 +6654,14 @@
   "src": "tmdb",
   "ts": "2026-10-24",
   "y": 1978
+ },
+ "elektra|2005": {
+  "imdb": "tt0357277",
+  "kind": "movie",
+  "orig": "Elektra",
+  "src": "tmdb",
+  "ts": "2027-01-02",
+  "y": 2005
  },
  "elemi oszton|1992": {
   "imdb": "tt0103772",
@@ -8098,6 +8146,15 @@
   "ts": "2026-11-29",
   "y": 1988
  },
+ "fekete szem ejszakaja|1957": {
+  "imdb": "tt0051607",
+  "kind": "movie",
+  "orig": "La belle et le tzigane",
+  "src": "index",
+  "tmdb_tried": true,
+  "ts": "2027-01-02",
+  "y": 1958
+ },
  "fekete tulipan|1964": {
   "imdb": "tt0058692",
   "kind": "movie",
@@ -9439,6 +9496,11 @@
   "ts": "2026-11-10",
   "y": 1975
  },
+ "gyemant ut pora|2022": {
+  "imdb": null,
+  "src": "tmdb",
+  "ts": "2027-01-02"
+ },
  "gyerekgyilkossagok|1993": {
   "imdb": "tt0107064",
   "kind": "movie",
@@ -10154,6 +10216,14 @@
   "src": "tmdb",
   "ts": "2026-10-25",
   "y": 2021
+ },
+ "halalos kitero|2003": {
+  "imdb": "tt0295700",
+  "kind": "movie",
+  "orig": "Wrong Turn",
+  "src": "tmdb",
+  "ts": "2027-01-02",
+  "y": 2003
  },
  "halalos menedek|2012": {
   "imdb": "tt1988781",
@@ -16708,6 +16778,14 @@
   "ts": "2026-10-28",
   "y": 1963
  },
+ "made in america|1993": {
+  "imdb": "tt0107478",
+  "kind": "movie",
+  "orig": "Made in America",
+  "src": "tmdb",
+  "ts": "2027-01-02",
+  "y": 1993
+ },
  "made in china|2019": {
   "imdb": "tt9351598",
   "kind": "movie",
@@ -18167,6 +18245,14 @@
   "src": "tmdb",
   "ts": "2026-10-29",
   "y": 1962
+ },
+ "mindenki megvan|2009": {
+  "imdb": "tt0780511",
+  "kind": "movie",
+  "orig": "Everybody's Fine",
+  "src": "tmdb",
+  "ts": "2027-01-02",
+  "y": 2009
  },
  "mindenki szereti a balnakat|2012": {
   "imdb": "tt1430615",
@@ -20529,6 +20615,14 @@
   "ts": "2026-11-26",
   "y": 2022
  },
+ "pancelba zart szellem|2017": {
+  "imdb": "tt1219827",
+  "kind": "movie",
+  "orig": "Ghost in the Shell",
+  "src": "tmdb",
+  "ts": "2027-01-02",
+  "y": 2017
+ },
  "pancser police|2010": {
   "imdb": "tt1386588",
   "kind": "movie",
@@ -21655,6 +21749,14 @@
   "src": "tmdb",
   "ts": "2026-12-08",
   "y": 2010
+ },
+ "ragadozo|1987": {
+  "imdb": "tt0093773",
+  "kind": "movie",
+  "orig": "Predator",
+  "src": "tmdb",
+  "ts": "2027-01-02",
+  "y": 1987
  },
  "ragadozo|2014": {
   "imdb": "tt2996684",
@@ -23706,6 +23808,14 @@
   "ts": "2026-10-23",
   "y": 2025
  },
+ "superbad avagy miert ciki a szex|2007": {
+  "imdb": "tt0829482",
+  "kind": "movie",
+  "orig": "Superbad",
+  "src": "tmdb",
+  "ts": "2027-01-02",
+  "y": 2007
+ },
  "superfast halali iramban|2015": {
   "imdb": "tt2933474",
   "kind": "movie",
@@ -24760,6 +24870,14 @@
   "tmdb_tried": true,
   "ts": "2026-11-11",
   "y": 1997
+ },
+ "szeretok|1983": {
+  "imdb": "tt0086404",
+  "kind": "movie",
+  "orig": "Szeretők",
+  "src": "tmdb",
+  "ts": "2027-01-02",
+  "y": 1983
  },
  "szerzetes es a feher kigyo|2011": {
   "imdb": "tt1857913",
@@ -26470,6 +26588,14 @@
   "ts": "2026-11-05",
   "y": 2005
  },
+ "tolvajhajsza|2022": {
+  "imdb": "tt10198564",
+  "kind": "movie",
+  "orig": "Bullet Proof",
+  "src": "tmdb",
+  "ts": "2027-01-02",
+  "y": 2022
+ },
  "tolvajok kiralya|2018": {
   "imdb": "tt5789976",
   "kind": "movie",
@@ -27355,6 +27481,14 @@
   "src": "tmdb",
   "ts": "2026-10-22",
   "y": 2022
+ },
+ "underworld a verfarkasok lazadasa|2009": {
+  "imdb": "tt0834001",
+  "kind": "movie",
+  "orig": "Underworld: Rise of the Lycans",
+  "src": "tmdb",
+  "ts": "2027-01-02",
+  "y": 2009
  },
  "underworld evolucio|2006": {
   "imdb": "tt0401855",
